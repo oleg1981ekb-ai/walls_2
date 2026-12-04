@@ -5,5 +5,5 @@
 /.env.example  
 /.github/CODEOWNERS  
 /.github/workflows/ai-governance.yml  
-/SPEC/  
+/docs/ 
 /.kilo/skills/  

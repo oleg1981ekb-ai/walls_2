@@ -8,7 +8,7 @@ pdf_to_vector_wall_extraction
 - `tests/` — automated unit and smoke tests
 - `.kilo/` — AI agent workflows, registries, and security policies
 - `scripts/` — governance validation and smoke test scripts
-- `SPEC/` — spec-driven development source of truth (requirements and architecture)
+- `docs/SPEC.md` — spec-driven development source of truth (requirements and architecture)
 - `.scratch/` — working scratch directory for temporary files and drafts
 
 ## 3. State Persistence

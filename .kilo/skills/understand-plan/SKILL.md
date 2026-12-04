@@ -17,7 +17,7 @@ Clarify the user's plan, identify key dependencies, and resolve critical ambigui
 - Keep it concise: aim for 3–5 high-impact questions total, focusing only on blockers and key architectural choices.
 
 ## Flow
-1. First, explore the relevant codebase and `SPEC/` files yourself to avoid asking questions already answered in the repo.
+1. First, explore the relevant codebase and `docs/SPEC.md` files yourself to avoid asking questions already answered in the repo.
 2. When a critical ambiguity remains, ask one targeted question via `question`.
 3. After receiving an answer, briefly acknowledge the choice (1 sentence max) and either ask the next question or finish.
 4. Once key requirements are clear, output a structured summary using this format:
