@@ -9,5 +9,8 @@
 *.key
 id_*
 .kilo/memory.json
+.kilo/activeContext.md
+.kilo/.gitignore
+.venv/
 qdrant_storage/
 .playwright-mcp/
