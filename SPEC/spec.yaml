@@ -1,0 +1,10 @@
+project_name: "Walls-2"
+description: "pdf_to_vector_wall_extraction"
+
+components:
+  - name: "walls_2"
+    type: api
+    version: "0.1.0"
+    authors:
+      - ""
+    requirements: {}

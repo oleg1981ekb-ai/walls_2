@@ -1,0 +1,9 @@
+# Mandatory Governance Protection (Stage 1)
+/.kilo/  
+/AGENTS.md  
+/kilo.jsonc  
+/.env.example  
+/.github/CODEOWNERS  
+/.github/workflows/ai-governance.yml  
+/SPEC/  
+/.kilo/skills/  

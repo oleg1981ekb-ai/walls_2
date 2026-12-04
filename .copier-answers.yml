@@ -1,0 +1,12 @@
+_commit: v0.6.0-8-g451d570
+_src_path: gh:oleg1981ekb-ai/copier-kilo-template
+fallback_model: Openrouter FREE
+github_org: oleg1981ekb-ai
+package_name: walls_2
+primary_model: DeepSeek
+project_description: pdf_to_vector_wall_extraction
+project_name: Walls-2
+project_slug: walls-2
+security_owner_handle: ''
+tech_lead_handle: ''
+
