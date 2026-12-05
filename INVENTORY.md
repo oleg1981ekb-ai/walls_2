@@ -3,7 +3,7 @@
 ## Файлы проекта (рекурсивно, кроме out/ и .git/)
 Найдено: 33 файла (без .git, без out)
 Ожидалось 15 (14 .py + 1 .yaml) — ВСЕ НАЙДЕНЫ:
-- common.py: f2a97cea3b559364eb274281cf23f8d958b1119527899d966d6637f030ed31aa
+- common.py: 61997cbff88c97fba376727feac5621789d251140e7be135a63924ad7f10520e
 - s1_walls.py: 2cc581cdfd4ea15b3080b1f16f794da774d89ad9a105317eb9e06cb69b1ad50e
 - s2_dimcheck.py: e532e5d5c73ec4d23ef25a7725376b02b21930502c61208716223c2d7685056c
 - s3_flags.py: be36a5348c280d6d0b611408cc5bd15184f81f60c81212bad27a8e454ae1e1fd

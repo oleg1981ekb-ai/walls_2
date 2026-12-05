@@ -1,4 +1,4 @@
-"""Общие функции проекта. Папка проекта задаётся переменной ROOMS_PROJECT (по умолчанию рядом со скриптами)."""
+"""Общие функции проекта. Папка проекта задаётся переменной ROOMS_PROJECT (по умолчанию — корень проекта с pyproject.toml)."""
 import datetime
 import json
 import os
@@ -6,7 +6,17 @@ import pathlib
 
 import yaml
 
-ROOT = pathlib.Path(os.environ.get("ROOMS_PROJECT", pathlib.Path(__file__).resolve().parent))
+
+def _find_project_root() -> pathlib.Path:
+    """Корень проекта = ближайший предок с pyproject.toml; fallback — папка модуля."""
+    p = pathlib.Path(__file__).resolve()
+    for parent in [p.parent, *p.parents]:
+        if (parent / "pyproject.toml").is_file():
+            return parent
+    return p.parent
+
+
+ROOT = pathlib.Path(os.environ.get("ROOMS_PROJECT", _find_project_root()))
 OUT = ROOT / "out"
 OUT.mkdir(exist_ok=True)
 
