@@ -1,0 +1,78 @@
+"""Этап 8а. Классификация помещений по типам с указанием основания и уверенности.
+Правила (все пороги в коде видны и меняются): санузел = небольшая площадь + вентблок рядом + проём марки 3;
+коридор = длинная узкая область; лестница = проём марки 4; номер = большая область с окном и т.д.
+Результат: out/rooms_typed.json. Каждому помещению записывается тип, причины и уверенность."""
+import numpy as np
+
+from walls_2.common import OUT, cfg, jload, journal, jsave, mm_per_pt
+
+K = 2
+
+
+def run():
+    c = cfg()
+    k = mm_per_pt(c)
+    x0, y0, _, _ = c["sheet"]["plan_area_pt"]
+    rooms = jload("rooms_contours.json")
+    lab = np.load(OUT / "regions.npy")
+    openings = jload("openings.json")
+    vents = [w for w in jload("walls_v1.0.json") if w["kind"] == "vent"]
+
+    def region_at(x, y):
+        px, py = int(round((x - x0) * K)), int(round((y - y0) * K))
+        return {int(lab[yy, xx]) for yy in range(max(0, py - 5), min(lab.shape[0], py + 6))
+                for xx in range(max(0, px - 5), min(lab.shape[1], px + 6)) if lab[yy, xx] > 0}
+
+    touch, vent_in = {}, {}
+    for o in openings:                                   # какие области касается каждый проём
+        for r in region_at(o["x"], o["y"]):
+            touch.setdefault(r, []).append(o)
+    for v in vents:
+        mid = (v["a"] + v["b"]) / 2
+        x, y = (v["c"], mid) if v["orient"] == "v" else (mid, v["c"])
+        for r in region_at(x, y):
+            vent_in[r] = vent_in.get(r, 0) + 1
+    for r in rooms:
+        if r["fragment"]:
+            r.update(type="обломок", why=["узкая полоса менее 8 pt"], confidence="высокая")
+            continue
+        ops = touch.get(r["region"], [])
+        marks = [o.get("mark") for o in ops if o.get("mark")]
+        a = r["area_m2"]
+        bw, bh = r["bbox"][2] - r["bbox"][0], r["bbox"][3] - r["bbox"][1]
+        aspect = max(bw, bh) / max(1.0, min(bw, bh))
+        why = [f"площадь {a} м2", f"проёмов {len(ops)}", f"марки {sorted(set(marks))}" if marks else "марок нет"]
+        nv = vent_in.get(r["region"], 0)
+        if nv:
+            why.append(f"вентблоков рядом {nv}")
+        t, conf = "не определён", "низкая"
+        if 1.2 <= a <= 7 and nv and 3 in marks:
+            t, conf = "Санузел", "высокая"
+        elif 1.2 <= a <= 7 and (nv or 3 in marks):
+            t, conf = "Санузел", "низкая"
+        elif 4 in marks and a >= 8:
+            t, conf = "Лестница", "средняя"
+        elif aspect >= 5 and a >= 25:
+            t, conf = "Коридор", "средняя"
+        elif a >= 12 and any(m in (7, 8, 9) for m in marks):
+            t, conf = "Гостиничный номер", "средняя"
+        elif a >= 12:
+            t, conf = "Гостиничный номер", "низкая"
+        elif a < 12 and len(ops) >= 2 and not nv:
+            t, conf = "Прихожая", "низкая"
+        r.update(type=t, why=why, confidence=conf)
+    jsave("rooms_typed.json", rooms)
+    cnt = {}
+    for r in rooms:
+        cnt[r["type"]] = cnt.get(r["type"], 0) + 1
+    low = sum(1 for r in rooms if r["confidence"] == "низкая")
+    journal("classified", **cnt)
+    print(f"Этап 8а: {cnt}; низкая уверенность: {low}")
+    # контрольная сверка счётчиков: санузлов должно быть столько же, сколько вентблоков с проёмом 3
+    nb = cnt.get("Санузел", 0)
+    marks3 = sum(1 for o in openings if o.get("mark") == 3)
+    print(f"  сверка: санузлов {nb}, проёмов марки 3 {marks3}, вентблоков (kind=vent) {len(vents)}")
+
+
+if __name__ == "__main__":
+    run()

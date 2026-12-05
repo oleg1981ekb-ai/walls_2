@@ -1,0 +1,79 @@
+sheet:
+  name: 29-05/23-АР.2
+  title: Кладочный план 2-го этажа в осях 33-31, Литер 2, корпус 1
+  pdf: input/sheet.pdf
+  mm_per_pt: 35.2
+  plan_area_pt:
+  - 535
+  - 240
+  - 2145
+  - 730
+  page_width_pt: 2526
+walls:
+  standard_thickness_mm:
+  - 100
+  - 120
+  - 180
+  - 200
+  - 400
+  tolerance_pt: 0.6
+  min_len_pt: 8
+  min_overlap_pt: 8
+  column_pair_400_overlap_factor: 1.5
+openings:
+  gap_min_mm: 600
+  gap_max_mm: 4000
+  schedule_mm:
+    1: 1000
+    2: 910
+    3: 810
+    4: 1450
+    5: 1300
+    6: 1350
+    7: 2400
+    8: 1600
+    9: 2400
+  mark_radius_pt: 40
+  standard_door_max_mm: 1050
+counting_rules:
+  count_door_bounded_rooms: true
+  count_balconies: false
+  lift_hall_includes_shafts: true
+  sections:
+  - Номера
+  - Санузлы и прихожие
+  - Коридоры
+  - Лестничное ядро
+  - Шахты и вентканалы
+  - Балконы
+merges:
+- - Прихожая С1
+  - Отсек С2
+- - Прихожая С8
+  - Прихожая С9
+- - Прихожая С10
+  - Прихожая С11
+- - Прихожая С12
+  - Прихожая С13
+- - Прихожая Ю1
+  - Прихожая Ю2
+- - Прихожая С2
+  - Прихожая С3
+etalon: input/etalon_82.json
+contours:
+  extra_thickness_mm:
+  - 360
+  frame_around_plan: true
+  min_region_area_pt2: 150
+  dilate_px: 5
+dimcheck:
+  tolerance_mm: 25
+  face_tolerance_pt: 2.5
+  tick_len_pt:
+  - 2
+  - 10
+  along_tol_pt: 25
+flags:
+  junction_gap_max_mm: 200
+  short_wall_max_mm: 700
+  crop_half_pt: 45

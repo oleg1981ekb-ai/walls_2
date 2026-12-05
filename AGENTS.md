@@ -5,6 +5,7 @@
 - **Requirements & Architecture SoT:** For requirements and architecture, the source of truth is `docs/SPEC.md`. Read it before proposing architectural changes.
 - **AI-Infra SoT:** SPEC is NOT the source of truth for AI infrastructure. Models, permissions, MCP servers, and security policies are governed by `AGENTS.md`, `kilo.jsonc`, `.kilo/`, and `.github/`.
 - **Governance Standard:** This repository follows AI Infrastructure Governance Standard v1.2.
+- **Provenance (not SoT):** `docs/provenance/rooms_pipeline_code.md` — исходный bundle, из которого извлечён код в `src/walls_2/` (TASK 1i). Не редактируется, не исполняется. Аудит через sha256 в INVENTORY.md.
 
 ## 2. Approved LLM Models (Manual Switch Only)
 - **Primary Model ID:** `DeepSeek`
