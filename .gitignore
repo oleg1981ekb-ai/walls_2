@@ -14,3 +14,6 @@ qdrant_storage/
 activeContext.md
 progress.md
 work/
+
+.vscode/
+*.egg-info/
