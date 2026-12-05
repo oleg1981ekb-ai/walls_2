@@ -18,3 +18,4 @@ work/
 .vscode/
 *.egg-info/
 out/
+src/walls_2/out/
