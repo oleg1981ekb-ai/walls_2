@@ -14,3 +14,5 @@ id_*
 .venv/
 qdrant_storage/
 .playwright-mcp/
+src/walls_2/__pycache__/
+tests/__pycache__/

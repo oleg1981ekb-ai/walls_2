@@ -8,13 +8,30 @@ version = "0.5.0"
 description = "pdf_to_vector_wall_extraction"
 requires-python = ">=3.11"
 dependencies = [
+    "pdfplumber>=0.11",
+    "PyYAML>=6.0",
+    "opencv-python>=4.10",
+    "numpy>=2.0",
+    "pillow>=11.0",
+    "openpyxl>=3.1",
     "questionary>=2.0",
     "rich>=13.0",
 ]
 
+[tool.setuptools.packages.find]
+where = ["src"]
+
 [tool.ruff]
 line-length = 100
 target-version = "py311"
+exclude = ["src/walls_2/.venv", "src/walls_2/.pytest_cache", "src/walls_2/.ruff_cache"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/walls_2/s11_validate.py" = ["SIM115"]
+"src/walls_2/s4_apply.py" = ["SIM115"]
+"src/walls_2/s9_apply.py" = ["SIM115"]
+
+
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
