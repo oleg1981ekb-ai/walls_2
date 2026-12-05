@@ -24,7 +24,12 @@ where = ["src"]
 [tool.ruff]
 line-length = 100
 target-version = "py311"
-exclude = ["src/walls_2", "src/walls_2/.venv", "src/walls_2/.pytest_cache", "src/walls_2/.ruff_cache"]
+exclude = ["src/walls_2/.venv", "src/walls_2/.pytest_cache", "src/walls_2/.ruff_cache"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/walls_2/s11_validate.py" = ["SIM115"]
+"src/walls_2/s4_apply.py" = ["SIM115"]
+"src/walls_2/s9_apply.py" = ["SIM115"]
 
 
 

@@ -18,7 +18,7 @@ def run(walls_file="walls_v1.0.json"):
     mask = np.zeros((h_px, w_px), np.uint8)
 
     def px(x, y):
-        return int(round((x - x0) * K)), int(round((y - y0) * K))
+        return round((x - x0) * K), round((y - y0) * K)
 
     for w in walls:                                   # стены и вентблоки
         half = w["mm"] / k / 2 + 0.3
@@ -42,7 +42,7 @@ def run(walls_file="walls_v1.0.json"):
         cv2.rectangle(mask, px(min(xs) - 1, min(ys) - 1), px(max(xs) + 1, max(ys) + 1), 255, 3)
     d = c["contours"]["dilate_px"]
     mask = cv2.dilate(mask, np.ones((d, d), np.uint8))
-    n, lab, stats, cent = cv2.connectedComponentsWithStats((mask == 0).astype(np.uint8), connectivity=4)
+    n, lab, stats, _cent = cv2.connectedComponentsWithStats((mask == 0).astype(np.uint8), connectivity=4)
     border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]])))
     dist = cv2.distanceTransform((lab > 0).astype(np.uint8), cv2.DIST_L2, 3)
     rooms = []
@@ -57,12 +57,12 @@ def run(walls_file="walls_v1.0.json"):
         cnts, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
         poly = cv2.approxPolyDP(max(cnts, key=cv2.contourArea), 2.0, True)[:, 0, :]
         bw, bh = (xs_.max() - xs_.min()) / K, (ys_.max() - ys_.min()) / K
-        rooms.append(dict(
-            id=f"R{len(rooms) + 1:03d}", region=int(i), area_m2=round(area * k * k / 1e6, 2),
-            bbox=[round(xs_.min() / K + x0, 1), round(ys_.min() / K + y0, 1), round(xs_.max() / K + x0, 1), round(ys_.max() / K + y0, 1)],
-            pole=[round(px_ / K + x0, 1), round(py_ / K + y0, 1)],
-            polygon=[[round(a / K + x0, 1), round(b / K + y0, 1)] for a, b in poly],
-            fragment=bool(min(bw, bh) < 8)))                            # узкая полоса: обломок, не помещение
+        rooms.append({
+            "id": f"R{len(rooms) + 1:03d}", "region": int(i), "area_m2": round(area * k * k / 1e6, 2),
+            "bbox": [round(xs_.min() / K + x0, 1), round(ys_.min() / K + y0, 1), round(xs_.max() / K + x0, 1), round(ys_.max() / K + y0, 1)],
+            "pole": [round(px_ / K + x0, 1), round(py_ / K + y0, 1)],
+            "polygon": [[round(a / K + x0, 1), round(b / K + y0, 1)] for a, b in poly],
+            "fragment": bool(min(bw, bh) < 8)})                            # узкая полоса: обломок, не помещение
     np.save(OUT / "regions.npy", lab)
     jsave("rooms_contours.json", rooms)
     frag = sum(1 for r in rooms if r["fragment"])

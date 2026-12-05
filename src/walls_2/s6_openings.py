@@ -1,6 +1,7 @@
 """Этап 6. Проёмы: разрывы между концами стен на одной оси + отметки (цифра в кружке) + ведомость проёмов.
 Для каждого разрыва ищем ближайшую отметку, сверяем ширину с маркой по ведомости (project.yaml: openings.schedule_mm).
 Результат: out/openings.json со статусом каждого проёма."""
+import itertools
 import re
 from collections import defaultdict
 
@@ -17,7 +18,7 @@ def marks(page, area):
         if re.fullmatch(r"[1-9]", w["text"]) and x0 <= w["x0"] <= x1 and y0 <= w["top"] <= y1:
             cx, cy = (w["x0"] + w["x1"]) / 2, (w["top"] + w["bottom"]) / 2
             if any(abs((cv["x0"] + cv["x1"]) / 2 - cx) < 3 and abs((cv["top"] + cv["bottom"]) / 2 - cy) < 3 for cv in circles):
-                out.append(dict(x=cx, y=cy, mark=int(w["text"])))
+                out.append({"x": cx, "y": cy, "mark": int(w["text"])})
     return out
 
 
@@ -35,7 +36,7 @@ def run(walls_file="walls_v1.0.json"):
     res = []
     for (orient, _), items in by_axis.items():
         items.sort(key=lambda w: w["a"])
-        for p, q in zip(items, items[1:]):
+        for p, q in itertools.pairwise(items):
             gap = (q["a"] - p["b"]) * k
             if not (o["gap_min_mm"] <= gap <= o["gap_max_mm"]):
                 continue
@@ -43,7 +44,7 @@ def run(walls_file="walls_v1.0.json"):
             x, y = (p["c"], mid) if orient == "v" else (mid, p["c"])
             near = sorted(((m["x"] - x) ** 2 + (m["y"] - y) ** 2, m) for m in mk)
             m = near[0][1] if near and near[0][0] <= o["mark_radius_pt"] ** 2 else None
-            item = dict(orient=orient, x=round(x, 1), y=round(y, 1), gap_mm=round(gap))
+            item = {"orient": orient, "x": round(x, 1), "y": round(y, 1), "gap_mm": round(gap)}
             if m:
                 width = sched.get(m["mark"])
                 item["mark"] = m["mark"]

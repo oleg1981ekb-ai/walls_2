@@ -15,8 +15,8 @@ def run():
         for r in [r for r in rooms if r["type"] == t]:
             fn = f"room_{r['id']}.png"
             review.crop(png, sc, r["pole"][0], r["pole"][1], max(half, 40), fn, outline=r["polygon"])
-            items.append(dict(id=r["id"], title=f"{t} (уверенность: {r['confidence']})",
-                              text="; ".join(r["why"]), img=fn))
+            items.append({"id": r["id"], "title": f"{t} (уверенность: {r['confidence']})",
+                              "text": "; ".join(r["why"]), "img": fn})
         slug = "types_" + t.replace(" ", "_")
         review.build_page(slug, f"Проверка типа: {t} ({len(items)})", items,
                           ["верно", "неверный тип", "объединить с соседним", "не считать"])

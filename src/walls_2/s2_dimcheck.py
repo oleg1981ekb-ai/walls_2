@@ -5,6 +5,8 @@
 Если нет: либо в модели не хватает стены, либо выносная линия идёт к оси или колонне (это тоже показываем).
 Необязательно (use_ocr): прочитать число через tesseract и сверить с расстоянием между засечками.
 Результат: out/dimcheck.json."""
+import itertools
+
 import pdfplumber
 
 from walls_2.common import cfg, jload, journal, jsave, mm_per_pt, pdf_path
@@ -92,11 +94,11 @@ def run(use_ocr=False, png=None):
             on = sorted((t[0] if horizontal else t[1]) for t in ticks
                         if abs((t[1] if horizontal else t[0]) - pos) <= 3.5
                         and a - 2 <= (t[0] if horizontal else t[1]) <= b + 2)
-            for t1, t2 in zip(on, on[1:]):
+            for t1, t2 in itertools.pairwise(on):
                 span_mm = (t2 - t1) * k
                 if span_mm < 250:
                     continue
-                ends, notes = [], []
+                ends, _notes = [], []
                 for t in (t1, t2):
                     fe = far_end(vl if horizontal else hl, t, pos)    # выносная линия через эту засечку
                     if fe is None:
@@ -108,8 +110,8 @@ def run(use_ocr=False, png=None):
                 inside = (x0 - 30 <= (t1 if horizontal else pos) <= x1 + 30) and (y0 - 60 <= (pos if horizontal else t1) <= y1 + 60)
                 if not inside:
                     continue
-                item = dict(orient="h" if horizontal else "v", line=round(pos, 1), t=[round(t1, 1), round(t2, 1)],
-                            span_mm=round(span_mm), ends=ends)
+                item = {"orient": "h" if horizontal else "v", "line": round(pos, 1), "t": [round(t1, 1), round(t2, 1)],
+                            "span_mm": round(span_mm), "ends": ends}
                 if any(e is None for e in ends):
                     item.update(status="не связан", why="выносная линия у засечки не найдена")
                 elif all(ends):

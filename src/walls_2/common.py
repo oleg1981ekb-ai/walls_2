@@ -36,7 +36,8 @@ def jload(name):
 
 
 def jsave(name, obj):
-    json.dump(obj, open(OUT / name, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    with open(OUT / name, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
 
 
 def journal(event, **kw):

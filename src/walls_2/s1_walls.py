@@ -1,5 +1,6 @@
 """Этап 1. Модель стен v0: пары параллельных линий стандартной толщины (ADR-002).
 Результат: out/walls_v0.json и out/walls_v0.svg."""
+import itertools
 from collections import defaultdict
 
 import pdfplumber
@@ -17,7 +18,7 @@ def raw_segments(page):
         if c.get("fill"):
             continue  # заливка: стрелки, точки, штриховка
         pts = c.get("pts") or []
-        segs += [(a[0], a[1], b[0], b[1]) for a, b in zip(pts, pts[1:])]
+        segs += [(a[0], a[1], b[0], b[1]) for a, b in itertools.pairwise(pts)]
     return segs
 
 
@@ -87,8 +88,8 @@ def build_walls():
     walls = []
     for orient, lines in (("v", v), ("h", h)):
         for n, (cc, mm, a, b, kind) in enumerate(merge_pairs(find_pairs(lines, w, kinds))):
-            walls.append(dict(id=f"{orient.upper()}{n:04d}", orient=orient, c=round(cc, 2), mm=mm,
-                              a=round(a, 2), b=round(b, 2), kind=kind, src="auto"))
+            walls.append({"id": f"{orient.upper()}{n:04d}", "orient": orient, "c": round(cc, 2), "mm": mm,
+                              "a": round(a, 2), "b": round(b, 2), "kind": kind, "src": "auto"})
     return walls
 
 

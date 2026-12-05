@@ -22,7 +22,7 @@ def run():
     x0, y0, _, _ = c["sheet"]["plan_area_pt"]
 
     def at(x, y, rad=8):
-        px, py = int(round((x - x0) * K)), int(round((y - y0) * K))
+        px, py = round((x - x0) * K), round((y - y0) * K)
         for r in range(rad * K):
             for dy in range(-r, r + 1):
                 for dx in range(-r, r + 1):

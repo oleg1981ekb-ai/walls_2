@@ -11,7 +11,7 @@ K = 2
 
 def run():
     c = cfg()
-    k = mm_per_pt(c)
+    mm_per_pt(c)
     x0, y0, _, _ = c["sheet"]["plan_area_pt"]
     rooms = jload("rooms_contours.json")
     lab = np.load(OUT / "regions.npy")
@@ -19,7 +19,7 @@ def run():
     vents = [w for w in jload("walls_v1.0.json") if w["kind"] == "vent"]
 
     def region_at(x, y):
-        px, py = int(round((x - x0) * K)), int(round((y - y0) * K))
+        px, py = round((x - x0) * K), round((y - y0) * K)
         return {int(lab[yy, xx]) for yy in range(max(0, py - 5), min(lab.shape[0], py + 6))
                 for xx in range(max(0, px - 5), min(lab.shape[1], px + 6)) if lab[yy, xx] > 0}
 
