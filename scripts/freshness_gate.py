@@ -85,6 +85,7 @@ def main():
         ".kilo/memory.json",
         "work/",
         "output/",
+        "out/",
         ".env",
         "__pycache__",
         ".pytest_cache",
