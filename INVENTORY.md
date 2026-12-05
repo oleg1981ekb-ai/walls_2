@@ -45,6 +45,6 @@ git status --short: 1 untracked (.vscode/)
 Проект кода (15 файлов) ВЫНЕСЁН в src/walls_2/.
 Tests: 7 passed (pytest tests/test_imports.py tests/test_stage1_apply.py)
 Files: 15/15
-spec=docs/SPEC.md sha256=80e852646141790987f091aa6bc33bb16a9aab5604fecceed4c3b1b8675e4cd3
+spec=docs/SPEC.md sha256=50db88f9cfacfc002312332ea295c8dcf3b3a379baafc0abaa8cd29b6581cada
 provenance=docs/provenance/rooms_pipeline_code.md sha256=5355bc7921c024e10bb3c790075c489d2c80e4a0614fbb067d9259815994bb02
 tests=1 passed
