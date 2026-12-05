@@ -6,8 +6,8 @@
 - common.py: 2267930cb0f51ec819efd6a417a9b1e5a517e342f2e1ccb6cc697ea1a47b94aa
 - s1_walls.py: a6493616e12ba68c362f3213116f55debdb702cc1278edbd249f452b5b5812c8
 - s2_dimcheck.py: e3f990803d5b84d5e2c026b36265f1643faa33f839c27b5778dc845da6c8fcb7
-- s3_flags.py: 6a497c71d08aca146ccd846811623bbb4b21ab897ddb4c91789df3ab00ebf888
-- s4_apply.py: 6ddd71a73b28597dd9d5710a2eb4d229a29283dd30080b31803a1661d09256c1
+- s3_flags.py: a2294687a222bdabe61e30f5b742156226635dffca9a26e58376a84d574934a8
+- s4_apply.py: b03ce6613132f1e63488bbc6c6f48b4f7a5e5afc59ce1be67b4852f47bb4b873
 - s6_openings.py: 8c2cba189af1e31630edb90de74831541444cbc6d68b7852295f0ed4e995b75e
 - s7_contours.py: 45669aa80ed189bd1b7f8a9e4a08530d1801148a697799d660a0e54fd4ebe9d3
 - s8_classify.py: f81bcabf4e49b26440306e6ffd032c48dad2e98c6fa5fea8454966c8f13f702d
@@ -18,6 +18,7 @@
 - review.py: 7c92a2982fa0b63989209665c4b677ac483f2c1327f30e3c3ad2b069af7bf9f5
 - run_all.py: b9f5ca34240b4bd2550f885fc3d4e53f81ff367464aa1d91b6b85cda5a6efed7
 - project.yaml: cfd67734885acdee44d930e2865c9d41e006f1a22693870959b9b9c634411f64
+- test_stage1_apply.py: ddef77239a09f64193961c747f7434e45aa600bfc987c5cb868fdfbf2092f665
 
 Примечание: папка SPEC/ удалена; доменная спецификация — docs/SPEC.md
 (см. AGENTS.md §1). project.yaml создан в корне с относительными путями.
@@ -42,8 +43,8 @@ git status --short: 1 untracked (.vscode/)
 
 ## Вывод
 Проект кода (15 файлов) ВЫНЕСЁН в src/walls_2/.
-Tests: 1 passed (pytest tests/test_imports.py)
+Tests: 7 passed (pytest tests/test_imports.py tests/test_stage1_apply.py)
 Files: 15/15
-spec=docs/SPEC.md sha256=80e852646141790987f091aa6bc33bb16a9aab5604fecceed4c3b1b8675e4cd3
+spec=docs/SPEC.md sha256=50db88f9cfacfc002312332ea295c8dcf3b3a379baafc0abaa8cd29b6581cada
 provenance=docs/provenance/rooms_pipeline_code.md sha256=5355bc7921c024e10bb3c790075c489d2c80e4a0614fbb067d9259815994bb02
 tests=1 passed

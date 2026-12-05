@@ -24,13 +24,28 @@
 Версия schema: 1.0
 
 ### 3.2 flag
-Обязательные поля: stage (number), priority (integer ≥1), wall_ids (array of string), geom (object), user (string).
-Типы: stage: number; priority: integer; wall_ids: array of string; geom: object; user: string; resolved (boolean optional); resolution (string optional).
+Обязательные поля: id (string), type (string), priority (integer ≥1),
+x (number), y (number), wall_ids (array of string), geom (object),
+text (string), schema (integer =1).
+Типы: id: string; type: "dim_no_wall" | "junction_gap" | "short_wall";
+priority: 1 | 2 | 3; x, y: number (pt); wall_ids: array of string
+(может быть пустым, если стены нет); geom: object (для dim_no_wall —
+{point:[x,y], span_mm:int, end_idx:0|1}; для junction_gap —
+{p:{...}, q:{...}, gap_mm:int}; для short_wall — {orient,c,mm,a,b});
+text: string; schema: 1.
 Версия schema: 1.0
+(убраны stage и user — флаг генерирует программа, не человек)
 
 ### 3.3 decision
-Обязательные поля: stage (number), type (string), wall_ids (array of string), user (string), timestamp (string ISO).
-Типы: stage: number; type: string; wall_ids: array of string; user: string; timestamp: string; prev (string sha256 optional).
+Обязательные поля: schema (integer =1), stage (number), user (string),
+ts (string ISO 8601), subject (object {kind, id, wall_ids}),
+action (string), payload (object), session (string).
+Опционально: prev (string sha256 — предыдущая запись цепочки).
+Типы: schema: 1; stage: number; user: string; ts: string;
+subject: {kind: "flag"|"wall"|"room", id: string, wall_ids: array of string};
+action: "keep"|"not_wall"|"add_wall"|"thickness"|"defer"|... ;
+payload: object (содержит remove/add/mm/id, специфично для action);
+session: string; prev: string|null.
 Версия schema: 1.0
 
 ### 3.4 opening
@@ -44,8 +59,8 @@
 Версия schema: 1.0
 
 ### 3.6 LOCK
-Обязательные поля: stage (number), frozen_at (string ISO), user (string), input_hash (sha256), output_hash (sha256), config_hash (sha256), decisions_count (integer), deferred_count (integer), diff {before (object), after (object), removed (array), added (array), changed (array)}, forced (boolean), comment (string).
-Типы: stage: number; frozen_at: string; user: string; input_hash: string; output_hash: string; config_hash: string; decisions_count: integer; deferred_count: integer; diff: object {before,after,removed,added,changed}; forced: boolean; comment: string.
+Обязательные поля: stage (number), frozen_at (string ISO), user (string), input_hash (sha256), output_hash (sha256), config_hash (sha256), decisions_count (integer), deferred_count (integer), diff {before (integer count), after (integer count), removed (integer count), added (integer count), changed (integer count)}, forced (boolean), comment (string).
+Типы: stage: number; frozen_at: string; user: string; input_hash: string; output_hash: string; config_hash: string; decisions_count: integer; deferred_count: integer; diff: object {before,after,removed,added,changed} integer count; forced: boolean; comment: string.
 Версия schema: 1.0
 
 ### 3.7 MANIFEST
