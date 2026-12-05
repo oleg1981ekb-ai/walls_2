@@ -17,3 +17,4 @@ work/
 
 .vscode/
 *.egg-info/
+out/
