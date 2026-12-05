@@ -7,9 +7,9 @@
 ## 2. Решения, зафиксированные заранее
 1. Стены хранятся ВЕКТОРОМ: walls_vN.json — источник правды; walls_vN.svg — для просмотра; растр (page.png, regions.npy) — только фон и промежуточная маска, НЕ результат.
 2. Журнал решений append-only: out/stage_<n>/decisions.jsonl, поле prev = sha256 предыдущей записи.
-3. LOCK на каждый этап: {stage, frozen_at, user, input_hash, output_hash, config_hash, decisions_count, deferred_count, diff{before,after,removed,added,changed}, forced, comment}.
+3. LOCK на каждый этап: {stage, frozen_at, user, input_hash, output_hash, config_hash, decisions_count, deferred_count, diff{before,after,removed,added,changed}, forced, comment}. config_hash — sha256 канонического JSON §3.10, проверяется verify_journal.py.
 4. MANIFEST на выпуске: хэши всех LOCK + pdf_sha256 + config_hash + code_version + подпись.
-5. Флаг ОБЯЗАН не нести wall_ids и geom — иначе решение не меняет модель (это исправление текущего кода).
+5. Флаг ОБЯЗАН нести wall_ids и geom.
 6. Тип помещения выбирается ИЗ СПИСКА (селект), а не «верно/неверно».
 7. Открытый проход (passage=true) НЕ закрывается мостиком на этапе 7.
 8. Гейт: нет флагов priority≤2 без решения; deferred ≤5%; --force требует comment ≥20 символов.
@@ -57,34 +57,46 @@
 Типы: run_id: string; started_at: string; finished_at: string; stages: array of number; decisions_total: integer.
 Версия schema: 1.0
 
+### 3.9 state
+Обязательные поля: run_id (string), stage (number), cursor_position (object), timestamp (string ISO).
+Типы: run_id: string; stage: number; cursor_position: object; timestamp: string ISO.
+Версия schema: 1.0
+
+### 3.10 config
+Обязательные поля: project_name (string), description (string), version (string), component_refs (array of string).
+Типы: project_name: string; description: string; version: string; component_refs: array of string.
+Версия schema: 1.0
+
 ## 4. Этапы 0–7
 
 Таблица соответствия SPEC-этап → модули кода:
 
-| SPEC-этап | Название | Модули кода |
-|-----------|----------|-------------|
-| 0 | запуск | s1_walls.py, s2_dimcheck.py, s3_flags.py |
-| 1 | стены | s3_flags.py, s4_apply.py |
-| 2 | размеры | s2_dimcheck.py (опциональный просмотр) |
-| 3 | проёмы | s6_openings.py |
-| 4 | помещения | s7_contours.py |
-| 5 | типы | s8_classify.py, s8b_type_review.py |
-| 6 | сборка | s9_apply.py, s10_export.py |
-| 7 | выпуск | s10_export.py, s11_validate.py |
+| SPEC-этап | Название | Модули (исполняются на этапе) | Артефакты, читаемые на этапе |
+|-----------|----------|-------------------------------|------------------------------|
+| 0 | kickoff: авторазбор | s1_walls.py, s3_flags.py | project.yaml, исходный PDF |
+| 1 | стены | s4_apply.py | walls_vN.json, page.png, regions.npy |
+| 2 | размеры | s2_dimcheck.py | walls_vN.json |
+| 3 | проёмы | s6_openings.py | walls_vN.json, page.png, regions.npy |
+| 4 | помещения | s7_contours.py | walls_vN.json |
+| 5 | типы | s8_classify.py, s8b_type_review.py | комнаты (этап 4) |
+| 6 | сборка | s9_apply.py, s10_export.py | артефакты этапов 0–5 |
+| 7 | выпуск | s10_export.py, s11_validate.py | все артефакты этапов 0–6 |
 
-### Этап 0 (запуск)
-- вход: project.yaml (конфигурация).
-- выход: — (процесс запуска, лог).
-- что делает человек: выбирает PDF и запускает прогон.
+Модули исполняются один раз на своём этапе, дальше — только чтение.
+
+### Этап 0 (kickoff: авторазбор)
+- вход: project.yaml (конфигурация), исходный PDF.
+- выход: walls_vN.json, walls_vN.svg, page.png, regions.npy (промежуточная маска).
+- что делает человек: выбирает PDF, подтверждает запуск авторазбора стен.
 - гейт: нет.
-- DoD: процесс запуска завершается без ошибок; читается конфиг project.yaml.
+- DoD: авторазбор завершается без ошибок; читается конфиг project.yaml; walls_vN.json валиден по schema 1.0.
 
 ### Этап 1 (стены)
-- вход: исходный PDF (считается input_hash).
-- выход: walls_vN.json, walls_vN.svg, page.png, regions.npy (промежуточная маска).
-- что делает человек: проверяет извлечённые стены на живом плане.
+- вход: walls_vN.json, page.png, regions.npy (артефакты этапа 0/kickoff).
+- выход: подтверждённые стены / правки в walls_vN.json.
+- что делает человек: проверяет и правчит извлечённые стены на живом плане.
 - гейт: нет.
-- DoD: walls_vN.json существует, валиден по schema 1.0; JSON — источник правды, SVG только для просмотра.
+- DoD: стены верифицированы человеком; walls_vN.json валиден по schema 1.0; JSON — источник правды, SVG только для просмотра.
 
 ### Этап 2 (размеры)
 - вход: walls_vN.json.
@@ -94,7 +106,7 @@
 - DoD: размеры вычислены и сохранены (опционально).
 
 ### Этап 3 (проёмы)
-- вход: walls_vN.json.
+- вход: walls_vN.json, page.png, regions.npy (для визуальной проверки проёмов).
 - выход: проёмы (opening: id, wall_ids, geom, passage).
 - что делает человек: подтверждает/отклоняет найденные проёмы.
 - гейт: нет.
@@ -141,11 +153,11 @@
 | Открыть проход | O |
 | пакетное действие для однотипных флагов | Shift+клавиша |
 
-- batch-действия для однотипных флагов;
 - автосохранение на каждое действие (POST /api/decision → decisions.jsonl);
 - возобновляемость (state.json с курсором);
 - экран diff «что изменилось» перед фиксацией;
 - стек: FastAPI + vanilla JS (SPA без сборки), локально, офлайн.
+- API: POST /api/decision — payload соответствует схеме §3.3 (decision); валидируется LOCK и журнал.
 
 ## 6. Формат хранения стен (явно)
 - JSON — источник правды (walls_vN.json).

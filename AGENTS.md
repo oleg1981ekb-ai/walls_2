@@ -2,7 +2,7 @@
 
 ## 1. Project Overview & Source of Truth
 - **Description:** pdf_to_vector_wall_extraction
-- **Requirements & Architecture SoT:** For requirements and architecture, the source of truth is `docs/SPEC.md` and `docs/ARCHITECTURE.md`. Read them before proposing architectural changes.
+- **Requirements & Architecture SoT:** For requirements and architecture, the source of truth is `docs/SPEC.md`. Read it before proposing architectural changes.
 - **AI-Infra SoT:** SPEC is NOT the source of truth for AI infrastructure. Models, permissions, MCP servers, and security policies are governed by `AGENTS.md`, `kilo.jsonc`, `.kilo/`, and `.github/`.
 - **Governance Standard:** This repository follows AI Infrastructure Governance Standard v1.2.
 

@@ -11,7 +11,7 @@
 Найденные файлы (не относятся к списку 15):
 .copier-answers.yml, .env.example, .gitignore, .kilo/*, .github/*,
 .scratch/.gitkeep, AGENTS.md, Makefile, docs/SPEC.md,
-docs/ARCHITECTURE.md, docs/adr/ADR-0001-initial-setup.md,
+docs/adr/ADR-0001-initial-setup.md,
 docs/adr/ADR-0002-state-mechanism.md, kilo.jsonc,
 pyproject.toml, scripts/*.py, scripts/*.sh
 
