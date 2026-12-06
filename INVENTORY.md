@@ -3,11 +3,11 @@
 ## Файлы проекта (рекурсивно, кроме out/ и .git/)
 Найдено: 33 файла (без .git, без out)
 Ожидалось 15 (14 .py + 1 .yaml) — ВСЕ НАЙДЕНЫ:
-- common.py: 2267930cb0f51ec819efd6a417a9b1e5a517e342f2e1ccb6cc697ea1a47b94aa
-- s1_walls.py: a6493616e12ba68c362f3213116f55debdb702cc1278edbd249f452b5b5812c8
-- s2_dimcheck.py: e3f990803d5b84d5e2c026b36265f1643faa33f839c27b5778dc845da6c8fcb7
-- s3_flags.py: de3698bbdca3113cbc5867d58429651d19eb8e001add3210ff0a7965a0ab3b47
-- s4_apply.py: 16d59c08be8ff057ad19792dd8e2b7ef1bbea72633f11cfaf3c8c3eab4183151
+- common.py: be412c9e9510f13d5556322c76e7fe2c5468734c33e0747d199d60e720fc5299
+- s1_walls.py: 19018b346280d4285e74b89ba1d838fe4a07cd9b522e470e5af5f380b10e0a8a
+- s2_dimcheck.py: 08f173f499a6c6d3cc94e44d38dc43d29948887be36478e00213b81a497f7030
+- s3_flags.py: 0ccd0d735c1f7728fb1e2cdfc621e058c574c0accabb1893f0f5b8a3f7058a7d
+- s4_apply.py: e9101b5f20f33b38c10e5d6eae6d69e9bffee0d8d08cfeefee7fa5a5b5ca7022
 - s6_openings.py: 8c2cba189af1e31630edb90de74831541444cbc6d68b7852295f0ed4e995b75e
 - s7_contours.py: 45669aa80ed189bd1b7f8a9e4a08530d1801148a697799d660a0e54fd4ebe9d3
 - s8_classify.py: f81bcabf4e49b26440306e6ffd032c48dad2e98c6fa5fea8454966c8f13f702d
@@ -49,6 +49,12 @@ project.yaml: СУЩЕСТВУЕТ — paths: sheet.pdf=input/sheet.pdf, etalon=
 
 ## Git
 git status --short: 1 untracked (.vscode/)
+
+## out/ — политика аудита (SPEC §2.2)
+- out/stage_*/decisions.jsonl + out/stage_*/LOCK + out/walls_v1.0.json/svg — tracked
+- out/stage_*/events.jsonl, out/stage_*/state.json, out/*.png, out/*.json (regen), out/walls_v0.* — gitignored
+- out/stage_0/events.jsonl — tracked (kickoff audit)
+- out/journal.jsonl (legacy flat) — удалён
 
 ## Вывод
 Проект кода (15 файлов) ВЫНЕСЁН в src/walls_2/.

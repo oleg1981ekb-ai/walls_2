@@ -136,7 +136,7 @@ def run(use_ocr=False, png=None):
     cnt = {}
     for r in res:
         cnt[r["status"]] = cnt.get(r["status"], 0) + 1
-    journal("dimcheck", total=len(res), **cnt)
+    journal("dimcheck", total=len(res), **cnt, is_decision=False)
     print(f"Этап 2: размеров в области плана {len(res)}")
     for s_, v in sorted(cnt.items(), key=lambda t: -t[1]):
         print(f"  {s_}: {v} ({v / max(1, len(res)):.0%})")
