@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms PDF Extractor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Левая панель: живой план -->
+        <aside id="plan-panel">
+            <h2>План</h2>
+            <div id="plan-container">
+                <svg id="plan-svg" viewBox="0 0 1000 800">
+                    <g id="zoom-pan-group">
+                        <!-- walls will be rendered here by JS -->
+                    </g>
+                </svg>
+            </div>
+            <div id="layer-controls">
+                <label><input type="checkbox" id="layer-walls" checked> Стены</label>
+                <label><input type="checkbox" id="layer-flags" checked> Флаги</label>
+            </div>
+        </aside>
+
+        <!-- Правая панель: очередь по неуверенности -->
+        <main id="queue-panel">
+            <h2>Очередь <span id="queue-count"></span></h2>
+            <div id="flag-queue">
+                <!-- flags rendered here by JS -->
+            </div>
+            <div id="diff-view" style="display:none;">
+                <h3>Изменения</h3>
+                <pre id="diff-content"></pre>
+                <button id="confirm-diff">Подтвердить</button>
+                <button id="cancel-diff">Отмена</button>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        window.__INITIAL_WALLS__ = {{ walls | tojson }};
+        window.__INITIAL_FLAGS__ = {{ flags | tojson }};
+        window.__INITIAL_STATE__ = {{ state | tojson }};
+    </script>
+    <script src="/static/app.js"></script>
+</body>
+</html>
