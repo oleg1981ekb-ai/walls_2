@@ -1,10 +1,10 @@
 {
   "version": "1.0-mvp",
-  "created_at": "2026-12-06T19:20:23.168599Z",
+  "created_at": "2026-12-06T19:38:00.662555Z",
   "user": "test",
   "pdf_sha256": "fb8e5b4bc23a03532a0ff879f97c351064c9646bc6c67c533b42899003a47f07",
   "config_hash": "a6a57a4d9181cea15637a5bc2624a7f7f5e10d5c220f8d470aecf51586198459",
-  "code_version": "68dfda11e2505e5210d68a86d5730a46fba01a1e",
+  "code_version": "c77299fd15d57d2f605aa0f37e2dc50b3215bae9",
   "locks": {
     "stage_1": "6ce24123e522c84a1be207b03ca4221419e3c893b07fbee8a3c44788eca09b6b"
   },
@@ -33,5 +33,5 @@
     "Шахты=0: vents kind=vent not in rooms_final",
     "Лестница 58.76 м²: contour merged with surrounding corridors"
   ],
-  "signature": "c275498fa2467934980221f48e1af11ede9b88696365891c7c65cf4e03ffb5a5"
+  "signature": "33831369f74af34707c38c324ee5bfe700c0972608e5a84a5ed913f49ce71407"
 }
