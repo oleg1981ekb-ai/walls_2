@@ -18,3 +18,4 @@ src/walls_2/__pycache__/
 tests/__pycache__/
 input/
 .DS_Store
+walls_review_decisions.json
