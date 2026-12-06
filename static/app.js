@@ -176,6 +176,7 @@
 
     async function openPassage() {
         if (!currentFlagId) return;
+        // TODO TASK 5: send to /api/passage → openings.json §3.4
         await fetch('/api/decision', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
@@ -185,7 +186,7 @@
                 stage: 1,
                 user: 'ui',
                 subject: { kind: 'flag', id: currentFlagId, wall_ids: [] },
-                action: 'defer',
+                action: 'passage_pending',
                 payload: { passage: true },
                 session: 'ui',
             }),

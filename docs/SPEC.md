@@ -175,6 +175,7 @@ session: string; prev: string|null.
 - экран diff «что изменилось» перед фиксацией;
 - стек: FastAPI + vanilla JS (SPA без сборки), локально, офлайн.
 - API: POST /api/decision — payload соответствует схеме §3.3 (decision); валидируется LOCK и журнал.
+- O — открытый проход: action="passage_pending" (TASK 5 → /api/passage → openings.json §3.4).
 
 ## 6. Формат хранения стен (явно)
 - JSON — источник правды (walls_vN.json).
