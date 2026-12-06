@@ -7,7 +7,6 @@ code_version, locks, artifacts, counts, known_limitations, signature.
 import hashlib
 import json
 import os
-import subprocess
 import sys
 from pathlib import Path
 
@@ -47,7 +46,7 @@ def run() -> int:
     config_hash = sha256_text(canonical_yaml(cfg_path)) if cfg_path.is_file() else "MISSING"
 
     # code_version
-    git_rev = subprocess.run(["git", "rev-parse", "HEAD"], check=False, capture_output=True, text=True, cwd=ROOT).stdout.strip()
+    git_rev = version
 
     # locks
     locks = {}
