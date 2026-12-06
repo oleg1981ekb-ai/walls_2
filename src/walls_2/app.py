@@ -5,18 +5,24 @@ SPEC §5 UX + API: POST /api/decision — валидирует decision по с�
 """
 from __future__ import annotations
 
+import inspect
 import json
+import os
+from datetime import UTC, datetime
 
-from fastapi import FastAPI, Request
-from fastapi.responses import HTMLResponse, JSONResponse
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
+from pydantic import BaseModel
 
 from walls_2.common import ROOT, jload, journal, jsave
 from walls_2.s4_apply import (
+    ACTIONS_DEFER,
     _append_decisions,
     _compute_prev_chain,
     _load_stage1_decisions,
+    run,
 )
 
 app = FastAPI(title="Rooms PDF Extractor", version="0.1.0")
@@ -64,11 +70,6 @@ def _load_state():
     return {"cursor": 0, "page": "decision"}
 
 
-def _sha256_text(text):
-    import hashlib
-    return hashlib.sha256(text.encode("utf-8")).hexdigest()
-
-
 # ---------- HTML ----------
 @app.get("/", response_class=HTMLResponse)
 async def get_index(request: Request):
@@ -77,12 +78,122 @@ async def get_index(request: Request):
     lock = _load_lock()
     state = _load_state()
     return templates.TemplateResponse(
-        "index.html",
-        {"request": request, "walls": walls, "flags": flags, "lock": lock, "state": state},
+        request, "index.html",
+        {"walls": walls, "flags": flags, "lock": lock, "state": state},
     )
 
 
 # ---------- API ----------
+@app.get("/api/plan.png")
+async def api_plan_png():
+    """Отдать page.png (артефакт этапа 0/kickoff)."""
+    p = ROOT / "out" / "page.png"
+    if not p.is_file():
+        return JSONResponse(
+            {"ok": False, "error": "page.png not found — run `run_all 1-3` first"},
+            status_code=404,
+        )
+    return FileResponse(p, media_type="image/png")
+
+
+@app.get("/api/overlay")
+async def api_overlay():
+    """Вернуть стен + флаги + bbox + мм/пт для overlay-краски."""
+    from walls_2.common import cfg
+
+    c = cfg()
+    x0, y0, x1, y1 = c["sheet"]["plan_area_pt"]
+    walls = jload("walls_v0.json") if (ROOT / "out" / "walls_v0.json").is_file() else []
+    flags = jload("flags.json") if (ROOT / "out" / "flags.json").is_file() else []
+
+    return {
+        "bbox": [x0, y0, x1, y1],
+        "mm_per_pt": c["sheet"]["mm_per_pt"],
+        "page_width_pt": c["sheet"].get("page_width_pt", 2526),
+        "walls": walls,
+        "flags": flags,
+    }
+
+
+class FreezeIn(BaseModel):
+    force: bool = False
+    comment: str = ""
+
+
+@app.post("/api/freeze")
+async def api_freeze(f: FreezeIn):
+    """Вызвать s4_apply.run(freeze=True, force, comment)."""
+    kwargs = {"freeze": True, "force": f.force}
+    sig = inspect.signature(run)
+    if "comment" in sig.parameters:
+        kwargs["comment"] = f.comment
+    ok = run(**kwargs)
+    if not ok:
+        raise HTTPException(400, "freeze rejected: open flags or gate condition")
+    lock_path = STAGE_1_DIR / "LOCK"
+    lock = json.loads(lock_path.read_text(encoding="utf-8")) if lock_path.is_file() else {}
+    return {"ok": True, "lock": lock}
+
+
+@app.post("/api/defer")
+async def api_defer(request: Request):
+    """Отложить флаг через decisions.jsonl с action='defer'."""
+    body = await request.json()
+    flag_id = body.get("flag_id", "")
+    user = body.get("user", os.environ.get("USER", "api"))
+    session = body.get("session", "api")
+
+    # Валидация LOCK
+    lock = _load_lock()
+    if not lock:
+        return JSONResponse({"ok": False, "error": "LOCK not found"}, status_code=400)
+
+    # Валидация: флаг должен быть в списке
+    flag_ids = {f["id"] for f in _load_flags()}
+    if flag_id not in flag_ids:
+        return JSONResponse({"ok": False, "error": f"unknown flag: {flag_id}"}, status_code=400)
+
+    # Флаг не должен уже иметь решения
+    existing = _load_stage1_decisions()
+    if any(r.get("subject", {}).get("id") == flag_id for r in existing):
+        return JSONResponse(
+            {"ok": False, "error": f"flag already decided: {flag_id}"}, status_code=400
+        )
+
+    now = datetime.now(UTC).isoformat()
+    rec = {
+        "schema": 1,
+        "ts": now,
+        "stage": 1,
+        "user": user,
+        "subject": {"kind": "flag", "id": flag_id, "wall_ids": []},
+        "action": ACTIONS_DEFER,
+        "payload": {},
+        "prev": None,
+        "session": session,
+    }
+    new_records = [rec]
+    _compute_prev_chain(new_records)
+    _append_decisions(new_records)
+
+    # Системное событие в events.jsonl
+    journal("api_decision", stage=1, is_decision=False,
+            flag=flag_id, action=ACTIONS_DEFER, session=session)
+
+    # Обновляем состояние
+    state = _load_state()
+    state["cursor"] = (state.get("cursor", 0) + 1) % max(len(flag_ids) + 1, 1)
+    _save_state(state)
+
+    return {"ok": True, "cursor": state["cursor"]}
+
+
+@app.get("/api/state")
+async def api_state_get():
+    state = _load_state()
+    return {"ok": True, "state": state}
+
+
 @app.post("/api/decision")
 async def post_decision(request: Request):
     """POST /api/decision — decision по схеме SPEC §3.3; валидация LOCK + журнал."""
@@ -141,22 +252,6 @@ async def post_decision(request: Request):
     _save_state(state)
 
     return {"ok": True, "cursor": state["cursor"]}
-
-
-@app.post("/api/next-flag")
-async def next_flag():
-    state = _load_state()
-    flags = _load_flags()
-    state["cursor"] = (state.get("cursor", 0) + 1) % max(len(flags), 1)
-    _save_state(state)
-    return {"ok": True, "cursor": state["cursor"], "total": len(flags)}
-
-
-@app.post("/api/state")
-async def post_state(request: Request):
-    state = await request.json()
-    _save_state(state)
-    return {"ok": True, "state": state}
 
 
 if __name__ == "__main__":

@@ -3,78 +3,79 @@
 
 (function() {
     // DOM
-    const svg = document.getElementById('plan-svg');
-    const group = document.getElementById('zoom-pan-group');
+    const overlay = document.getElementById('overlay');
     const queue = document.getElementById('flag-queue');
     const countEl = document.getElementById('queue-count');
     const diffView = document.getElementById('diff-view');
     const diffContent = document.getElementById('diff-content');
     const btnConfirm = document.getElementById('confirm-diff');
     const btnCancel = document.getElementById('cancel-diff');
+    const planImg = document.getElementById('plan');
 
     // Состояние
     let walls = window.__INITIAL_WALLS__ || [];
     let flags = window.__INITIAL_FLAGS__ || [];
     let cursor = window.__INITIAL_STATE__?.cursor || 0;
-    let transform = { x: 0, y: 0, scale: 1 };
-    let isPanning = false;
-    let lastMouse = { x: 0, y: 0 };
     let currentFlagId = null;
+    let overlayData = null;
 
-    // Zoom/pan
-    svg.addEventListener('wheel', (e) => {
-        e.preventDefault();
-        const rect = svg.getBoundingClientRect();
-        const mouseX = e.clientX - rect.left;
-        const mouseY = e.clientY - rect.top;
-        const factor = e.deltaY > 0 ? 0.9 : 1.1;
-        transform.scale = Math.min(Math.max(transform.scale * factor, 0.1), 10);
-        transform.x = mouseX - (mouseX - transform.x) * factor;
-        transform.y = mouseY - (mouseY - transform.y) * factor;
-        applyTransform();
-    }, { passive: false });
-
-    svg.addEventListener('mousedown', (e) => {
-        if (e.button !== 1 && e.button !== 0) return;
-        isPanning = true;
-        lastMouse = { x: e.clientX, y: e.clientY };
-        svg.style.cursor = 'grabbing';
-    });
-
-    window.addEventListener('mousemove', (e) => {
-        if (!isPanning) return;
-        transform.x += e.clientX - lastMouse.x;
-        transform.y += e.clientY - lastMouse.y;
-        lastMouse = { x: e.clientX, y: e.clientY };
-        applyTransform();
-    });
-
-    window.addEventListener('mouseup', () => {
-        isPanning = false;
-        svg.style.cursor = '';
-    });
-
-    function applyTransform() {
-        group.setAttribute('transform',
-            `translate(${transform.x}, ${transform.y}) scale(${transform.scale})`);
+    // Загрузка overlay: стены + флаги + bbox + мм/пт
+    async function loadOverlay() {
+        try {
+            const r = await fetch('/api/overlay');
+            overlayData = await r.json();
+            drawOverlay(overlayData);
+        } catch (e) {
+            // если нет overlay — рисуем на пустом canvas
+            drawOverlay(null);
+        }
     }
 
-    // Отрисовка стен
-    function renderWalls() {
-        group.innerHTML = '';
-        walls.forEach(w => {
-            if (!w.vertices || w.vertices.length < 2) return;
-            const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-            const d = w.vertices.map((v, i) => `${i === 0 ? 'M' : 'L'} ${v[0]} ${v[1]}`).join(' ') + ' Z';
-            path.setAttribute('d', d);
-            path.setAttribute('fill', 'none');
-            path.setAttribute('stroke', '#333');
-            path.setAttribute('stroke-width', '1');
-            path.setAttribute('data-id', w.id);
-            const title = document.createElementNS('http://www.w3.org/2000/svg', 'title');
-            title.textContent = w.id;
-            path.appendChild(title);
-            group.appendChild(path);
+    // Отрисовка overlay на canvas
+    function drawOverlay(data) {
+        const canvas = overlay;
+        const ctx = canvas.getContext('2d');
+        canvas.width = planImg.naturalWidth || 1000;
+        canvas.height = planImg.naturalHeight || 800;
+
+        if (!data) {
+            // без данных — просто пустой холст
+            return;
+        }
+
+        const bbox = data.bbox || [0, 0, 1000, 800];
+        const [x0, y0, x1, y1] = bbox;
+        const w = x1 - x0;
+        const h = y1 - y0;
+        const scale = canvas.width / (w || 1);
+
+        // стены
+        ctx.strokeStyle = 'rgba(0,0,0,0.6)';
+        ctx.lineWidth = 1;
+        (data.walls || []).forEach(wall => {
+            if (!wall.vertices || wall.vertices.length < 2) return;
+            ctx.beginPath();
+            wall.vertices.forEach((v, i) => {
+                const px = (v[0] - x0) * scale;
+                const py = (v[1] - y0) * scale;
+                if (i === 0) ctx.moveTo(px, py);
+                else ctx.lineTo(px, py);
+            });
+            ctx.stroke();
+        });
+
+        // флаги
+        (data.flags || []).forEach(f => {
+            if (!f.x || !f.y) return;
+            const px = (f.x - x0) * scale;
+            const py = (f.y - y0) * scale;
+            ctx.fillStyle = 'red';
+            ctx.beginPath();
+            ctx.arc(px, py, 4, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = '#333';
+            ctx.font = '12px sans-serif';
+            ctx.fillText(f.id, px + 6, py);
         });
     }
 
@@ -101,7 +102,6 @@
     }
 
     function showDiff(flagId) {
-        // Показываем diff того, что изменится
         const flag = flags.find(f => f.id === flagId);
         if (!flag) return;
         diffContent.textContent = JSON.stringify({
@@ -109,17 +109,25 @@
             type: flag.type,
             priority: flag.priority,
             wall_ids: flag.wall_ids,
-            action: 'keep | not_wall | defer | open_passage',
+            action: '1 keep | 2 not_wall | 3 add_wall | 4 thickness',
         }, null, 2);
         diffView.style.display = 'block';
     }
 
-    // Клавиатура
+    // Клавиатура (SPEC §5: клавиатура первична)
     window.addEventListener('keydown', (e) => {
-        if (e.target.tagName === 'INPUT') return;
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
         switch (e.key) {
+            case '1': confirmDecision('keep'); break;
+            case '2': confirmDecision('not_wall'); break;
+            case '3': confirmDecision('add_wall'); break;
+            case '4': confirmDecision('thickness'); break;
+            case 'j': case 'J': nextFlag(); break;
+            case 'k': case 'K': prevFlag(); break;
+            case 's': case 'S': deferFlag(); break;
+            case 'f': case 'F': freezeStage(); break;
             case 'Enter': nextFlag(); break;
-            case ' ': confirmDecision(); e.preventDefault(); break;
+            case ' ': confirmDecision('keep'); e.preventDefault(); break;
             case 'd': case 'D': deferFlag(); break;
             case 'o': case 'O': openPassage(); break;
         }
@@ -127,19 +135,28 @@
 
     function nextFlag() {
         cursor = (cursor + 1) % Math.max(flags.length, 1);
-        saveState({ cursor });
         renderQueue();
         if (flags[cursor]) selectFlag(flags[cursor].id);
     }
 
-    async function confirmDecision() {
+    function prevFlag() {
+        cursor = (cursor - 1 + Math.max(flags.length, 1)) % Math.max(flags.length, 1);
+        renderQueue();
+        if (flags[cursor]) selectFlag(flags[cursor].id);
+    }
+
+    async function confirmDecision(action) {
         if (!currentFlagId) return;
         await fetch('/api/decision', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
-                action: 'keep',
+                schema: 1,
+                ts: new Date().toISOString(),
+                stage: 1,
+                user: 'ui',
                 subject: { kind: 'flag', id: currentFlagId, wall_ids: [] },
+                action: action,
                 payload: {},
                 session: 'ui',
             }),
@@ -152,20 +169,23 @@
         await fetch('/api/defer', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ flag_id: currentFlagId }),
+            body: JSON.stringify({ flag_id: currentFlagId, user: 'ui', session: 'ui' }),
         });
         nextFlag();
     }
 
     async function openPassage() {
         if (!currentFlagId) return;
-        // O — пометить как открытый проход
         await fetch('/api/decision', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
-                action: 'open_passage',
+                schema: 1,
+                ts: new Date().toISOString(),
+                stage: 1,
+                user: 'ui',
                 subject: { kind: 'flag', id: currentFlagId, wall_ids: [] },
+                action: 'defer',
                 payload: { passage: true },
                 session: 'ui',
             }),
@@ -173,19 +193,35 @@
         nextFlag();
     }
 
-    async function saveState(state) {
-        await fetch('/api/state', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(state),
-        });
+    async function freezeStage() {
+        const comment = window.prompt('Комментарий к фиксации (≥20 символов):') || '';
+        if (comment.length < 20) {
+            alert('Комментарий должен быть ≥20 символов');
+            return;
+        }
+        try {
+            const r = await fetch('/api/freeze', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ force: true, comment: comment }),
+            });
+            if (r.ok) {
+                const data = await r.json();
+                alert('Этап 1 зафиксирован: ' + JSON.stringify(data));
+            } else {
+                const err = await r.json();
+                alert('Ошибка: ' + (err.detail || err.error || JSON.stringify(err)));
+            }
+        } catch (e) {
+            alert('Ошибка сети: ' + e.message);
+        }
     }
 
-    btnConfirm.addEventListener('click', confirmDecision);
+    btnConfirm.addEventListener('click', () => confirmDecision('keep'));
     btnCancel.addEventListener('click', () => { diffView.style.display = 'none'; });
 
     // Init
-    renderWalls();
     renderQueue();
     if (flags[cursor]) selectFlag(flags[cursor].id);
+    loadOverlay();
 })();

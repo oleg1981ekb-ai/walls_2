@@ -8,20 +8,18 @@
 </head>
 <body>
     <div id="app">
-        <!-- Левая панель: живой план -->
+        <!-- Левая панель: живой план + overlay -->
         <aside id="plan-panel">
             <h2>План</h2>
             <div id="plan-container">
-                <svg id="plan-svg" viewBox="0 0 1000 800">
-                    <g id="zoom-pan-group">
-                        <!-- walls will be rendered here by JS -->
-                    </g>
-                </svg>
+                <img id="plan" src="/api/plan.png" alt="plan">
+                <canvas id="overlay"></canvas>
             </div>
             <div id="layer-controls">
                 <label><input type="checkbox" id="layer-walls" checked> Стены</label>
                 <label><input type="checkbox" id="layer-flags" checked> Флаги</label>
             </div>
+            <button id="freeze-btn" onclick="freezeStage()">Зафиксировать этап 1</button>
         </aside>
 
         <!-- Правая панель: очередь по неуверенности -->
