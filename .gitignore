@@ -18,4 +18,5 @@ work/
 .vscode/
 *.egg-info/
 out/
+input/
 src/walls_2/out/
