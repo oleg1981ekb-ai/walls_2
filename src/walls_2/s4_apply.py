@@ -15,7 +15,7 @@ from walls_2.s1_walls import write_svg
 
 STAGE_1_DIR = ROOT / "out" / "stage_1"
 DECISIONS_PATH = STAGE_1_DIR / "decisions.jsonl"
-LEGACY_DECISIONS_PATH = ROOT / "out" / "walls_review_decisions.json"
+LEGACY_DECISIONS_PATH = ROOT / "walls_review_decisions.json"
 MANUAL_PATH = ROOT / "wall_decisions.yaml"
 
 ACTIONS_NOT_WALL = "not_wall"
@@ -24,9 +24,22 @@ ACTIONS_THICKNESS = "thickness"
 ACTIONS_KEEP = "keep"
 ACTIONS_DEFER = "defer"
 
+ACTION_ALIASES = {
+    "стена верна": ACTIONS_KEEP,
+    "это не стена": ACTIONS_NOT_WALL,
+    "нужно добавить стену": ACTIONS_ADD_WALL,
+    "изменить толщину": ACTIONS_THICKNESS,
+}
+
 HIGH_PRIORITY = (1, 2)
 DEFER_THRESHOLD = 0.05
 FORCE_MIN_COMMENT = 20
+
+
+def _journal(event, **kw):
+    """Журнал событий этапа 1 — в events.jsonl, чтобы не загрязнять decisions.jsonl (SPEC §2.2)."""
+    kw.pop("stage", None)
+    journal(event, stage=1, file="events.jsonl", **kw)
 
 
 def _sha256_file(path):
@@ -57,17 +70,24 @@ def _load_legacy_decisions():
         raw = json.load(f)
     if not raw:
         return []
+    flags = jload("flags.json")
     records = []
     now = datetime.now(UTC).isoformat()
     for flag_id, action in raw.items():
+        action = ACTION_ALIASES.get(action, action)
+        wall_ids = []
+        # Ищем флаг в загруженных, чтобы взять wall_ids
+        flag_entry = next((f for f in flags if f["id"] == flag_id), None)
+        if flag_entry and flag_entry.get("wall_ids"):
+            wall_ids = flag_entry["wall_ids"]
         records.append({
             "schema": 1,
             "ts": now,
             "stage": 1,
             "user": "legacy_import",
-            "subject": {"kind": "flag", "id": flag_id, "wall_ids": []},
+            "subject": {"kind": "flag", "id": flag_id, "wall_ids": wall_ids},
             "action": action,
-            "payload": {},
+            "payload": {"remove": wall_ids} if action == ACTIONS_NOT_WALL else {},
             "prev": None,
             "session": "legacy_import",
         })
@@ -131,7 +151,10 @@ def _load_stage1_decisions():
         for line in f:
             line = line.strip()
             if line:
-                records.append(json.loads(line))
+                rec = json.loads(line)
+                # Оставляем только записи-решения (имеют action + subject)
+                if "action" in rec and "subject" in rec:
+                    records.append(rec)
     return records
 
 
@@ -185,7 +208,7 @@ def apply_decisions(walls, decisions, session="cli"):
                 walls = [w for w in walls if w["id"] != wid]
                 if len(walls) < before:
                     removed_ids.append(wid)
-                    journal("wall_removed", wall=wid, session=session, stage=1)
+                    _journal("wall_removed", wall=wid, session=session, stage=1)
         elif action == ACTIONS_ADD_WALL:
             add_wall = dict(payload.get("add") or {})
             wid = add_wall.pop("id", None) or f"M{max_manual_num + len(added_walls) + 1:04d}"
@@ -193,7 +216,7 @@ def apply_decisions(walls, decisions, session="cli"):
             wall_entry = dict(id=wid, kind="wall", src="manual", **add_wall)
             walls.append(wall_entry)
             added_walls.append(wid)
-            journal("wall_added", wall=wid, stage=1, session=session, **add_wall)
+            _journal("wall_added", wall=wid, stage=1, session=session, **add_wall)
         elif action == ACTIONS_THICKNESS:
             wid = payload.get("id")
             mm = payload.get("mm")
@@ -202,13 +225,13 @@ def apply_decisions(walls, decisions, session="cli"):
                     old_mm = w["mm"]
                     w["mm"] = mm
                     changed_walls.append((wid, old_mm, mm))
-                    journal("wall_thickness", wall=wid, mm=mm, session=session, stage=1)
+                    _journal("wall_thickness", wall=wid, mm=mm, session=session, stage=1)
                     break
         elif action == ACTIONS_KEEP:
             pass  # без изменений
         elif action == ACTIONS_DEFER:
             deferred_count += 1
-            journal("wall_defer", flag=subject.get("id"), session=session, stage=1)
+            _journal("wall_defer", flag=subject.get("id"), session=session, stage=1)
 
     stats = {
         "removed": len(removed_ids),
@@ -236,7 +259,7 @@ def run(freeze=False, force=False, comment=None):
     manual_decisions = _load_manual_decisions()
 
     if legacy_decisions:
-        journal("legacy_decisions_loaded", count=len(legacy_decisions), session="cli", stage=1)
+        _journal("legacy_decisions_loaded", count=len(legacy_decisions), session="cli", stage=1)
 
     # Объединяем ТОЛЬКО новые решения (legacy + manual) для применения
     new_decisions = legacy_decisions + manual_decisions
@@ -304,9 +327,8 @@ def run(freeze=False, force=False, comment=None):
         _compute_prev_chain(new_records)
         _append_decisions(new_records)
 
-    # Записываем журнал решения для всех (включая stage1 уже существующих)
     for rec in stage1_decisions + new_decisions:
-        journal("flag_decision",
+        _journal("flag_decision",
                 flag=rec.get("subject", {}).get("id", ""),
                 action=rec["action"],
                 session=rec.get("session", "cli"),
@@ -331,7 +353,7 @@ def run(freeze=False, force=False, comment=None):
         after_ids = {w["id"] for w in out_walls}
         removed = list(before_ids - after_ids)
         added = list(after_ids - before_ids)
-        changed = [c[0] for c in stats["changed"]]
+        changed = stats["changed"]
 
         lock = {
             "stage": 1,
@@ -347,14 +369,14 @@ def run(freeze=False, force=False, comment=None):
                 "after": len(out_walls),
                 "removed": len(removed),
                 "added": len(added),
-                "changed": len(changed),
+                "changed": changed,
             },
             "forced": bool(force),
             "comment": comment or "",
         }
         with open(STAGE_1_DIR / "LOCK", "w", encoding="utf-8") as f:
             json.dump(lock, f, ensure_ascii=False, indent=1)
-        journal("walls_frozen", version="1.0", count=len(out_walls),
+        _journal("walls_frozen", version="1.0", count=len(out_walls),
                 forced=bool(force), comment=lock["comment"], session="cli", stage=1)
         print("Модель стен v1.0 зафиксирована: out/stage_1/walls_v1.0.json + LOCK")
     else:
