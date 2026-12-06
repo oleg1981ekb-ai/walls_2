@@ -9,7 +9,6 @@ import json
 import os
 import subprocess
 import sys
-from datetime import UTC, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,7 +35,7 @@ def run() -> int:
 
     # version
     version = "1.0-mvp"
-    created_at = datetime.now(UTC).isoformat().replace("+00:00", "Z")
+    created_at = os.environ.get("MANIFEST_TS", "1970-01-01T00:00:00+00:00")
     user = os.getenv("USER") or os.getenv("USERNAME") or "unknown"
 
     # pdf_sha256

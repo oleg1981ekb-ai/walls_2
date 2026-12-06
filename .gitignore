@@ -42,6 +42,7 @@ out/crop_*.png
 !out/walls_v1.0.svg
 !out/rooms_count.xlsx
 !out/release/MANIFEST.json
+!out/release/MANIFEST.sha256
 !out/openings.json
 !out/rooms_contours.json
 !out/rooms_typed.json
@@ -58,5 +59,3 @@ walls_review_decisions.json
 out/state.json
 
 # Build artifacts (gitignored)
-out/release/MANIFEST.json
-out/release/MANIFEST.sha256
