@@ -10,6 +10,7 @@ Checks:
 Exit codes: 0=ok (may warn), 1=dirty, 2=fingerprint mismatch, 3=policy violation.
 """
 
+import fnmatch
 import hashlib
 import subprocess
 import sys
@@ -18,6 +19,21 @@ from pathlib import Path
 
 def g(*args):
     return subprocess.run(["git", *args], check=False, capture_output=True, text=True)
+
+
+# Regen out/* paths that live in .gitignore (regenerated, not tracked).
+REGEN_OUT_PATTERNS = [
+    "out/stage_*/events.jsonl",
+    "out/stage_*/state.json",
+    "out/page.png",
+    "out/walls_v0.*",
+    "out/dimcheck.json",
+    "out/flags.json",
+]
+
+
+def is_regen_out_path(path: str) -> bool:
+    return any(fnmatch.fnmatch(path, p) for p in REGEN_OUT_PATTERNS)
 
 
 def sha1(text: str) -> str:
@@ -35,8 +51,13 @@ def main():
 
     # --- (1) git status --porcelain=v1 --untracked-files=all ---
     out = g("status", "--porcelain=v1", "--untracked-files=all")
-    if out.stdout.strip():
+    lines = [
+        line for line in out.stdout.splitlines()
+        if line.strip() and not is_regen_out_path(line.split(maxsplit=1)[1].strip())
+    ]
+    if lines:
         print("[FAIL] Dirty working tree: uncommitted changes in tracked files")
+        print("[INFO] unfiltered:", "\n".join(lines))
         sys.exit(1)
 
     # --- (2) tree fingerprint + state-relevant gitignored fingerprints ---
