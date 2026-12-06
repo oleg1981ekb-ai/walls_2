@@ -1,4 +1,5 @@
 # SPEC: подсчёт помещений по PDF-плану
+**Version: 1.1**
 
 ## 1. Назначение и границы
 Система считает помещения на PDF-плане: векторно извлекает стены, находит проёмы, выделяет комнаты и записывает принятые решения в неизменяемый журнал.
@@ -6,7 +7,7 @@
 `docs/provenance/rooms_pipeline_code.md` — provenance-артефакт, не SoT.
 
 ## 2. Решения, зафиксированные заранее
-1. Стены хранятся ВЕКТОРОМ: walls_vN.json — источник правды; walls_vN.svg — для просмотра; растр (page.png, regions.npy) — только фон и промежуточная маска, НЕ результат.
+1. Стены хранятся ВЕКТОРОМ: walls_vN.json — источник правды; walls_vN.svg — для просмотра; растр (page.png) — только фон; regions.npy — промежуточная маска этапа 4, НЕ результат.
 2. Журнал решений append-only: out/stage_<n>/decisions.jsonl, поле prev = sha256 предыдущей записи.
 3. LOCK на каждый этап: {stage, frozen_at, user, input_hash, output_hash, config_hash, decisions_count, deferred_count, diff{before,after,removed,added,changed}, forced, comment}. config_hash — sha256 канонического JSON §3.10, проверяется verify_journal.py.
 4. MANIFEST на выпуске: хэши всех LOCK + pdf_sha256 + config_hash + code_version + подпись.
@@ -89,26 +90,26 @@ session: string; prev: string|null.
 
 | SPEC-этап | Название | Модули (исполняются на этапе) | Артефакты, читаемые на этапе |
 |-----------|----------|-------------------------------|------------------------------|
-| 0 | kickoff: авторазбор | s1_walls.py, s3_flags.py | project.yaml, исходный PDF |
-| 1 | стены | s4_apply.py | walls_vN.json, page.png, regions.npy |
+| 0 | kickoff: авторазбор | s1_walls.py | project.yaml, исходный PDF |
+| 1 | стены | s4_apply.py | walls_vN.json, page.png |
 | 2 | размеры | s2_dimcheck.py | walls_vN.json |
-| 3 | проёмы | s6_openings.py | walls_vN.json, page.png, regions.npy |
+| 3 | проёмы | s6_openings.py | walls_vN.json, page.png |
 | 4 | помещения | s7_contours.py | walls_vN.json |
 | 5 | типы | s8_classify.py, s8b_type_review.py | комнаты (этап 4) |
-| 6 | сборка | s9_apply.py, s10_export.py | артефакты этапов 0–5 |
+| 6 | сборка | s9_apply.py | артефакты этапов 0–5 |
 | 7 | выпуск | s10_export.py, s11_validate.py | все артефакты этапов 0–6 |
 
 Модули исполняются один раз на своём этапе, дальше — только чтение.
 
 ### Этап 0 (kickoff: авторазбор)
 - вход: project.yaml (конфигурация), исходный PDF.
-- выход: walls_vN.json, walls_vN.svg, page.png, regions.npy (промежуточная маска).
+- выход: walls_vN.json, walls_vN.svg, page.png.
 - что делает человек: выбирает PDF, подтверждает запуск авторазбора стен.
 - гейт: нет.
 - DoD: авторазбор завершается без ошибок; читается конфиг project.yaml; walls_vN.json валиден по schema 1.0.
 
 ### Этап 1 (стены)
-- вход: walls_vN.json, page.png, regions.npy (артефакты этапа 0/kickoff).
+- вход: walls_vN.json, page.png (артефакты этапа 0/kickoff).
 - выход: подтверждённые стены / правки в walls_vN.json.
 - что делает человек: проверяет и правчит извлечённые стены на живом плане.
 - гейт: нет.
@@ -122,7 +123,7 @@ session: string; prev: string|null.
 - DoD: размеры вычислены и сохранены (опционально).
 
 ### Этап 3 (проёмы)
-- вход: walls_vN.json, page.png, regions.npy (для визуальной проверки проёмов).
+- вход: walls_vN.json, page.png (для визуальной проверки проёмов).
 - выход: проёмы (opening: id, wall_ids, geom, passage).
 - что делает человек: подтверждает/отклоняет найденные проёмы.
 - гейт: нет.
@@ -130,13 +131,13 @@ session: string; prev: string|null.
 
 ### Этап 4 (помещения)
 - вход: walls_vN.json.
-- выход: комнаты (room: id, contours, type).
+- выход: комнаты (room: id, contours, type), regions.npy (промежуточная маска).
 - что делает человек: проверяет контуры комнат.
 - гейт: нет.
 - DoD: каждая комната имеет id, contours, type.
 
 ### Этап 5 (типы)
-- вход: комнаты (stage 4).
+- вход: комнаты (этап 4).
 - выход: типы комнат (из списка селект).
 - что делает человек: выбирает тип комнаты из списка.
 - гейт: тип помещения выбирается из списка, а не «верно/неверно».
@@ -186,7 +187,7 @@ session: string; prev: string|null.
 | Шаг | Артефакт | Гейт | Ключевое условие |
 |-----|----------|------|------------------|
 | 0 | лог запуска | нет | запуск без ошибок |
-| 1 | walls_vN.json, walls_vN.svg, page.png, regions.npy | нет | JSON — источник правды, растр только фон |
+| 1 | walls_vN.json, walls_vN.svg, page.png | нет | JSON — источник правды, растр только фон |
 | 2 | размеры помещений | нет | размеры вычислены (опционально) |
 | 3 | проёмы (opening) | нет | passage=true не закрыт мостиком |
 | 4 | комнаты (room) | нет | у каждой комнаты id, contours, type |
@@ -198,3 +199,13 @@ session: string; prev: string|null.
 1. Этап 2 (размеры) — включить в основной поток или оставить опциональным просмотром? Варианты: в основной поток / опционально.
 2. Экспорт DXF — реализовывать сейчас или отложить на later? Варианты: сейчас / later.
 3. Пользователь — один или несколько? Варианты: один / несколько.
+
+## 9. Changelog
+### [1.1] — 2026-12-06
+- M1–M4: regions.npy перенесён только на этап 4 (flood-fill); s10_export — только на этап 7; s3_flags убран из этапа 0; s8b_type_review добавлен в этап 5; s11_validate добавлен в этап 7; таблица этапов выровнена с run_all.STEPS.
+- M8, M10: gating и LOCK diff integer приведены к коду (s4_apply.py).
+- m1–m5: детали этапов 0, 1, 3, 4, 5 скорректированы (входы/выходы).
+- SPEC версия 1.0 → 1.1.
+
+### [1.0] — исходная версия
+- Первичная спецификация модели данных (wall, flag, decision, opening, room, LOCK, MANIFEST, RUN, state, config), таблица этапов 0–7, DoD.

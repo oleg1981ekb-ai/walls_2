@@ -20,6 +20,13 @@
 - project.yaml: cfd67734885acdee44d930e2865c9d41e006f1a22693870959b9b9c634411f64
 - test_stage1_apply.py: ddef77239a09f64193961c747f7434e45aa600bfc987c5cb868fdfbf2092f665
 
+## ADR (Architecture Decision Records)
+- ADR-0001-initial-setup.md: (существующий, не изменялся)
+- ADR-0002-state-mechanism.md: (существующий, не изменялся)
+- ADR-0003-wall-data-model.md: e53fa5605ef33ad62ca8257295c5a629a600f85ce3294bf4e5b78278f09b953d
+- ADR-0004-quality-gate-location.md: 1a0acf24eba2f1d8379510bf5610fb30763bbe55678859ec0485156ccb00abec
+- ADR-0005-passage-detection-scope.md: 911e910c1c8bbb1d70915449f11e4cb2e4fc2ab3938b239e303329cece1c3825
+
 Примечание: папка SPEC/ удалена; доменная спецификация — docs/SPEC.md
 (см. AGENTS.md §1). project.yaml создан в корне с относительными путями.
 
@@ -45,6 +52,6 @@ git status --short: 1 untracked (.vscode/)
 Проект кода (15 файлов) ВЫНЕСЁН в src/walls_2/.
 Tests: 7 passed (pytest tests/test_imports.py tests/test_stage1_apply.py)
 Files: 15/15
-spec=docs/SPEC.md sha256=50db88f9cfacfc002312332ea295c8dcf3b3a379baafc0abaa8cd29b6581cada
+spec=docs/SPEC.md sha256=6b61ccce64ade060a6278fcf63389ad9b77bc23dc09a2048ce5c34ca779f1e10
 provenance=docs/provenance/rooms_pipeline_code.md sha256=5355bc7921c024e10bb3c790075c489d2c80e4a0614fbb067d9259815994bb02
 tests=1 passed
