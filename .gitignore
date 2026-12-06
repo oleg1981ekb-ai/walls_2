@@ -45,3 +45,4 @@ out/crop_*.png
 
 input/
 walls_review_decisions.json
+out/state.json
