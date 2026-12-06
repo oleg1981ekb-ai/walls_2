@@ -31,14 +31,14 @@ BASE = ROOT / "out"
 STAGE_1_DIR = BASE / "stage_1"
 DECISIONS_PATH = STAGE_1_DIR / "decisions.jsonl"
 STATE_PATH = BASE / "state.json"
-WALLS_V0_PATH = ROOT / "walls_v0.json"
-FLAGS_PATH = ROOT / "flags.json"
+WALLS_V0_PATH = BASE / "walls_v0.json"
+FLAGS_PATH = BASE / "flags.json"
 LOCK_PATH = STAGE_1_DIR / "LOCK"
 
 templates = Jinja2Templates(directory="templates")
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
-KNOWN_ACTIONS = {"keep", "not_wall", "add_wall", "thickness", "defer"}
+KNOWN_ACTIONS = {"keep", "not_wall", "add_wall", "thickness", "defer", "passage_pending"}
 
 
 def _load_walls():
