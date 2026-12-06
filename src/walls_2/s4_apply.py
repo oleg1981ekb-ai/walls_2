@@ -258,11 +258,12 @@ def run(freeze=False, force=False, comment=None):
     legacy_decisions = _load_legacy_decisions()
     manual_decisions = _load_manual_decisions()
 
-    if legacy_decisions:
-        _journal("legacy_decisions_loaded", count=len(legacy_decisions), session="cli", stage=1)
-
     # Объединяем ТОЛЬКО новые решения (legacy + manual) для применения
-    new_decisions = legacy_decisions + manual_decisions
+    stage1_flag_ids = {rec.get("subject", {}).get("id") for rec in stage1_decisions}
+    new_legacy = [r for r in legacy_decisions if r.get("subject", {}).get("id") not in stage1_flag_ids]
+    if new_legacy:
+        _journal("legacy_decisions_loaded", count=len(new_legacy), session="cli", stage=1)
+    new_decisions = new_legacy + manual_decisions
 
     # Применяем ТОЛЬКО новые решения к модели
     walls, stats = apply_decisions(walls, new_decisions, session="cli")
