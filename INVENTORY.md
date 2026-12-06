@@ -1,9 +1,9 @@
 # INVENTORY
 
 ## Файлы проекта (рекурсивно, кроме out/ и .git/)
-Найдено: 37 файлов (без .git, без out)
+Найдено: 40 файлов (без .git, без out)
 Ожидалось 15 (14 .py + 1 .yaml) — ВСЕ НАЙДЕНЫ:
-- app.py: fdcb1d95a9032bd9a35e41b73e9d1fde02c0c63d6fb6b5b342a740847fb2c15f
+- app.py: 66edfbcd07abebbb098b707a8f2a9d943194af5f679ec7ec9d8ec0f403d03ed3
 - common.py: be412c9e9510f13d5556322c76e7fe2c5468734c33e0747d199d60e720fc5299
 - s1_walls.py: 19018b346280d4285e74b89ba1d838fe4a07cd9b522e470e5af5f380b10e0a8a
 - s2_dimcheck.py: 08f173f499a6c6d3cc94e44d38dc43d29948887be36478e00213b81a497f7030
@@ -21,6 +21,9 @@
 - project.yaml: cfd67734885acdee44d930e2865c9d41e006f1a22693870959b9b9c634411f64
 - test_stage1_apply.py: a206950451d0847d4096049c18d4e68e18586632fcddef0811d96a1fcf209e1a
 - test_verify_journal.py: 8446ab49cdc5367adc0a9acd35b20b706d41dc2a2fe45db505f42f4e634d7d2c
+- test_app.py: 8fb3d0c7a86ae695ea4e6188e858f060d3a01a5b5de851ca876dff35a93ce666
+- tests/conftest.py: 05553dcabb74274eaf75492cf74ea14851a79fab4efb62ee46825d8a0cbb9ca5
+- pyproject.toml: 4cc5cba63b10d6c000522525689af15eae9da5149cf3931e60d7512104652543
 - scripts/verify_journal.py: 3520773d7c19ebe3d1fe2b1bd4896004942a0aa05ff8f04285d510579aac2142
 
 ## ADR (Architecture Decision Records)
@@ -56,11 +59,15 @@ git status --short: 1 untracked (.vscode/)
 - out/stage_*/events.jsonl, out/stage_*/state.json, out/*.png, out/*.json (regen), out/walls_v0.* — gitignored
 - out/stage_0/events.jsonl — tracked (kickoff audit)
 - out/journal.jsonl (legacy flat) — удалён
+- d1_audit: F0001-F0003 (D1, walls_review_decisions.json) → F0085-F0087
+  (legacy_import 2026-12-06T13:22:59, session=legacy_import);
+  wall_ids preserved: V0023, V0025, V0028; LOCK.diff.removed=3;
+  see TASK 5 V6 (semantic verify) + original_flag_id
 
 ## Вывод
 Проект кода (15 файлов) ВЫНЕСЁН в src/walls_2/ + app.py (FastAPI).
-Tests: 13 passed (pytest tests/test_imports.py tests/test_stage1_apply.py tests/test_verify_journal.py)
-Files: 15/15 + app.py
+Tests: 21 passed (pytest tests/test_imports.py tests/test_stage1_apply.py tests/test_verify_journal.py tests/test_app.py)
+Files: 15/15 + app.py + test_app.py + conftest.py
 spec=docs/SPEC.md sha256=6b61ccce64ade060a6278fcf63389ad9b77bc23dc09a2048ce5c34ca779f1e10
 provenance=docs/provenance/rooms_pipeline_code.md sha256=5355bc7921c024e10bb3c790075c489d2c80e4a0614fbb067d9259815994bb02
-tests=13 passed
+tests=21 passed

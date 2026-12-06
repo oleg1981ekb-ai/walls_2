@@ -36,3 +36,5 @@ exclude = ["src/walls_2/.venv", "src/walls_2/.pytest_cache", "src/walls_2/.ruff_
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
