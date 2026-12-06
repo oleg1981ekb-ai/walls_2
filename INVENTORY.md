@@ -59,6 +59,10 @@ git status --short: 1 untracked (.vscode/)
 - out/stage_*/events.jsonl, out/stage_*/state.json, out/*.png, out/*.json (regen), out/walls_v0.* — gitignored
 - out/stage_0/events.jsonl — tracked (kickoff audit)
 - out/journal.jsonl (legacy flat) — удалён
+- d1_audit: F0001-F0003 (D1, walls_review_decisions.json) → F0085-F0087
+  (legacy_import 2026-12-06T13:22:59, session=legacy_import);
+  wall_ids preserved: V0023, V0025, V0028; LOCK.diff.removed=3;
+  see TASK 5 V6 (semantic verify) + original_flag_id
 
 ## Вывод
 Проект кода (15 файлов) ВЫНЕСЁН в src/walls_2/ + app.py (FastAPI).
