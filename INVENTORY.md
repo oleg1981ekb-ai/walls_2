@@ -19,6 +19,8 @@
 - run_all.py: b9f5ca34240b4bd2550f885fc3d4e53f81ff367464aa1d91b6b85cda5a6efed7
 - project.yaml: cfd67734885acdee44d930e2865c9d41e006f1a22693870959b9b9c634411f64
 - test_stage1_apply.py: a206950451d0847d4096049c18d4e68e18586632fcddef0811d96a1fcf209e1a
+- test_verify_journal.py: 8446ab49cdc5367adc0a9acd35b20b706d41dc2a2fe45db505f42f4e634d7d2c
+- scripts/verify_journal.py: 3520773d7c19ebe3d1fe2b1bd4896004942a0aa05ff8f04285d510579aac2142
 
 ## ADR (Architecture Decision Records)
 - ADR-0001-initial-setup.md: (существующий, не изменялся)
@@ -50,8 +52,8 @@ git status --short: 1 untracked (.vscode/)
 
 ## Вывод
 Проект кода (15 файлов) ВЫНЕСЁН в src/walls_2/.
-Tests: 9 passed (pytest tests/test_imports.py tests/test_stage1_apply.py)
+Tests: 13 passed (pytest tests/test_imports.py tests/test_stage1_apply.py tests/test_verify_journal.py)
 Files: 15/15
 spec=docs/SPEC.md sha256=6b61ccce64ade060a6278fcf63389ad9b77bc23dc09a2048ce5c34ca779f1e10
 provenance=docs/provenance/rooms_pipeline_code.md sha256=5355bc7921c024e10bb3c790075c489d2c80e4a0614fbb067d9259815994bb02
-tests=1 passed
+tests=13 passed
