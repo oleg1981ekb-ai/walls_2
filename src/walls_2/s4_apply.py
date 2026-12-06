@@ -185,7 +185,7 @@ def apply_decisions(walls, decisions, session="cli"):
                 walls = [w for w in walls if w["id"] != wid]
                 if len(walls) < before:
                     removed_ids.append(wid)
-                    journal("wall_removed", wall=wid, session=session)
+                    journal("wall_removed", wall=wid, session=session, stage=1)
         elif action == ACTIONS_ADD_WALL:
             add_wall = dict(payload.get("add") or {})
             wid = add_wall.pop("id", None) or f"M{max_manual_num + len(added_walls) + 1:04d}"
@@ -193,7 +193,7 @@ def apply_decisions(walls, decisions, session="cli"):
             wall_entry = dict(id=wid, kind="wall", src="manual", **add_wall)
             walls.append(wall_entry)
             added_walls.append(wid)
-            journal("wall_added", wall=wid, **add_wall, session=session)
+            journal("wall_added", wall=wid, stage=1, session=session, **add_wall)
         elif action == ACTIONS_THICKNESS:
             wid = payload.get("id")
             mm = payload.get("mm")
@@ -202,13 +202,13 @@ def apply_decisions(walls, decisions, session="cli"):
                     old_mm = w["mm"]
                     w["mm"] = mm
                     changed_walls.append((wid, old_mm, mm))
-                    journal("wall_thickness", wall=wid, mm=mm, session=session)
+                    journal("wall_thickness", wall=wid, mm=mm, session=session, stage=1)
                     break
         elif action == ACTIONS_KEEP:
             pass  # без изменений
         elif action == ACTIONS_DEFER:
             deferred_count += 1
-            journal("wall_defer", flag=subject.get("id"), session=session)
+            journal("wall_defer", flag=subject.get("id"), session=session, stage=1)
 
     stats = {
         "removed": len(removed_ids),
@@ -236,7 +236,7 @@ def run(freeze=False, force=False, comment=None):
     manual_decisions = _load_manual_decisions()
 
     if legacy_decisions:
-        journal("legacy_decisions_loaded", count=len(legacy_decisions), session="cli")
+        journal("legacy_decisions_loaded", count=len(legacy_decisions), session="cli", stage=1)
 
     # Объединяем ТОЛЬКО новые решения (legacy + manual) для применения
     new_decisions = legacy_decisions + manual_decisions
@@ -309,7 +309,8 @@ def run(freeze=False, force=False, comment=None):
         journal("flag_decision",
                 flag=rec.get("subject", {}).get("id", ""),
                 action=rec["action"],
-                session=rec.get("session", "cli"))
+                session=rec.get("session", "cli"),
+                stage=1)
 
     # Фиксация v1.0
     if freeze:
@@ -354,7 +355,7 @@ def run(freeze=False, force=False, comment=None):
         with open(STAGE_1_DIR / "LOCK", "w", encoding="utf-8") as f:
             json.dump(lock, f, ensure_ascii=False, indent=1)
         journal("walls_frozen", version="1.0", count=len(out_walls),
-                forced=bool(force), comment=lock["comment"], session="cli")
+                forced=bool(force), comment=lock["comment"], session="cli", stage=1)
         print("Модель стен v1.0 зафиксирована: out/stage_1/walls_v1.0.json + LOCK")
     else:
         # Сохраняем обновлённые стены тоже как v0 (для продолжения)

@@ -66,7 +66,7 @@ def run(walls_file="walls_v1.0.json"):
     np.save(OUT / "regions.npy", lab)
     jsave("rooms_contours.json", rooms)
     frag = sum(1 for r in rooms if r["fragment"])
-    journal("contours", rooms=len(rooms), fragments=frag, closed_openings=closed)
+    journal("contours", stage=4, rooms=len(rooms), fragments=frag, closed_openings=closed)
     print(f"Этап 7: областей {len(rooms)} (обломков-полос {frag}), закрыто проёмов {closed}")
 
 

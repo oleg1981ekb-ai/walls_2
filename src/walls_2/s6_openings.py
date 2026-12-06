@@ -61,7 +61,7 @@ def run(walls_file="walls_v1.0.json"):
     cnt = {}
     for r in res:
         cnt[r["status"]] = cnt.get(r["status"], 0) + 1
-    journal("openings", total=len(res), marks=len(mk), **cnt)
+    journal("openings", stage=3, total=len(res), marks=len(mk), **cnt)
     print(f"Этап 6: отметок {len(mk)}, проёмов-разрывов {len(res)}: {cnt}")
 
 
