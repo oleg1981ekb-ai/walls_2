@@ -1,5 +1,6 @@
 """Общие функции проекта. Папка проекта задаётся переменной ROOMS_PROJECT (по умолчанию — корень проекта с pyproject.toml)."""
 import datetime
+import hashlib
 import json
 import os
 import pathlib
@@ -40,12 +41,27 @@ def jsave(name, obj):
         json.dump(obj, f, ensure_ascii=False, indent=1)
 
 
-def journal(event, stage=0, file="decisions.jsonl", **kw):
-    """Журнал решений: каждая правка модели записывается сюда и не стирается."""
+def _sha256_text(text):
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def journal(event, stage=0, is_decision=False, **kw):
+    """Журнал: is_decision=True → out/stage_<n>/decisions.jsonl (с цепочкой prev);
+    is_decision=False → out/stage_<n>/events.jsonl (системные события, без цепочки)."""
     rec = dict(ts=datetime.datetime.now().isoformat(timespec="seconds"), event=event, **kw)
     stage_dir = OUT / f"stage_{stage}"
     stage_dir.mkdir(parents=True, exist_ok=True)
-    with open(stage_dir / file, "a", encoding="utf-8") as f:
+    if is_decision:
+        path = stage_dir / "decisions.jsonl"
+        prev = None
+        if path.exists():
+            lines = [ln for ln in path.read_text(encoding="utf-8").splitlines() if ln.strip()]
+            if lines:
+                prev = _sha256_text(lines[-1])
+        rec["prev"] = prev
+    else:
+        path = stage_dir / "events.jsonl"
+    with open(path, "a", encoding="utf-8") as f:
         f.write(json.dumps(rec, ensure_ascii=False) + "\n")
 
 
