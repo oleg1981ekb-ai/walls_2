@@ -39,7 +39,7 @@ FORCE_MIN_COMMENT = 20
 def _journal(event, **kw):
     """Журнал событий этапа 1 — в events.jsonl, чтобы не загрязнять decisions.jsonl (SPEC §2.2)."""
     kw.pop("stage", None)
-    journal(event, stage=1, file="events.jsonl", **kw)
+    journal(event, stage=1, is_decision=False, **kw)
 
 
 def _sha256_file(path):

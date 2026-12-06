@@ -118,7 +118,7 @@ def run():
     jsave("walls_v0.json", walls)
     write_svg(walls)
     n = {k: sum(1 for w in walls if w["mm"] == k) for k in sorted({w["mm"] for w in walls})}
-    journal("walls_v0_built", count=len(walls), by_thickness=n)
+    journal("walls_v0_built", count=len(walls), by_thickness=n, is_decision=False)
     print(f"Этап 1: стен {len(walls)}, по толщине (мм): {n}")
 
 

@@ -17,7 +17,31 @@ work/
 
 .vscode/
 *.egg-info/
-out/
+
+# out/: регенерируемое (gitignored)
+out/*.png
+out/*.npy
+out/walls_v0.json
+out/walls_v0.svg
+out/walls_current.json
+out/walls_current.svg
+out/dimcheck.json
+out/flags.json
+out/walls_review.html
+out/types_*.html
+out/journal.jsonl
+out/stage_*/events.jsonl
+!out/stage_0/events.jsonl
+out/stage_*/state.json
+out/crop_*.png
+
+# out/: аудит и артефакты (tracked — не игнорировать)
+# out/stage_*/decisions.jsonl   ← tracked
+# out/stage_*/LOCK              ← tracked
+# out/walls_v1.0.json           ← tracked
+# out/walls_v1.0.svg            ← tracked
+# out/rooms_count.xlsx          ← tracked (future)
+# out/release/MANIFEST.json     ← tracked (future)
+
 input/
-src/walls_2/out/
 walls_review_decisions.json

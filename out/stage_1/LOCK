@@ -1,0 +1,19 @@
+{
+ "stage": 1,
+ "frozen_at": "2026-12-06T13:22:59.409364+00:00",
+ "user": "test",
+ "input_hash": "2134f7534a592605d51a056f857d847ad4ff31873e328162c6bdc98235db19ab",
+ "output_hash": "936f239f1938c2e0c48e4f10af3d6377ab15da0fb5d3b2b12c79f57beb7147cf",
+ "config_hash": "d26b130eaa0bdd8d42a9acefcd94160f5b468ea2e87c4b0001abde3dc95ac10d",
+ "decisions_count": 3,
+ "deferred_count": 0,
+ "diff": {
+  "before": 1271,
+  "after": 1268,
+  "removed": 3,
+  "added": 0,
+  "changed": 0
+ },
+ "forced": true,
+ "comment": "D2 test: 3 short_wall removed (F0085-F0087 removed, v1.0=1268)"
+}
