@@ -51,13 +51,25 @@ def main():
 
     # --- (1) git status --porcelain=v1 --untracked-files=all ---
     out = g("status", "--porcelain=v1", "--untracked-files=all")
-    lines = [
-        line for line in out.stdout.splitlines()
-        if line.strip() and not is_regen_out_path(line.split(maxsplit=1)[1].strip())
-    ]
-    if lines:
+    raw_lines = out.stdout.splitlines()
+
+    def _clean_path(p: str) -> str:
+        p = p.strip()
+        if len(p) >= 2 and p[0] == '"' and p[-1] == '"':
+            p = p[1:-1]
+        return p
+
+    def _is_regen(line: str) -> bool:
+        parts = line.split(maxsplit=1)
+        if len(parts) < 2:
+            return False
+        path = _clean_path(parts[1])
+        return any(fnmatch.fnmatch(path, p) for p in REGEN_OUT_PATTERNS)
+
+    dirty = [ln for ln in raw_lines if ln.strip() and not _is_regen(ln)]
+    if dirty:
         print("[FAIL] Dirty working tree: uncommitted changes in tracked files")
-        print("[INFO] unfiltered:", "\n".join(lines))
+        print("[INFO] unfiltered:", "\n".join(raw_lines))
         sys.exit(1)
 
     # --- (2) tree fingerprint + state-relevant gitignored fingerprints ---
