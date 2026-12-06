@@ -344,9 +344,9 @@ def run(freeze=False, force=False, comment=None):
             "diff": {
                 "before": len(jload("walls_v0.json")),
                 "after": len(out_walls),
-                "removed": removed,
-                "added": added,
-                "changed": changed,
+                "removed": len(removed),
+                "added": len(added),
+                "changed": len(changed),
             },
             "forced": bool(force),
             "comment": comment or "",

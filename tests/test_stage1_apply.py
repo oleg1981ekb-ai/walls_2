@@ -118,3 +118,37 @@ def test_canonical_json_stable():
     obj = {"b": 2, "a": 1, "nested": {"z": "щ", "y": [3, 1]}}
     cj = _canonical_json(obj)
     assert cj == '{"a": 1, "b": 2, "nested": {"y": [3, 1], "z": "щ"}}'
+
+
+def test_flag_has_no_stage_or_user():
+    """Verify that flags built by s3_flags contain no stage or user fields."""
+    from walls_2.s3_flags import _geom_short_wall, _make_flag
+    geom = _geom_short_wall({"orient": "v", "c": 100.0, "mm": 120.0, "a": 0.0, "b": 10.0})
+    flag = _make_flag("short_wall", 1.0, 2.0, "test", ["V0001"], geom)
+    assert "stage" not in flag
+    assert "user" not in flag
+    assert flag["schema"] == 1
+
+
+def test_lock_diff_is_int():
+    """Verify that apply_decisions produces integer counts for diff removed/added/changed."""
+    walls = [
+        _make_wall("V0001", "v", 100.0, 120, 0.0, 50.0),
+        _make_wall("V0002", "v", 150.0, 200, 10.0, 40.0),
+        _make_wall("V0003", "v", 200.0, 100, 0.0, 60.0),
+    ]
+    decisions = [
+        {
+            "schema": 1, "ts": "2026-12-05T00:00:00", "stage": 1,
+            "user": "test",
+            "subject": {"kind": "flag", "id": "F0001", "wall_ids": ["V0002"]},
+            "action": ACTIONS_NOT_WALL,
+            "payload": {"remove": ["V0002"]},
+            "prev": None, "session": "test",
+        }
+    ]
+    _new_walls, stats = apply_decisions(walls, decisions)
+    assert isinstance(stats["removed"], int)
+    assert stats["removed"] == 1
+    assert isinstance(stats["added"], int)
+    assert isinstance(stats["changed"], int)

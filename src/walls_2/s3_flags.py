@@ -27,6 +27,17 @@ def _geom_short_wall(w):
     }
 
 
+def _make_flag(flag_type, x, y, text, wall_ids, geom):
+    return {
+        "type": flag_type,
+        "x": x, "y": y,
+        "text": text,
+        "schema": 1,
+        "wall_ids": wall_ids,
+        "geom": geom,
+    }
+
+
 def run(make_cards=True, limit=150, include_short=False):
     c = cfg()
     k = mm_per_pt(c)
@@ -38,14 +49,11 @@ def run(make_cards=True, limit=150, include_short=False):
         if r["status"] == "стена не найдена":
             i = 0 if r["ends"][0] is False else 1
             x, y = (r["t"][i], r["line"]) if r["orient"] == "h" else (r["line"], r["t"][i])
-            flags.append({
-                "type": "dim_no_wall",
-                "x": x, "y": y,
-                "text": f"Размер {r['span_mm']} мм: у засечки нет стены в модели",
-                "stage": 3, "schema": 1, "user": "",
-                "wall_ids": [],
-                "geom": _geom_dim_no_wall(x, y, r["span_mm"], i),
-            })
+            flags.append(_make_flag(
+                "dim_no_wall", x, y,
+                f"Размер {r['span_mm']} мм: у засечки нет стены в модели",
+                [], _geom_dim_no_wall(x, y, r["span_mm"], i),
+            ))
     # 2) зазоры между концами стен на одной оси (неплотные стыки)
     by_axis = {}
     for w in walls:
@@ -57,27 +65,23 @@ def run(make_cards=True, limit=150, include_short=False):
             if 0 < gap <= fl["junction_gap_max_mm"]:
                 mid = (p["b"] + q["a"]) / 2
                 x, y = (p["c"], mid) if o == "v" else (mid, p["c"])
-                flags.append({
-                    "type": "junction_gap",
-                    "x": x, "y": y,
-                    "text": f"Зазор {gap:.0f} мм между концами стен",
-                    "stage": 3, "schema": 1, "user": "",
-                    "wall_ids": [p["id"], q["id"]],
-                    "geom": _geom_junction_gap(p, q, int(gap)),
-                })
+                flags.append(_make_flag(
+                    "junction_gap", x, y,
+                    f"Зазор {gap:.0f} мм между концами стен",
+                    [p["id"], q["id"]],
+                    _geom_junction_gap(p, q, int(gap)),
+                ))
     # 3) короткие обрывы: возможно, не стена
     for w in walls:
         if (w["b"] - w["a"]) * k < fl["short_wall_max_mm"] and w["mm"] != 400:
             mid = (w["a"] + w["b"]) / 2
             x, y = (w["c"], mid) if w["orient"] == "v" else (mid, w["c"])
-            flags.append({
-                "type": "short_wall",
-                "x": x, "y": y,
-                "text": f"Короткий участок {(w['b'] - w['a']) * k:.0f} мм, толщина {w['mm']} мм",
-                "stage": 3, "schema": 1, "user": "",
-                "wall_ids": [w["id"]],
-                "geom": _geom_short_wall(w),
-            })
+            flags.append(_make_flag(
+                "short_wall", x, y,
+                f"Короткий участок {(w['b'] - w['a']) * k:.0f} мм, толщина {w['mm']} мм",
+                [w["id"]],
+                _geom_short_wall(w),
+            ))
     for n, f in enumerate(sorted(flags, key=lambda f: PRIORITY[f["type"]]), 1):
         f["id"] = f"F{n:04d}"
         f["priority"] = PRIORITY[f["type"]]
