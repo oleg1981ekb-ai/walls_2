@@ -66,7 +66,7 @@ def run():
     for r in rooms:
         cnt[r["type"]] = cnt.get(r["type"], 0) + 1
     low = sum(1 for r in rooms if r["confidence"] == "низкая")
-    journal("classified", **cnt)
+    journal("classified", stage=5, **cnt)
     print(f"Этап 8а: {cnt}; низкая уверенность: {low}")
     # контрольная сверка счётчиков: санузлов должно быть столько же, сколько вентблоков с проёмом 3
     nb = cnt.get("Санузел", 0)

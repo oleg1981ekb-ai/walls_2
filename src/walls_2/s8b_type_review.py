@@ -21,7 +21,7 @@ def run():
         review.build_page(slug, f"Проверка типа: {t} ({len(items)})", items,
                           ["верно", "неверный тип", "объединить с соседним", "не считать"])
         print(f"  {t}: {len(items)} карточек -> out/{slug}.html")
-    journal("type_review_built", types=types)
+    journal("type_review_built", stage=5, types=types)
 
 
 if __name__ == "__main__":

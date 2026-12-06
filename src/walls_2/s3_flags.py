@@ -91,7 +91,7 @@ def run(make_cards=True, limit=150, include_short=False):
     cnt = {}
     for f in flags:
         cnt[f["type"]] = cnt.get(f["type"], 0) + 1
-    journal("flags_built", total=len(flags), **cnt)
+    journal("flags_built", stage=0, total=len(flags), **cnt)
     print(f"Этап 3: флагов {len(flags)}: {cnt}")
     if make_cards:
         png, sc = review.render_page(200)

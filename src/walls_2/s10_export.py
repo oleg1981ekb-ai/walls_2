@@ -70,7 +70,7 @@ def run():
     excel(rooms)
     numbered_plan(rooms)
     cnt = Counter(r["type"] for r in rooms)
-    journal("exported", total=len(rooms), **cnt)
+    journal("exported", stage=7, total=len(rooms), **cnt)
     print(f"Этап 10: помещений {len(rooms)}: {dict(cnt)}; out/rooms_count.xlsx, out/plan_numbered.png")
 
 

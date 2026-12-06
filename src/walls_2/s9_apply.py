@@ -16,23 +16,23 @@ def run():
     for f in glob.glob(str(ROOT / "types_*_decisions.json")):
         for rid, act in json.load(open(f, encoding="utf-8")).items():
             status[rid] = act
-            journal("room_decision", room=rid, action=act)
+            journal("room_decision", stage=6, room=rid, action=act)
     p = ROOT / "rooms_decisions.yaml"
     man = (yaml.safe_load(open(p, encoding="utf-8")) if p.exists() else None) or {}
     for rid, t in (man.get("type") or {}).items():
         if rid in rooms:
             rooms[rid]["type"], rooms[rid]["confidence"] = t, "подтверждено вручную"
-            journal("room_type", room=rid, type=t)
+            journal("room_type", stage=6, room=rid, type=t)
     for a, b in man.get("merge") or []:
         if a in rooms and b in rooms:
             ra, rb = rooms[a], rooms.pop(b)
             ra["polygon"] += rb["polygon"]
             ra["area_m2"] = round(ra["area_m2"] + rb["area_m2"], 2)
             ra["merged_with"] = ra.get("merged_with", []) + [b]
-            journal("room_merge", a=a, b=b)
+            journal("room_merge", stage=6, a=a, b=b)
     for rid in man.get("exclude") or []:
         if rooms.pop(rid, None):
-            journal("room_excluded", room=rid)
+            journal("room_excluded", stage=6, room=rid)
     final = []
     for r in rooms.values():
         if r["type"] == "обломок" or status.get(r["id"]) == "не считать":

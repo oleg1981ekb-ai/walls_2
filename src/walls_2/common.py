@@ -40,10 +40,12 @@ def jsave(name, obj):
         json.dump(obj, f, ensure_ascii=False, indent=1)
 
 
-def journal(event, **kw):
+def journal(event, stage=0, file="decisions.jsonl", **kw):
     """Журнал решений: каждая правка модели записывается сюда и не стирается."""
     rec = dict(ts=datetime.datetime.now().isoformat(timespec="seconds"), event=event, **kw)
-    with open(OUT / "journal.jsonl", "a", encoding="utf-8") as f:
+    stage_dir = OUT / f"stage_{stage}"
+    stage_dir.mkdir(parents=True, exist_ok=True)
+    with open(stage_dir / file, "a", encoding="utf-8") as f:
         f.write(json.dumps(rec, ensure_ascii=False) + "\n")
 
 
