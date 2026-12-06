@@ -5,6 +5,8 @@ SPEC §5 UX + API: POST /api/decision — валидирует decision по с�
 """
 from __future__ import annotations
 
+import json
+
 from fastapi import FastAPI, Request
 from fastapi.responses import HTMLResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
@@ -47,7 +49,8 @@ def _load_flags():
 
 def _load_lock():
     if LOCK_PATH.exists():
-        return jload("LOCK")
+        with open(LOCK_PATH, encoding="utf-8") as f:
+            return json.load(f)
     return None
 
 
