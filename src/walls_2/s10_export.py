@@ -2,6 +2,7 @@
 Номера ставятся в самую просторную точку каждого помещения (pole), поэтому центрируются автоматически.
 Результат: out/rooms_count.xlsx и out/plan_numbered.png."""
 from collections import Counter
+from pathlib import Path
 
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
@@ -9,6 +10,51 @@ from PIL import Image, ImageDraw, ImageFont
 
 from walls_2 import review
 from walls_2.common import OUT, cfg, jload, journal
+
+
+def _pick_font(size: int = 22):
+    """Кросс-платформенный выбор шрифта: matplotlib DejaVu → системные пути → default."""
+    candidates: list[tuple[str, int]] = []
+    # 1) matplotlib.font_manager (опциональная зависимость)
+    matplotlib_font = _matplotlib_font_path()
+    if matplotlib_font:
+        candidates.append((matplotlib_font, 0))
+    # 2) системные пути
+    for font_path in [
+        "/System/Library/Fonts/Supplemental/Arial Bold.ttf",   # macOS
+        "/Library/Fonts/Arial Bold.ttf",                        # macOS
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", # Linux
+        "C:/Windows/Fonts/arialbd.ttf",                         # Windows
+        "C:/Windows/Fonts/arial.ttf",
+    ]:
+        if Path(font_path).is_file():
+            candidates.append((font_path, 0))
+    # 3) пробуем кандидаты
+    for path, idx in candidates:
+        font = _try_load_font(path, size, idx)
+        if font is not None:
+            return font
+    # 4) fallback: PIL default scalable (Pillow >= 10)
+    try:
+        return ImageFont.load_default(size=size)
+    except TypeError:
+        return ImageFont.load_default()
+
+
+def _matplotlib_font_path():
+    try:
+        from matplotlib import font_manager
+    except ImportError:
+        return None
+    p = font_manager.findfont("DejaVu Sans", fallback_to_default=False)
+    return p if p and Path(p).is_file() else None
+
+
+def _try_load_font(path: str, size: int, idx: int):
+    try:
+        return ImageFont.truetype(path, size, index=idx)
+    except OSError:
+        return None
 
 SECTIONS = [("Номера", ["Гостиничный номер"]), ("Санузлы и прихожие", ["Санузел", "Прихожая"]),
             ("Коридоры", ["Коридор"]), ("Лестничное ядро", ["Лестница", "Лифтовый холл"]),
@@ -54,7 +100,7 @@ def numbered_plan(rooms):
     png, sc = review.render_page(150)
     im = Image.open(png).convert("RGB")
     d = ImageDraw.Draw(im)
-    f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 22)
+    f = _pick_font(22)
     for r in rooms:
         x, y = r["pole"][0] * sc, r["pole"][1] * sc
         col = COLORS.get(r["type"], (60, 60, 60))
