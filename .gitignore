@@ -56,3 +56,7 @@ out/crop_*.png
 input/
 walls_review_decisions.json
 out/state.json
+
+# Build artifacts (gitignored)
+out/release/MANIFEST.json
+out/release/MANIFEST.sha256
