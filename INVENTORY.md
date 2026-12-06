@@ -18,7 +18,7 @@
 - review.py: 7c92a2982fa0b63989209665c4b677ac483f2c1327f30e3c3ad2b069af7bf9f5
 - run_all.py: b9f5ca34240b4bd2550f885fc3d4e53f81ff367464aa1d91b6b85cda5a6efed7
 - project.yaml: cfd67734885acdee44d930e2865c9d41e006f1a22693870959b9b9c634411f64
-- test_stage1_apply.py: 120bba82da245949a1357657f769fac099222e4ef6cf67764aa86fe9ea9fdeb4
+- test_stage1_apply.py: a206950451d0847d4096049c18d4e68e18586632fcddef0811d96a1fcf209e1a
 
 ## ADR (Architecture Decision Records)
 - ADR-0001-initial-setup.md: (существующий, не изменялся)
