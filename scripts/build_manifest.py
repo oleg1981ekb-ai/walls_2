@@ -9,7 +9,7 @@ import json
 import os
 import subprocess
 import sys
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,7 +36,7 @@ def run() -> int:
 
     # version
     version = "1.0-mvp"
-    created_at = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    created_at = datetime.now(UTC).isoformat().replace("+00:00", "Z")
     user = os.getenv("USER") or os.getenv("USERNAME") or "unknown"
 
     # pdf_sha256
@@ -48,7 +48,7 @@ def run() -> int:
     config_hash = sha256_text(canonical_yaml(cfg_path)) if cfg_path.is_file() else "MISSING"
 
     # code_version
-    git_rev = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, cwd=ROOT).stdout.strip()
+    git_rev = subprocess.run(["git", "rev-parse", "HEAD"], check=False, capture_output=True, text=True, cwd=ROOT).stdout.strip()
 
     # locks
     locks = {}

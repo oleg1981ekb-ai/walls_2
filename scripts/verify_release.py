@@ -53,7 +53,7 @@ def verify(release_dir: Path = DEFAULT_DIR) -> int:
     try:
         manifest = json.loads(manifest_path.read_text())
         check("R1", True)
-    except Exception as e:
+    except (OSError, json.JSONDecodeError) as e:
         check("R1", False, str(e))
         print("\n".join(results))
         print("RESULT: FAIL")
@@ -83,7 +83,7 @@ def verify(release_dir: Path = DEFAULT_DIR) -> int:
         check("R4", True, "SKIP (no project.yaml)")
 
     # R5: code_version
-    git_rev = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, cwd=ROOT).stdout.strip()
+    git_rev = subprocess.run(["git", "rev-parse", "HEAD"], check=False, capture_output=True, text=True, cwd=ROOT).stdout.strip()
     check("R5", manifest.get("code_version") == git_rev)
 
     # R6: artifacts
@@ -111,7 +111,7 @@ def verify(release_dir: Path = DEFAULT_DIR) -> int:
         sha_content = sha_path.read_text().split()[0]
         actual_sha = sha256_file(manifest_path)
         check("R8", sha_content == actual_sha)
-    except Exception as e:
+    except OSError as e:
         check("R8", False, str(e))
 
     print("\n".join(results))

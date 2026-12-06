@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from verify_release import canonical_yaml, sha256_file, sha256_text, verify  # noqa: E402
+from verify_release import canonical_yaml, sha256_file, sha256_text, verify
 
 
 def _write_manifest(release_dir: Path, manifest: dict) -> None:
@@ -30,7 +30,7 @@ def test_verify_release_ok(tmp_path):
 
     pdf_sha = sha256_file(ROOT / "input" / "sheet.pdf")
     cfg_sha = sha256_text(canonical_yaml(ROOT / "project.yaml"))
-    code_ver = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, cwd=ROOT).stdout.strip()
+    code_ver = subprocess.run(["git", "rev-parse", "HEAD"], check=False, capture_output=True, text=True, cwd=ROOT).stdout.strip()
 
     manifest = {
         "version": "1.0-mvp",

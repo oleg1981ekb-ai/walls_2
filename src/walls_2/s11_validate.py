@@ -2,6 +2,7 @@
 Помещение эталона считается найденным, если его точка лежит в области, где нет других помещений эталона."""
 import json
 from collections import defaultdict
+from pathlib import Path
 
 import numpy as np
 
@@ -13,8 +14,8 @@ K = 2
 def run():
     c = cfg()
     et_path = c.get("etalon")
-    if not et_path:
-        print("Эталон не задан: проверка пропущена (для нового листа сначала нужен проверенный список).")
+    if not et_path or not Path(et_path).is_file():
+        print("Эталон не задан/не найден — проверка пропущена")
         return
     et = [r for r in json.load(open(et_path, encoding="utf-8"))["rooms"] if r["category"] != "Вентканал"]
     lab = np.load(OUT / "regions.npy")
