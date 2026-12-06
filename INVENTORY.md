@@ -15,13 +15,14 @@
 - s8b_type_review.py: baab626ef0e0189a4de45b1c54e91e4ccfc8aac0563a1da3d510ecb7e35a49c2
 - s9_apply.py: 8a21affa243473a3bd3f9f720b3f34f424cba7eff20a6b7601a0d44af81d9cc2
 - s10_export.py: 0d5fa54bc82b97794582bf1abaae4e74c0bfdac8097389e5b9d6a24b3455007b
-- s11_validate.py: 71c943363a2e194219636868bb949a34667f8b0162937151f7c245f1d4b1ab90
+- s11_validate.py: c7310cb89a3eea6a409fac73353f62c2a8b0b245de2c2b1d1873c41c612cc239
 - review.py: 7c92a2982fa0b63989209665c4b677ac483f2c1327f30e3c3ad2b069af7bf9f5
 - run_all.py: b9f5ca34240b4bd2550f885fc3d4e53f81ff367464aa1d91b6b85cda5a6efed7
 - project.yaml: cfd67734885acdee44d930e2865c9d41e006f1a22693870959b9b9c634411f64
 - test_stage1_apply.py: a206950451d0847d4096049c18d4e68e18586632fcddef0811d96a1fcf209e1a
 - test_verify_journal.py: 8446ab49cdc5367adc0a9acd35b20b706d41dc2a2fe45db505f42f4e634d7d2c
 - test_app.py: 8fb3d0c7a86ae695ea4e6188e858f060d3a01a5b5de851ca876dff35a93ce666
+- test_verify_release.py: c3163049db4a8d34b4f34047824b56ceb388774f5240263598c56608070c0947
 - tests/conftest.py: 05553dcabb74274eaf75492cf74ea14851a79fab4efb62ee46825d8a0cbb9ca5
 - pyproject.toml: 4cc5cba63b10d6c000522525689af15eae9da5149cf3931e60d7512104652543
 - scripts/verify_journal.py: 3520773d7c19ebe3d1fe2b1bd4896004942a0aa05ff8f04285d510579aac2142
@@ -63,11 +64,14 @@ git status --short: 1 untracked (.vscode/)
   (legacy_import 2026-12-06T13:22:59, session=legacy_import);
   wall_ids preserved: V0023, V0025, V0028; LOCK.diff.removed=3;
   see TASK 5 V6 (semantic verify) + original_flag_id
+- release_1_0_mvp: out/release/MANIFEST.json, 75 rooms, 209 openings,
+  77 contours, 77 typed, 1 LOCK (stage_1), verified=0
+- known_limitations: corridors=0, shafts=0, staircase 58.76 m²
 
 ## Вывод
 Проект кода (15 файлов) ВЫНЕСЁН в src/walls_2/ + app.py (FastAPI).
-Tests: 21 passed (pytest tests/test_imports.py tests/test_stage1_apply.py tests/test_verify_journal.py tests/test_app.py)
-Files: 15/15 + app.py + test_app.py + conftest.py
-spec=docs/SPEC.md sha256=6b61ccce64ade060a6278fcf63389ad9b77bc23dc09a2048ce5c34ca779f1e10
+Tests: 24 passed (pytest tests/test_imports.py tests/test_stage1_apply.py tests/test_verify_journal.py tests/test_app.py tests/test_verify_release.py)
+Files: 15/15 + app.py + test_app.py + conftest.py + test_verify_release.py
+spec=docs/SPEC.md sha256=bcc13f4e5219256f38d3db2a579ce0beca29ee2d8e6567cd432771d0e986dcf0
 provenance=docs/provenance/rooms_pipeline_code.md sha256=5355bc7921c024e10bb3c790075c489d2c80e4a0614fbb067d9259815994bb02
-tests=21 passed
+tests=24 passed

@@ -36,13 +36,26 @@ out/stage_*/state.json
 out/crop_*.png
 
 # out/: аудит и артефакты (tracked — не игнорировать)
-# out/stage_*/decisions.jsonl   ← tracked
-# out/stage_*/LOCK              ← tracked
-# out/walls_v1.0.json           ← tracked
-# out/walls_v1.0.svg            ← tracked
-# out/rooms_count.xlsx          ← tracked (future)
-# out/release/MANIFEST.json     ← tracked (future)
+!out/stage_*/decisions.jsonl
+!out/stage_*/LOCK
+!out/walls_v1.0.json
+!out/walls_v1.0.svg
+!out/rooms_count.xlsx
+!out/release/MANIFEST.json
+!out/release/MANIFEST.sha256
+!out/openings.json
+!out/rooms_contours.json
+!out/rooms_typed.json
+!out/rooms_final.json
+!out/plan_numbered.png
+!out/stage_3/LOCK
+!out/stage_4/LOCK
+!out/stage_5/LOCK
+!out/stage_6/LOCK
+!out/stage_7/LOCK
 
 input/
 walls_review_decisions.json
 out/state.json
+
+# Build artifacts (gitignored)

@@ -10,6 +10,7 @@ Checks:
 Exit codes: 0=ok (may warn), 1=dirty, 2=fingerprint mismatch, 3=policy violation.
 """
 
+import fnmatch
 import hashlib
 import subprocess
 import sys
@@ -18,6 +19,21 @@ from pathlib import Path
 
 def g(*args):
     return subprocess.run(["git", *args], check=False, capture_output=True, text=True)
+
+
+# Regen out/* paths that live in .gitignore (regenerated, not tracked).
+REGEN_OUT_PATTERNS = [
+    "out/stage_*/events.jsonl",
+    "out/stage_*/state.json",
+    "out/page.png",
+    "out/walls_v0.*",
+    "out/dimcheck.json",
+    "out/flags.json",
+]
+
+
+def is_regen_out_path(path: str) -> bool:
+    return any(fnmatch.fnmatch(path, p) for p in REGEN_OUT_PATTERNS)
 
 
 def sha1(text: str) -> str:
@@ -35,8 +51,25 @@ def main():
 
     # --- (1) git status --porcelain=v1 --untracked-files=all ---
     out = g("status", "--porcelain=v1", "--untracked-files=all")
-    if out.stdout.strip():
+    raw_lines = out.stdout.splitlines()
+
+    def _clean_path(p: str) -> str:
+        p = p.strip()
+        if len(p) >= 2 and p[0] == '"' and p[-1] == '"':
+            p = p[1:-1]
+        return p
+
+    def _is_regen(line: str) -> bool:
+        parts = line.split(maxsplit=1)
+        if len(parts) < 2:
+            return False
+        path = _clean_path(parts[1])
+        return any(fnmatch.fnmatch(path, p) for p in REGEN_OUT_PATTERNS)
+
+    dirty = [ln for ln in raw_lines if ln.strip() and not _is_regen(ln)]
+    if dirty:
         print("[FAIL] Dirty working tree: uncommitted changes in tracked files")
+        print("[INFO] unfiltered:", "\n".join(raw_lines))
         sys.exit(1)
 
     # --- (2) tree fingerprint + state-relevant gitignored fingerprints ---
@@ -107,7 +140,7 @@ def main():
         parts = line.split()
         if len(parts) < 2:
             continue
-        _status, path = parts[0], parts[1]
+        _status, path = parts[0], _clean_path(parts[1])
         allowed = False
         for prefix in allowlist_prefixes:
             if path == prefix or path.startswith(prefix):
