@@ -140,7 +140,7 @@ def main():
         parts = line.split()
         if len(parts) < 2:
             continue
-        _status, path = parts[0], parts[1]
+        _status, path = parts[0], _clean_path(parts[1])
         allowed = False
         for prefix in allowlist_prefixes:
             if path == prefix or path.startswith(prefix):
