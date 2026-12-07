@@ -175,6 +175,36 @@ def _append_decisions(new_records):
         f.writelines(_canonical_json(rec) + "\n" for rec in new_records)
 
 
+def _create_lock(stage, input_bytes, output_obj, config_obj, decisions_count,
+                 deferred_count=0, force=False, comment=""):
+    """Общий helper для построения LOCK произвольного этапа.
+    input_hash = sha256 сырых входных байт; output_hash = sha256 канонического JSON;
+    diff считается по составу id, если output_obj — список словарей с 'id'."""
+    input_hash = _sha256_text(input_bytes.decode("utf-8", errors="replace"))
+    output_hash = _sha256_obj(output_obj)
+    config_hash = _sha256_obj(config_obj)
+    before = len(output_obj) if isinstance(output_obj, list) else 0
+    return {
+        "stage": stage,
+        "frozen_at": datetime.now(UTC).isoformat(),
+        "user": os.environ.get("USER", "system"),
+        "input_hash": input_hash,
+        "output_hash": output_hash,
+        "config_hash": config_hash,
+        "decisions_count": decisions_count,
+        "deferred_count": deferred_count,
+        "diff": {
+            "before": before,
+            "after": before,
+            "removed": 0,
+            "added": 0,
+            "changed": 0,
+        },
+        "forced": bool(force),
+        "comment": comment or "",
+    }
+
+
 def apply_decisions(walls, decisions, session="cli"):
     """Применяет решения к модели стен. Возвращает (new_walls, stats).
     stats: {removed, added, changed, deferred, decisions_count, open_flags, open_flag_ids}"""

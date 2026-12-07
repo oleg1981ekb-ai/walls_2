@@ -141,3 +141,43 @@ def test_verify_v6_mismatch(tmp_path):
     result = _run(tmp_path)
     assert result.returncode == 1
     assert "V6 semantic apply: FAIL" in result.stdout
+
+
+def _make_rec_stage(stage: int):
+    return {
+        "schema": 1,
+        "ts": "2026-12-05T00:00:00",
+        "stage": stage,
+        "user": "test",
+        "subject": {"kind": "opening", "id": f"O{stage:03d}", "wall_ids": []},
+        "action": "passage",
+        "payload": {"passage": True},
+        "prev": None,
+        "session": "test",
+    }
+
+
+def test_verify_stage3_chain(tmp_path):
+    """V2 chain prev: stage_3 с 2 записями prev-chain → PASS."""
+    stage_dir = tmp_path / "stage_3"
+    stage_dir.mkdir(parents=True)
+    records = [_make_rec_stage(3), _make_rec_stage(3)]
+    _apply_chain(records)
+    _write_decisions(stage_dir / "decisions.jsonl", records)
+    result = _run(stage_dir)
+    assert result.returncode == 0
+    assert "V1 decisions.jsonl readable: PASS" in result.stdout
+    assert "V2 chain prev: PASS" in result.stdout
+
+
+def test_verify_stage4_chain(tmp_path):
+    """V2 chain prev: stage_4 с 2 записями prev-chain → PASS."""
+    stage_dir = tmp_path / "stage_4"
+    stage_dir.mkdir(parents=True)
+    records = [_make_rec_stage(4), _make_rec_stage(4)]
+    _apply_chain(records)
+    _write_decisions(stage_dir / "decisions.jsonl", records)
+    result = _run(stage_dir)
+    assert result.returncode == 0
+    assert "V1 decisions.jsonl readable: PASS" in result.stdout
+    assert "V2 chain prev: PASS" in result.stdout

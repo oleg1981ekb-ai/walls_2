@@ -146,6 +146,8 @@ def run(walls_file="walls_v1.0.json"):
             else:
                 bbox = [x1_pt, cy_pt, x2_pt, y2_pt]
             bw, bh = xs_.max() - xs_.min(), ys_.max() - ys_.min()
+            aspect = max(bw, bh) / max(1, min(bw, bh))
+            rtype = "Коридор" if aspect > 3 else ("Лестница" if aspect < 2 else "не определён")
             made.append({
                 "id": f"{r['id']}{side[0]}", "region": r["region"], "area_m2": area_m2,
                 "bbox": [round(b / K + x0, 1) for b in bbox],
@@ -153,7 +155,7 @@ def run(walls_file="walls_v1.0.json"):
                 "polygon": r["polygon"],   # inherited — sufficient for report
                 "fragment": bool(min(bw, bh) < 8),
                 "split_from": r["id"],
-                "type": "Коридор" if max(bw, bh) / max(1, min(bw, bh)) > 3 else "Лестница",
+                "type": rtype,
                 "confidence": "средняя",
             })
         if made:
