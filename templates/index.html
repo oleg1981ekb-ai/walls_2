@@ -1,48 +1,38 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rooms PDF Extractor</title>
-    <link rel="icon" href="data:,">
-    <link rel="stylesheet" href="/static/style.css">
-</head>
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>walls_2</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css"></head>
 <body>
-    <div id="app">
-        <!-- Левая панель: живой план + overlay -->
-        <aside id="plan-panel">
-            <h2>План</h2>
-            <div id="plan-container">
-                <img id="plan" src="/api/plan.png" alt="plan">
-                <canvas id="overlay"></canvas>
-            </div>
-            <div id="layer-controls">
-                <label><input type="checkbox" id="layer-walls" checked> Стены</label>
-                <label><input type="checkbox" id="layer-flags" checked> Флаги</label>
-            </div>
-            <button id="freeze-btn" onclick="freezeStage()">Зафиксировать этап 1</button>
-        </aside>
-
-        <!-- Правая панель: очередь по неуверенности -->
-        <main id="queue-panel">
-            <h2>Очередь <span id="queue-count"></span></h2>
-            <div id="flag-queue">
-                <!-- flags rendered here by JS -->
-            </div>
-            <div id="diff-view" style="display:none;">
-                <h3>Изменения</h3>
-                <pre id="diff-content"></pre>
-                <button id="confirm-diff">Подтвердить</button>
-                <button id="cancel-diff">Отмена</button>
-            </div>
-        </main>
-    </div>
-
-    <script>
-        window.__INITIAL_WALLS__ = {{ walls | tojson }};
-        window.__INITIAL_FLAGS__ = {{ flags | tojson }};
-        window.__INITIAL_STATE__ = {{ state | tojson }};
-    </script>
-    <script src="/static/app.js"></script>
-</body>
-</html>
+  <header>
+    <h1>walls_2 — подсчёт помещений</h1>
+    <nav id="tabs">
+      <button class="tab" data-stage="1">1 · стены</button>
+      <button class="tab" data-stage="3">3 · проёмы</button>
+      <button class="tab" data-stage="4">4 · помещения</button>
+      <button class="tab" data-stage="5">5 · типы</button>
+      <button class="tab" data-stage="6">6 · сборка</button>
+      <button class="tab" data-stage="7">7 · выпуск</button>
+    </nav>
+    <div id="status">загрузка…</div>
+  </header>
+  <main>
+    <section id="left">
+      <div id="plan-wrap">
+        <img id="plan" src="/api/plan.png" alt="plan">
+        <canvas id="overlay"></canvas>
+      </div>
+    </section>
+    <aside id="right">
+      <div id="queue-controls">
+        <button id="btn-prev">← K</button>
+        <button id="btn-next">J →</button>
+        <button id="btn-batch" title="A">A · batch</button>
+        <button id="btn-undo" title="U">U · undo</button>
+        <button id="btn-freeze">Freeze</button>
+      </div>
+      <div id="queue"></div>
+      <div id="current"></div>
+    </aside>
+  </main>
+  <script src="/static/app.js"></script>
+</body></html>
