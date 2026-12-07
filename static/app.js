@@ -1,5 +1,5 @@
 // app.js — vanilla JS SPA с tabs этапов и state machine по stage
-// SPEC §5: клавиатура, batch (A), undo (U — TBD), freeze
+// SPEC §5: клавиатура, batch (A), undo (U), freeze, merge 5.73
 
 (function() {
     // DOM
@@ -19,7 +19,7 @@
         queue: [],        // элементы текущего stage
         current: null,    // текущий элемент
         decided: new Set(),
-        undoStack: [],    // для undo (не реализовано — кнопка/клавиша есть)
+        undoStack: [],    // для undo
         batchMode: false,
     };
 
@@ -75,6 +75,8 @@
         if (state.stage === 3) return renderStage3(c);
         if (state.stage === 4) return renderStage4(c);
         if (state.stage === 5) return renderStage5(c);
+        if (state.stage === 6) return renderStage6();
+        if (state.stage === 7) return renderStage7();
         currentEl.innerHTML = `<p>stage ${state.stage}: ${c.id}</p>`;
     }
 
@@ -112,13 +114,42 @@
         const types = ['Гостиничный номер','Санузел','Прихожая','Коридор','Лестница',
                        'Лифтовый холл','Шахта','Вентканал','Техпомещение','не определён'];
         const sel = types.map(t => `<option ${t===c.type?'selected':''}>${t}</option>`).join('');
+        let mergeBtn = '';
+        // 5.73 merge UI: если это маленькая лестница (<10 м²), предложить объединить
+        if (c.type === 'Лестница' && c.area_m2 && c.area_m2 < 10) {
+            mergeBtn = `<button onclick="startMerge('${c.id}')">M · объединить с 53.03 м²</button>`;
+        }
         currentEl.innerHTML = `
         <h3>${c.id} · ${c.area_m2||''} м²</h3>
         <p>${c.why ? c.why.join('; ') : ''}</p>
         <select id="type-select">${sel}</select>
         <button onclick="decideType(document.getElementById('type-select').value)">подтвердить тип</button>
         <button onclick="decide('exclude')">X · исключить</button>
+        ${mergeBtn}
         <button onclick="decide('defer')">S · отложить</button>`;
+    }
+
+    function renderStage6() {
+        currentEl.innerHTML = `
+        <h3>Этап 6 · сборка</h3>
+        <p>rooms_final: <span id="cnt-final">?</span>, Excel + PNG</p>
+        <button onclick="rebuild()">R · пересобрать</button>
+        <button onclick="freezeStage(6)">F · зафиксировать этап 6</button>`;
+        // загрузить count
+        fetch('/api/state').then(r=>r.json()).then(d => {
+            const el = document.getElementById('cnt-final');
+            if (el && d.rooms_final) el.textContent = d.rooms_final;
+        }).catch(()=>{});
+    }
+
+    function renderStage7() {
+        currentEl.innerHTML = `
+        <h3>Этап 7 · выпуск</h3>
+        <p>MANIFEST + verify_release R1-R8 + подпись</p>
+        <button onclick="buildManifest()">M · собрать MANIFEST</button>
+        <button onclick="verifyRelease()">V · проверить release</button>
+        <button onclick="openRelease()">O · открыть out/release/</button>
+        <button onclick="freezeStage(7)">F · выпустить (v1.4-ux-complete)</button>`;
     }
 
     // --- selectItem: сделать item передним в очереди ---
@@ -167,6 +198,13 @@
 
     function decideType(type) { return decide('select_type', {type: type}); }
 
+    // --- merge ---
+    function startMerge(id) {
+        const other = prompt('ID для объединения (например, R036):');
+        if (!other) return;
+        decide('merge', {merge_with: other});
+    }
+
     // --- batch ---
     function toggleBatch() {
         state.batchMode = !state.batchMode;
@@ -190,10 +228,17 @@
         btnBatch.classList.remove('active');
     }
 
-    // --- undo (TODO: API для undo — пока просто пропустить) ---
-    function undo() {
-        if (!state.undoStack.length) return;
-        alert('undo: TBD');
+    // --- undo (real API call) ---
+    async function undo() {
+        if (!state.undoStack.length && !state.current) return;
+        const id = state.undoStack.length ? state.undoStack.pop().id : state.current.id;
+        const r = await fetch('/api/undo', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({stage: state.stage, subject_id: id, user: 'web', session: getSession()})
+        });
+        if (!r.ok) { alert('undo: ' + (await r.text())); return; }
+        await loadStage(state.stage);
     }
 
     // --- keyboard ---
@@ -274,7 +319,7 @@
     }
 
     // --- freeze ---
-    async function freezeStage() {
+    async function freezeStage(stage) {
         const comment = prompt('Комментарий к фиксации (≥20 символов):') || '';
         if (!comment || comment.length < 20) {
             alert('Комментарий должен быть ≥20 символов');
@@ -283,13 +328,42 @@
         const r = await fetch('/api/freeze', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ force: true, comment: comment }),
+            body: JSON.stringify({ force: true, comment: comment, stage: stage }),
         });
         if (!r.ok) {
             const err = await r.json();
             alert('Ошибка: ' + (err.detail || err.error || JSON.stringify(err)));
         } else {
             alert('зафиксировано');
+        }
+    }
+
+    // --- stage 6/7 helpers ---
+    async function rebuild() {
+        const r = await fetch('/api/rebuild', {method: 'POST'});
+        if (!r.ok) { alert('rebuild: ' + (await r.text())); return; }
+        const d = await r.json();
+        alert(`пересобрано: rooms_final=${d.rooms_final}`);
+        loadStage(6);
+    }
+
+    async function buildManifest() {
+        const r = await fetch('/api/build-manifest', {method: 'POST'});
+        if (!r.ok) { alert('manifest: ' + (await r.text())); return; }
+        alert('MANIFEST собран');
+    }
+
+    async function verifyRelease() {
+        const r = await fetch('/api/verify-release');
+        const d = await r.json();
+        alert(d.ok ? 'R1-R8 PASS' : 'R1-R8 FAIL: ' + (d.errors||[]).join('; '));
+    }
+
+    async function openRelease() {
+        const r = await fetch('/api/release-files');
+        const d = await r.json();
+        if (d.files) {
+            alert('Файлы в out/release/:\n' + d.files.join('\n'));
         }
     }
 
@@ -312,5 +386,5 @@
     if (btnNext) btnNext.addEventListener('click', next);
     if (btnBatch) btnBatch.addEventListener('click', toggleBatch);
     if (btnUndo) btnUndo.addEventListener('click', undo);
-    if (btnFreeze) btnFreeze.addEventListener('click', freezeStage);
+    if (btnFreeze) btnFreeze.addEventListener('click', () => freezeStage(state.stage));
 })();

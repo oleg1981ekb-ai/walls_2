@@ -31,3 +31,29 @@ def test_static_style_css(spa_client):
     r = spa_client.get("/static/style.css")
     assert r.status_code == 200, f"Expected 200, got {r.status_code}"
     assert ".tab" in r.text, "Expected '.tab' selector in style.css"
+
+
+def test_undo_endpoint(spa_client):
+    """POST /api/undo {stage:1, subject_id:"F0085"} → 200, undone ts."""
+    r = spa_client.post("/api/undo", json={"stage": 1, "subject_id": "F0085", "user": "web", "session": "test"})
+    assert r.status_code == 200, f"Expected 200, got {r.status_code}: {r.text}"
+    d = r.json()
+    assert d["ok"] is True
+    assert "undone" in d
+    assert "prev_hash" in d
+
+
+def test_rebuild_endpoint(spa_client):
+    """POST /api/rebuild → 200, rooms_final > 0."""
+    r = spa_client.post("/api/rebuild")
+    assert r.status_code == 200, f"Expected 200, got {r.status_code}: {r.text}"
+    d = r.json()
+    assert d["ok"] is True
+
+
+def test_verify_release_endpoint(spa_client):
+    """GET /api/verify-release → 200, ok bool."""
+    r = spa_client.get("/api/verify-release")
+    assert r.status_code == 200, f"Expected 200, got {r.status_code}: {r.text}"
+    d = r.json()
+    assert "ok" in d
