@@ -43,7 +43,7 @@ templates = Jinja2Templates(directory="templates")
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
 KNOWN_ACTIONS = {"keep", "not_wall", "add_wall", "thickness", "defer", "passage_pending", "passage",
-                   "confirm", "exclude", "merge", "select_type"}
+                   "confirm", "exclude", "merge", "select_type", "undo"}
 
 
 def _append_decisions_stage(stage_dir: Path, new_records):
@@ -219,6 +219,16 @@ async def api_freeze(f: FreezeIn):
         input_path = BASE / "rooms_typed.json"
         input_bytes = input_path.read_bytes() if input_path.exists() else b""
         output_obj = jload("rooms_typed.json") if input_path.exists() else []
+    elif f.stage == 6:
+        # stage 6: assembly, use s9_apply or create LOCK from state
+        input_path = ROOT / "out" / "rooms_final.json" if (ROOT / "out" / "rooms_final.json").exists() else None
+        input_bytes = input_path.read_bytes() if input_path else b""
+        output_obj = jload("rooms_final.json") if input_path else []
+    elif f.stage == 7:
+        # stage 7: release, LOCK based on existing state
+        input_path = None
+        input_bytes = b""
+        output_obj = []
     else:
         raise HTTPException(400, f"freeze not implemented for stage {f.stage}")
 
@@ -319,6 +329,105 @@ async def api_passage(p: PassageIn):
     return {"ok": True, "opening_id": p.opening_id, "passage": True}
 
 
+@app.post("/api/undo")
+async def api_undo(request: Request):
+    """Компенсирующая запись (append-only): action='undo', payload={undoes: <ts>}."""
+    body = await request.json()
+    u_stage = body.get("stage")
+    subject_id = body.get("subject_id")
+    user = body.get("user", "web")
+    session = body.get("session", "")
+    if u_stage < 1 or u_stage > 7:
+        raise HTTPException(400, "stage must be 1..7")
+    stage_dir = BASE / f"stage_{u_stage}"
+    if not stage_dir.is_dir():
+        raise HTTPException(404, f"stage_{u_stage} not found")
+    decisions_path = stage_dir / "decisions.jsonl"
+    if not decisions_path.is_file():
+        raise HTTPException(404, "no decisions to undo")
+    # найти последнюю запись для subject_id
+    last = None
+    for line in decisions_path.read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            try:
+                d = json.loads(line)
+                if d.get("subject", {}).get("id") == subject_id:
+                    last = d
+            except json.JSONDecodeError:
+                pass
+    if not last:
+        raise HTTPException(404, f"no decision for {subject_id}")
+    # найти prev хеш: sha256 последней существующей строки
+    lines = [ln.strip() for ln in decisions_path.read_text(encoding="utf-8").splitlines() if ln.strip()]
+    prev = None
+    if lines:
+        prev = _sha256_text(lines[-1])
+    # компенсирующая запись
+    rec = {
+        "schema": 1,
+        "stage": u_stage,
+        "user": user,
+        "ts": datetime.now(UTC).isoformat(timespec="seconds"),
+        "subject": last.get("subject"),
+        "action": "undo",
+        "payload": {"undoes": last.get("ts")},
+        "session": session,
+        "prev": prev,
+    }
+    with open(decisions_path, "a", encoding="utf-8") as f:  # noqa: ASYNC230
+        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    return {"ok": True, "undone": last.get("ts"), "prev_hash": prev}
+
+
+@app.post("/api/rebuild")
+async def api_rebuild():
+    """Пересобрать rooms_final + Excel + PNG после merge/exclude."""
+    from walls_2 import s9_apply, s10_export
+    from walls_2.common import journal
+    try:
+        s9_apply.run()
+        s10_export.run()
+        journal("rebuild", stage=6, is_decision=False)
+        rooms_final = None
+        pf = ROOT / "out" / "rooms_final.json"
+        if pf.is_file():
+            rooms_final = len(jload("rooms_final.json"))
+        return {"ok": True, "rooms_final": rooms_final}
+    except Exception as e:  # noqa: BLE001
+        raise HTTPException(500, f"rebuild failed: {e}")
+
+
+@app.post("/api/build-manifest")
+async def api_build_manifest():
+    import importlib
+    spec = importlib.util.spec_from_file_location("build_manifest", ROOT / "scripts" / "build_manifest.py")
+    bm = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(bm)
+    bm.run()
+    return {"ok": True}
+
+
+@app.get("/api/verify-release")
+async def api_verify_release():
+    import importlib
+    spec = importlib.util.spec_from_file_location("verify_release", ROOT / "scripts" / "verify_release.py")
+    vr = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(vr)
+    try:
+        code = vr.verify(ROOT / "out" / "release")
+        return {"ok": code == 0}
+    except Exception as e:  # noqa: BLE001
+        return {"ok": False, "errors": [str(e)]}
+
+
+@app.get("/api/release-files")
+async def api_release_files():
+    rel = ROOT / "out" / "release"
+    if not rel.is_dir():
+        raise HTTPException(404, "no release")
+    return {"files": sorted(p.name for p in rel.iterdir() if p.is_file())}
+
+
 @app.get("/api/state")
 async def api_state_get():
     state = _load_state()
@@ -326,8 +435,9 @@ async def api_state_get():
 
 
 def _stage_decided_ids(stage_dir: Path):
-    """IDs {kind:id} из decisions.jsonl stage_dir."""
+    """IDs {kind:id} из decisions.jsonl stage_dir (исключая undo-компенсации)."""
     decided = set()
+    undone = set()
     decisions_path = stage_dir / "decisions.jsonl"
     if decisions_path.is_file():
         for line in decisions_path.read_text(encoding="utf-8").splitlines():
@@ -340,8 +450,15 @@ def _stage_decided_ids(stage_dir: Path):
                 continue
             kind = d.get("subject", {}).get("kind")
             sid = d.get("subject", {}).get("id")
-            if sid:
-                decided.add(f"{kind}:{sid}")
+            if not sid:
+                continue
+            key = f"{kind}:{sid}"
+            if d.get("action") == "undo":
+                undone.add(key)
+            else:
+                decided.add(key)
+    # undo-компенсация удаляет решение из decided
+    decided -= undone
     return decided
 
 
