@@ -130,7 +130,7 @@ SPEC-этап 3 (проёмы) = модуль s6_openings. Не путать.
 - выход: проёмы (opening: id, wall_ids, geom, passage).
 - что делает человек: подтверждает/отклоняет найденные проёмы.
 - гейт: нет.
-- DoD: каждый проём имеет id, wall_ids, geom, passage; открытый проход (passage=true) не закрыт мостиком.
+- DoD: каждый проём имеет id, wall_ids, geom, passage; открытый проход (passage=true) не закрыт мостиком; wide gap (без отметки) → passage=true; ручная пометка через POST /api/passage → openings.json §3.4.
 
 ### Этап 4 (помещения)
 - вход: walls_vN.json.
@@ -178,6 +178,7 @@ SPEC-этап 3 (проёмы) = модуль s6_openings. Не путать.
 - экран diff «что изменилось» перед фиксацией;
 - стек: FastAPI + vanilla JS (SPA без сборки), локально, офлайн.
 - API: POST /api/decision — payload соответствует схеме §3.3 (decision); валидируется LOCK и журнал.
+- POST /api/passage {opening_id, user} → помечает openig.passage=true в openings.json §3.4.
 - O — открытый проход: action="passage_pending" (TASK 5 → /api/passage → openings.json §3.4).
 
 ## 6. Формат хранения стен (явно)
@@ -199,11 +200,11 @@ SPEC-этап 3 (проёмы) = модуль s6_openings. Не путать.
 | 6 | decisions.jsonl, LOCK | нет флагов priority≤2 без решения; deferred ≤5% | журнал целостен, повторный прогон — тот же хеш |
 | 7 | MANIFEST, экспорт | --force требует comment ≥20 символов | MANIFEST подписан, все LOCK хешированы |
 
-### Known Limitations (MVP dry run 1.0)
-- verified=0 (без ручной верификации UX, TASK 7).
-- Коридоры=0 (70/77 low confidence, граф смежности — TASK 7).
-- Шахты/вентканалы=0 (kind=vent не в rooms_final — TASK 7).
-- Лестница 58.76 м² (контур слился с коридорами — TASK 7).
+### Known Limitations (TASK 7a-fix completed)
+- verified=0 (без ручной верификации UX).
+- Коридоры=2 (граф смежности сработал, adjacency rule in s8_classify).
+- Шахты/вентканалы=0: vent pseudo-rooms V001–V174 убраны из s7_contours; классификация «Вентканал/Шахта» удалена из s8_classify (overcount 174 vs ~22 rooms, TASK 8).
+- Лестница: split на 2 части (было 58.76 м², стало 53.03 / 5.73 м² — s7_contours split); тип по aspect: > 3 → Коридор, иначе Лестница (5.73 м² → Лестница).
 
 ## 8. Открытые вопросы ко мне
 1. Этап 2 (размеры) — включить в основной поток или оставить опциональным просмотром? Варианты: в основной поток / опционально.

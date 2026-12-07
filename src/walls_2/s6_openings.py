@@ -50,10 +50,13 @@ def run(walls_file="walls_v1.0.json"):
                 item["mark"] = m["mark"]
                 ok = width is not None and abs(gap - width) <= 60
                 item["status"] = "подтверждён" if ok else "ширина не совпала с маркой"
+                item["passage"] = False
             elif gap <= o["standard_door_max_mm"]:
                 item["status"] = "дверь без отметки"
+                item["passage"] = False
             else:
                 item["status"] = "широкий разрыв без отметки"      # возможно, открытый проход, не дверь
+                item["passage"] = True
             res.append(item)
     for n, r in enumerate(res, 1):
         r["id"] = f"O{n:04d}"
@@ -61,8 +64,8 @@ def run(walls_file="walls_v1.0.json"):
     cnt = {}
     for r in res:
         cnt[r["status"]] = cnt.get(r["status"], 0) + 1
-    journal("openings", stage=3, total=len(res), marks=len(mk), **cnt)
-    print(f"Этап 6: отметок {len(mk)}, проёмов-разрывов {len(res)}: {cnt}")
+    journal("openings", stage=3, total=len(res), marks=len(mk), **cnt, passage=cnt.get("широкий разрыв без отметки", 0))
+    print(f"Этап 6: отметок {len(mk)}, проёмов-разрывов {len(res)}: {cnt} passage={cnt.get('широкий разрыв без отметки', 0)}")
 
 
 if __name__ == "__main__":

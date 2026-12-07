@@ -105,3 +105,39 @@ def test_verify_lock_config_hash(tmp_path):
     result = _run(tmp_path)
     assert result.returncode == 1
     assert "V3 LOCK.config_hash: FAIL" in result.stdout
+
+
+def _make_v6_decisions():
+    records = [_make_rec()]
+    records[0]["action"] = "not_wall"
+    records[0]["payload"] = {"remove": ["V2"]}
+    _apply_chain(records)
+    return records
+
+
+def test_verify_v6_ok(tmp_path):
+    """V6 semantic apply: walls_v0 → decisions → walls_v1.0, нет различий."""
+    (tmp_path / "pyproject.toml").write_text("[project]\nname='x'\n", encoding="utf-8")
+    (tmp_path / "out").mkdir()
+    v0 = [{"id": "V1", "mm": 100}, {"id": "V2", "mm": 200}]
+    v1 = [{"id": "V1", "mm": 100}]
+    (tmp_path / "out" / "walls_v0.json").write_text(json.dumps(v0), encoding="utf-8")
+    (tmp_path / "out" / "walls_v1.0.json").write_text(json.dumps(v1), encoding="utf-8")
+    _write_decisions(tmp_path / "decisions.jsonl", _make_v6_decisions())
+    result = _run(tmp_path)
+    assert result.returncode == 0
+    assert "V6 semantic apply: PASS" in result.stdout
+
+
+def test_verify_v6_mismatch(tmp_path):
+    """V6 semantic apply: V2 не удалён → FAIL, exit 1."""
+    (tmp_path / "pyproject.toml").write_text("[project]\nname='x'\n", encoding="utf-8")
+    (tmp_path / "out").mkdir()
+    v0 = [{"id": "V1", "mm": 100}, {"id": "V2", "mm": 200}]
+    v1 = [{"id": "V1", "mm": 100}, {"id": "V2", "mm": 200}]
+    (tmp_path / "out" / "walls_v0.json").write_text(json.dumps(v0), encoding="utf-8")
+    (tmp_path / "out" / "walls_v1.0.json").write_text(json.dumps(v1), encoding="utf-8")
+    _write_decisions(tmp_path / "decisions.jsonl", _make_v6_decisions())
+    result = _run(tmp_path)
+    assert result.returncode == 1
+    assert "V6 semantic apply: FAIL" in result.stdout

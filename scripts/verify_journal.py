@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Проверка целостности журнала решений и LOCK (V1–V5).
+"""Проверка целостности журнала решений и LOCK (V1–V6).
 
 CLI: python scripts/verify_journal.py <stage_dir>
   stage_dir = out/stage_1 (или out/ — если decisions.jsonl лежит плоско)
@@ -42,6 +42,38 @@ def _load_decisions(path):
             if line:
                 records.append(json.loads(line))
     return records
+
+
+def _apply_decisions(walls, records):
+    """Применить decisions (not_wall/add_wall/thickness) к walls_v0 → ожидаем walls_v1.0."""
+    result = [dict(w) for w in walls]
+    for rec in records:
+        action = rec.get("action")
+        payload = rec.get("payload", {}) or {}
+        if action == "not_wall":
+            remove = set(payload.get("remove", []))
+            result = [w for w in result if w["id"] not in remove]
+        elif action == "add_wall":
+            existing = {w["id"] for w in result}
+            for w in payload.get("add", []):
+                if w.get("id") not in existing:
+                    result.append(dict(w))
+        elif action == "thickness":
+            for w in result:
+                if w["id"] == payload.get("id"):
+                    w["mm"] = payload["mm"]
+    return result
+
+
+def _walls_diff(actual, expected):
+    """Число отличий: по составу id + по полям (mm/geom)."""
+    a_map = {w["id"]: w for w in actual}
+    e_map = {w["id"]: w for w in expected}
+    diff = len(a_map.keys() ^ e_map.keys())
+    for wid in a_map.keys() & e_map.keys():
+        if a_map[wid] != e_map[wid]:
+            diff += 1
+    return diff
 
 
 def verify(stage_dir):
@@ -176,6 +208,23 @@ def verify(stage_dir):
                 emit("V5 LOCK.forced/comment:", "FAIL", "comment too short or empty")
         else:
             emit("V5 LOCK.forced/comment:", "SKIP", "not forced")
+
+    # ── V6: semantic apply (decisions.jsonl → walls_v0 → walls_v1.0) ──
+    v0_path = project_root / "out" / "walls_v0.json"
+    v1_path = project_root / "out" / "walls_v1.0.json"
+    if not v0_path.is_file() or not v1_path.is_file():
+        emit("V6 semantic apply:", "SKIP", "нет walls_v0/walls_v1.0")
+    elif decisions is None:
+        emit("V6 semantic apply:", "SKIP", "нет decisions")
+    else:
+        v0 = json.loads(v0_path.read_text(encoding="utf-8"))
+        v1 = json.loads(v1_path.read_text(encoding="utf-8"))
+        applied = _apply_decisions(v0, decisions)
+        diff_count = _walls_diff(applied, v1)
+        if diff_count == 0:
+            emit("V6 semantic apply:", "PASS", "")
+        else:
+            emit("V6 semantic apply:", "FAIL", f"{diff_count} differences")
 
     print(f"=== verify_journal: {stage_dir} ===")
     for line in lines:

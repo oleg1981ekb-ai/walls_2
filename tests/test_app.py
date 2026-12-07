@@ -67,7 +67,32 @@ def test_freeze_rejects(isolated_client):
 
 
 def test_freeze_force(isolated_client):
-    """POST /api/freeze {force:true, comment:'≥20'} → 200/400."""
+    """POST /api/freeze {force:true} → 200/400."""
     body = {"force": True, "comment": "sufficient comment length"}
     r = isolated_client.post("/api/freeze", json=body)
     assert r.status_code in (200, 400), f"Expected 200/400, got {r.status_code}: {r.text[:200]}"
+
+
+def test_passage_endpoint(isolated_client):
+    """POST /api/passage {opening_id} → 200, passage=True в out/openings.json."""
+    import json
+    from pathlib import Path
+
+    from walls_2 import app as app_mod
+
+    base = Path(app_mod.BASE)
+    openings = base / "openings.json"
+    openings.write_text(
+        json.dumps([{"id": "O0001", "passage": False}]), encoding="utf-8"
+    )
+    r = isolated_client.post("/api/passage", json={"opening_id": "O0001", "user": "test"})
+    assert r.status_code == 200, f"Expected 200, got {r.status_code}: {r.text[:200]}"
+    data = json.loads(openings.read_text(encoding="utf-8"))
+    assert data[0]["passage"] is True
+    assert r.json()["passage"] is True
+
+
+def test_passage_not_found(isolated_client):
+    """POST /api/passage {opening_id:"OXXXX"} → 404."""
+    r = isolated_client.post("/api/passage", json={"opening_id": "OXXXX", "user": "test"})
+    assert r.status_code == 404, f"Expected 404, got {r.status_code}: {r.text[:200]}"

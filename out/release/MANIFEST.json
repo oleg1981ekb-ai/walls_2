@@ -11,19 +11,20 @@
   "artifacts": {
     "rooms_count.xlsx": "9a07acc53e2dc7284affe13a0eca4b6e3d0b0da1151d5a907499b1c726d27deb",
     "plan_numbered.png": "81d9187bb58701c4545c6c08d864e56632c400cd1763ccbee2123ddd50bd5ffa",
-    "rooms_final.json": "cdc7ad69ec6b315bc86d4549e8501b4e9bb92eee31685eb75b1844276fc34e5a",
-    "openings.json": "538bcebef17c849ddbb1ff96002de7b0db058db750c9ca1f56c8406c597092a1",
-    "rooms_contours.json": "2d4f617391c40963446fa8a1f8aa21e0381c913c7599768ed9527df3bbb00a61",
-    "rooms_typed.json": "ebdf872e35d5ad971bba98a4c9d50d95689a18453dd5e081509c451ccda383fc"
+    "rooms_final.json": "852741e4338afc1e71e26320787d698b877643a12e0751301b3757aef6a558c7",
+    "openings.json": "252492a57d1fd09fd49d585bcc47928bd56b34e8a315314c21db9b626fb01a54",
+    "rooms_contours.json": "da6d231911e14ce09bc85fce0b69a7bef5a3241630c4a9c4efd1766ea48e75c1",
+    "rooms_typed.json": "6af86159f566b7e5ad9dc699eccb357227dfd95ed21c4120be0170dd8b909eb3"
   },
   "counts": {
-    "total": 75,
+    "total": 76,
     "by_type": {
-      "Гостиничный номер": 27,
+      "Коридор": 2,
+      "Гостиничный номер": 25,
       "Прихожая": 13,
       "Санузел": 18,
       "не определён": 16,
-      "Лестница": 1
+      "Лестница": 2
     },
     "verified": 0
   },
@@ -33,5 +34,5 @@
     "Шахты=0: vents kind=vent not in rooms_final",
     "Лестница 58.76 м²: contour merged with surrounding corridors"
   ],
-  "signature": "f6d25584e29628c9d3cf9defe91b85286e1fac1d67408e15a092fa8182b8281d"
+  "signature": "1c85c5d4e9f462f408d3e92f25b70e5cc0d20f8f7b61cf31b9a4303ad450e3ea"
 }
