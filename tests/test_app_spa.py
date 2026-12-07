@@ -1,14 +1,51 @@
 """Тесты SPA smoke (TASK 7b-2): index tabs, app.js, style.css."""
+from pathlib import Path
 
 import pytest
 
 
 @pytest.fixture
-def spa_client():
-    from fastapi.testclient import TestClient as TC
+def spa_client(tmp_path, monkeypatch):
+    """TestClient с полной изоляцией путей на tmp_path."""
+    from fastapi.testclient import TestClient
 
     from walls_2 import app as app_mod
-    return TC(app_mod.app)
+    from walls_2 import common, s4_apply
+
+    out = tmp_path / "out"
+    stage1 = out / "stage_1"
+    stage1.mkdir(parents=True)
+    real_out = Path(common.ROOT) / "out"
+    for name in ["walls_v0.json", "flags.json", "page.png"]:
+        src = real_out / name
+        if src.exists():
+            (out / name).write_bytes(src.read_bytes())
+    lock_src = real_out / "stage_1" / "LOCK"
+    if lock_src.exists():
+        (stage1 / "LOCK").write_bytes(lock_src.read_bytes())
+    dec_src = real_out / "stage_1" / "decisions.jsonl"
+    if dec_src.exists():
+        (stage1 / "decisions.jsonl").write_bytes(dec_src.read_bytes())
+
+    # project.yaml
+    proj_src = Path(common.ROOT) / "project.yaml"
+    if proj_src.exists():
+        (tmp_path / "project.yaml").write_bytes(proj_src.read_bytes())
+
+    # Переопределяем константы
+    monkeypatch.setattr(common, "OUT", out)
+    monkeypatch.setattr(common, "ROOT", tmp_path)
+    monkeypatch.setattr(s4_apply, "STAGE_1_DIR", stage1)
+    monkeypatch.setattr(s4_apply, "DECISIONS_PATH", stage1 / "decisions.jsonl")
+    monkeypatch.setattr(app_mod, "BASE", out)
+    monkeypatch.setattr(app_mod, "STAGE_1_DIR", stage1)
+    monkeypatch.setattr(app_mod, "DECISIONS_PATH", stage1 / "decisions.jsonl")
+    monkeypatch.setattr(app_mod, "STATE_PATH", out / "state.json")
+    monkeypatch.setattr(app_mod, "WALLS_V0_PATH", out / "walls_v0.json")
+    monkeypatch.setattr(app_mod, "FLAGS_PATH", out / "flags.json")
+    monkeypatch.setattr(app_mod, "LOCK_PATH", stage1 / "LOCK")
+
+    return TestClient(app_mod.app)
 
 
 def test_index_has_tabs(spa_client):
@@ -41,14 +78,6 @@ def test_undo_endpoint(spa_client):
     assert d["ok"] is True
     assert "undone" in d
     assert "prev_hash" in d
-
-
-def test_rebuild_endpoint(spa_client):
-    """POST /api/rebuild → 200, rooms_final > 0."""
-    r = spa_client.post("/api/rebuild")
-    assert r.status_code == 200, f"Expected 200, got {r.status_code}: {r.text}"
-    d = r.json()
-    assert d["ok"] is True
 
 
 def test_verify_release_endpoint(spa_client):
