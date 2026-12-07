@@ -153,6 +153,8 @@ def run(walls_file="walls_v1.0.json"):
                 "polygon": r["polygon"],   # inherited — sufficient for report
                 "fragment": bool(min(bw, bh) < 8),
                 "split_from": r["id"],
+                "type": "Коридор" if max(bw, bh) / max(1, min(bw, bh)) > 3 else "Лестница",
+                "confidence": "средняя",
             })
         if made:
             split_rooms.extend(made)
@@ -161,28 +163,6 @@ def run(walls_file="walls_v1.0.json"):
             r["split_attempted"] = True
             split_rooms.append(r)
     rooms = split_rooms
-    # add vent pseudo-rooms (shafts/vent-channels)
-    for idx, v in enumerate([w for w in walls if w["kind"] == "vent"], 1):
-        half = v["mm"] / k / 2 + 0.3
-        if v["orient"] == "v":
-            vx1, vy1 = px(v["c"] - half, v["a"])
-            vx2, vy2 = px(v["c"] + half, v["b"])
-        else:
-            vx1, vy1 = px(v["a"], v["c"] - half)
-            vx2, vy2 = px(v["b"], v["c"] + half)
-        vx1 = round(vx1 / K + x0, 1)
-        vx2 = round(vx2 / K + x0, 1)
-        vy1 = round(vy1 / K + y0, 1)
-        vy2 = round(vy2 / K + y0, 1)
-        area_m2 = round(v["mm"] * (v["b"] - v["a"]) / 1e6, 3)
-        rooms.append({
-            "id": f"V{idx:03d}", "region": 0, "area_m2": area_m2,
-            "bbox": [vx1, vy1, vx2, vy2],
-            "pole": [(vx1 + vx2) / 2, (vy1 + vy2) / 2],
-            "polygon": [[vx1, vy1], [vx2, vy1], [vx2, vy2], [vx1, vy2]],
-            "fragment": False,
-            "vent_origin": True,
-        })
     np.save(OUT / "regions.npy", lab)
     jsave("rooms_contours.json", rooms)
     frag = sum(1 for r in rooms if r["fragment"])

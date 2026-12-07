@@ -68,14 +68,13 @@ def run():
             t, conf = "Гостиничный номер", "низкая"
         elif a < 12 and len(ops) >= 2 and not nv:
             t, conf = "Прихожая", "низкая"
+        s7_type = r.get("type")
         r.update(type=t, why=why, confidence=conf)
-        if r.get("vent_origin"):
-            if r["area_m2"] < 2:
-                r["type"] = "Вентканал"
-            else:
-                r["type"] = "Шахта"
+        # split-части сохраняют тип, назначенный в s7_contours (aspect-based)
+        if r.get("split_from") and s7_type:
+            r["type"] = s7_type
             r["confidence"] = "средняя"
-            r["why"] = list(r["why"]) + ["содержит вентблок"]
+            r["why"] = list(why) + [f"split из {r['split_from']}"]
     jsave("rooms_typed.json", rooms)
     cnt = {}
     for r in rooms:
