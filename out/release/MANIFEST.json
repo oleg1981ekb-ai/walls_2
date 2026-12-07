@@ -13,7 +13,7 @@
     "plan_numbered.png": "81d9187bb58701c4545c6c08d864e56632c400cd1763ccbee2123ddd50bd5ffa",
     "rooms_final.json": "852741e4338afc1e71e26320787d698b877643a12e0751301b3757aef6a558c7",
     "openings.json": "252492a57d1fd09fd49d585bcc47928bd56b34e8a315314c21db9b626fb01a54",
-    "rooms_contours.json": "da6d231911e14ce09bc85fce0b69a7bef5a3241630c4a9c4efd1766ea48e75c1",
+    "rooms_contours.json": "822d73802de3e678b60d7124ae61354e5afd60caf3ace90698685a631e66be51",
     "rooms_typed.json": "6af86159f566b7e5ad9dc699eccb357227dfd95ed21c4120be0170dd8b909eb3"
   },
   "counts": {
@@ -34,5 +34,5 @@
     "Шахты=0: vents kind=vent not in rooms_final",
     "Лестница 58.76 м²: contour merged with surrounding corridors"
   ],
-  "signature": "1c85c5d4e9f462f408d3e92f25b70e5cc0d20f8f7b61cf31b9a4303ad450e3ea"
+  "signature": "32cf6cc06aaa2153aa4e027132e7955eed6fc4560ea95a2aee712edf534dc83a"
 }
