@@ -12,6 +12,49 @@ OUT = ROOT / "out"
 MM_PER_PT = 35.2   # из project.yaml
 
 
+def enclosed(vent, walls):
+    """Вентканал замкнут стенами с 4 сторон?"""
+    found = 0
+    orient = vent["orient"]
+    side_offsets = [-vent["mm"]/2, +vent["mm"]/2]
+    for side_offset in side_offsets:
+        target_c = vent["c"] + side_offset
+        for w in walls:
+            if w.get("orient") != orient:
+                continue
+            if abs(w["c"] - target_c) > 0.6:
+                continue
+            if max(w["a"], vent["a"]) < min(w["b"], vent["b"]):
+                found += 1
+                break
+    for end_pt in [vent["a"], vent["b"]]:
+        for w in walls:
+            if w.get("orient") == orient:
+                continue
+            if abs(w["c"] - end_pt) > 0.6:
+                continue
+            w_min, w_max = min(w["a"], w["b"]), max(w["a"], w["b"])
+            if w_min < vent["c"] < w_max:
+                found += 1
+                break
+    return found, found == 4
+
+
+def nearest_bathroom(vent, rooms_typed):
+    """Расстояние до ближайшего Санузла/Прихожией (м)."""
+    cx = vent["c"] if vent["orient"] == "v" else (vent["a"] + vent["b"]) / 2
+    cy = (vent["a"] + vent["b"]) / 2 if vent["orient"] == "v" else vent["c"]
+    min_d = float('inf')
+    for r in rooms_typed:
+        if r["type"] not in ("Санузел", "Прихожая"):
+            continue
+        px, py = r["pole"]
+        d_pt = ((cx - px) ** 2 + (cy - py) ** 2) ** 0.5
+        d_mm = d_pt * MM_PER_PT
+        min_d = min(min_d, d_mm / 1000)
+    return round(min_d, 2) if min_d != float('inf') else None
+
+
 def main():
     walls = json.loads((OUT / "walls_v1.0.json").read_text(encoding="utf-8"))
     vents = [w for w in walls if w.get("kind") == "vent"]
