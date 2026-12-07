@@ -23,10 +23,18 @@ def run():
         return {int(lab[yy, xx]) for yy in range(max(0, py - 5), min(lab.shape[0], py + 6))
                 for xx in range(max(0, px - 5), min(lab.shape[1], px + 6)) if lab[yy, xx] > 0}
 
-    touch, vent_in = {}, {}
+    touch, vent_in, neighbors = {}, {}, {}
     for o in openings:                                   # какие области касается каждый проём
         for r in region_at(o["x"], o["y"]):
             touch.setdefault(r, []).append(o)
+    # граф смежности: соседние области через общие проёмы
+    for r1, o_list in touch.items():
+        nb = set()
+        for o in o_list:
+            for r2 in region_at(o["x"], o["y"]):
+                if r2 != r1:
+                    nb.add(r2)
+        neighbors[r1] = nb
     for v in vents:
         mid = (v["a"] + v["b"]) / 2
         x, y = (v["c"], mid) if v["orient"] == "v" else (mid, v["c"])
@@ -52,7 +60,7 @@ def run():
             t, conf = "Санузел", "низкая"
         elif 4 in marks and a >= 8:
             t, conf = "Лестница", "средняя"
-        elif aspect >= 5 and a >= 25:
+        elif not r["fragment"] and a > 15 and len(ops) >= 4 and len(neighbors.get(r["region"], set())) >= 3 or aspect >= 5 and a >= 25:
             t, conf = "Коридор", "средняя"
         elif a >= 12 and any(m in (7, 8, 9) for m in marks):
             t, conf = "Гостиничный номер", "средняя"
@@ -61,6 +69,13 @@ def run():
         elif a < 12 and len(ops) >= 2 and not nv:
             t, conf = "Прихожая", "низкая"
         r.update(type=t, why=why, confidence=conf)
+        if r.get("vent_origin"):
+            if r["area_m2"] < 2:
+                r["type"] = "Вентканал"
+            else:
+                r["type"] = "Шахта"
+            r["confidence"] = "средняя"
+            r["why"] = list(r["why"]) + ["содержит вентблок"]
     jsave("rooms_typed.json", rooms)
     cnt = {}
     for r in rooms:

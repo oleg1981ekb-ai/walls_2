@@ -12,9 +12,9 @@
     "rooms_count.xlsx": "9a07acc53e2dc7284affe13a0eca4b6e3d0b0da1151d5a907499b1c726d27deb",
     "plan_numbered.png": "81d9187bb58701c4545c6c08d864e56632c400cd1763ccbee2123ddd50bd5ffa",
     "rooms_final.json": "cdc7ad69ec6b315bc86d4549e8501b4e9bb92eee31685eb75b1844276fc34e5a",
-    "openings.json": "538bcebef17c849ddbb1ff96002de7b0db058db750c9ca1f56c8406c597092a1",
-    "rooms_contours.json": "2d4f617391c40963446fa8a1f8aa21e0381c913c7599768ed9527df3bbb00a61",
-    "rooms_typed.json": "ebdf872e35d5ad971bba98a4c9d50d95689a18453dd5e081509c451ccda383fc"
+    "openings.json": "252492a57d1fd09fd49d585bcc47928bd56b34e8a315314c21db9b626fb01a54",
+    "rooms_contours.json": "7110749197b5b15810587e31aeaf03b04c77ae42ecc84eabd67903a0a9e5b1f9",
+    "rooms_typed.json": "217aa3212984141c46f881bd94bd98e31d2ed2dc09ff51e19baae3fdc8322c44"
   },
   "counts": {
     "total": 75,
@@ -33,5 +33,5 @@
     "Шахты=0: vents kind=vent not in rooms_final",
     "Лестница 58.76 м²: contour merged with surrounding corridors"
   ],
-  "signature": "f6d25584e29628c9d3cf9defe91b85286e1fac1d67408e15a092fa8182b8281d"
+  "signature": "379a570e5d63a6bcd19e6d4a7209723efa2743e2e5de7a74d570f73c20ed03c3"
 }

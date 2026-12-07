@@ -38,7 +38,7 @@ LOCK_PATH = STAGE_1_DIR / "LOCK"
 templates = Jinja2Templates(directory="templates")
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
-KNOWN_ACTIONS = {"keep", "not_wall", "add_wall", "thickness", "defer", "passage_pending"}
+KNOWN_ACTIONS = {"keep", "not_wall", "add_wall", "thickness", "defer", "passage_pending", "passage"}
 
 
 def _load_walls():
@@ -186,6 +186,34 @@ async def api_defer(request: Request):
     _save_state(state)
 
     return {"ok": True, "cursor": state["cursor"]}
+
+
+class PassageIn(BaseModel):
+    opening_id: str
+    user: str
+    session: str = ""
+
+
+@app.post("/api/passage")
+async def api_passage(p: PassageIn):
+    """Пометить opening как passage=true (открытый проход) в openings.json."""
+    op_path = BASE / "openings.json"
+    if not op_path.is_file():
+        raise HTTPException(404, "openings.json not found")
+    openings = json.loads(op_path.read_text(encoding="utf-8"))
+    found = None
+    for o in openings:
+        if o.get("id") == p.opening_id:
+            found = o
+            break
+    if not found:
+        raise HTTPException(404, f"opening {p.opening_id} not found")
+    found["passage"] = True
+    op_path.write_text(json.dumps(openings, ensure_ascii=False, indent=1), encoding="utf-8")
+    # audit decision (в decisions.jsonl stage=3, но не блокирует verify V1-V5)
+    journal("passage_marked", stage=3, opening_id=p.opening_id,
+            user=p.user, session=p.session, is_decision=False)
+    return {"ok": True, "opening_id": p.opening_id, "passage": True}
 
 
 @app.get("/api/state")
