@@ -1,0 +1,3134 @@
+[
+ {
+  "id": "V0011",
+  "orient": "v",
+  "c": 553.08,
+  "mm": 360,
+  "a": 169.2,
+  "b": 189.36,
+  "length_mm": 709.6,
+  "area_m2": 0.2555,
+  "aspect": 1.97,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 7.58,
+  "bbox_mm": {
+   "w": 709.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0012",
+  "orient": "v",
+  "c": 553.08,
+  "mm": 360,
+  "a": 205.2,
+  "b": 257.52,
+  "length_mm": 1841.7,
+  "area_m2": 0.663,
+  "aspect": 5.12,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.76,
+  "bbox_mm": {
+   "w": 1841.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0013",
+  "orient": "v",
+  "c": 553.08,
+  "mm": 360,
+  "a": 264.72,
+  "b": 427.44,
+  "length_mm": 5727.7,
+  "area_m2": 2.062,
+  "aspect": 15.91,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.83,
+  "bbox_mm": {
+   "w": 5727.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0014",
+  "orient": "v",
+  "c": 553.08,
+  "mm": 360,
+  "a": 438.72,
+  "b": 461.52,
+  "length_mm": 802.6,
+  "area_m2": 0.2889,
+  "aspect": 2.23,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.99,
+  "bbox_mm": {
+   "w": 802.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0015",
+  "orient": "v",
+  "c": 553.08,
+  "mm": 360,
+  "a": 472.8,
+  "b": 495.6,
+  "length_mm": 802.6,
+  "area_m2": 0.2889,
+  "aspect": 2.23,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.93,
+  "bbox_mm": {
+   "w": 802.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0016",
+  "orient": "v",
+  "c": 553.08,
+  "mm": 360,
+  "a": 506.88,
+  "b": 529.44,
+  "length_mm": 794.1,
+  "area_m2": 0.2859,
+  "aspect": 2.21,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.9,
+  "bbox_mm": {
+   "w": 794.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0017",
+  "orient": "v",
+  "c": 553.08,
+  "mm": 360,
+  "a": 540.96,
+  "b": 563.52,
+  "length_mm": 794.1,
+  "area_m2": 0.2859,
+  "aspect": 2.21,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.04,
+  "bbox_mm": {
+   "w": 794.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0018",
+  "orient": "v",
+  "c": 553.08,
+  "mm": 360,
+  "a": 574.8,
+  "b": 597.6,
+  "length_mm": 802.6,
+  "area_m2": 0.2889,
+  "aspect": 2.23,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 4.21,
+  "bbox_mm": {
+   "w": 802.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0019",
+  "orient": "v",
+  "c": 553.08,
+  "mm": 360,
+  "a": 608.88,
+  "b": 631.44,
+  "length_mm": 794.1,
+  "area_m2": 0.2859,
+  "aspect": 2.21,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.1,
+  "bbox_mm": {
+   "w": 794.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0020",
+  "orient": "v",
+  "c": 553.08,
+  "mm": 360,
+  "a": 642.96,
+  "b": 665.52,
+  "length_mm": 794.1,
+  "area_m2": 0.2859,
+  "aspect": 2.21,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 4.63,
+  "bbox_mm": {
+   "w": 794.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0021",
+  "orient": "v",
+  "c": 553.08,
+  "mm": 360,
+  "a": 676.8,
+  "b": 699.6,
+  "length_mm": 802.6,
+  "area_m2": 0.2889,
+  "aspect": 2.23,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 4.43,
+  "bbox_mm": {
+   "w": 802.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0054",
+  "orient": "v",
+  "c": 596.04,
+  "mm": 360,
+  "a": 439.68,
+  "b": 462.96,
+  "length_mm": 819.5,
+  "area_m2": 0.295,
+  "aspect": 2.28,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.97,
+  "bbox_mm": {
+   "w": 819.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0055",
+  "orient": "v",
+  "c": 596.04,
+  "mm": 360,
+  "a": 485.76,
+  "b": 561.84,
+  "length_mm": 2678.0,
+  "area_m2": 0.9641,
+  "aspect": 7.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.09,
+  "bbox_mm": {
+   "w": 2678.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0056",
+  "orient": "v",
+  "c": 596.04,
+  "mm": 360,
+  "a": 567.6,
+  "b": 659.76,
+  "length_mm": 3244.0,
+  "area_m2": 1.1679,
+  "aspect": 9.01,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 4.02,
+  "bbox_mm": {
+   "w": 3244.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0092",
+  "orient": "v",
+  "c": 762.24,
+  "mm": 360,
+  "a": 215.76,
+  "b": 248.16,
+  "length_mm": 1140.5,
+  "area_m2": 0.4106,
+  "aspect": 3.17,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.47,
+  "bbox_mm": {
+   "w": 1140.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0099",
+  "orient": "v",
+  "c": 762.84,
+  "mm": 360,
+  "a": 672.24,
+  "b": 704.4,
+  "length_mm": 1132.0,
+  "area_m2": 0.4075,
+  "aspect": 3.14,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.95,
+  "bbox_mm": {
+   "w": 1132.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0127",
+  "orient": "v",
+  "c": 773.16,
+  "mm": 360,
+  "a": 434.64,
+  "b": 444.48,
+  "length_mm": 346.4,
+  "area_m2": 0.1247,
+  "aspect": 0.96,
+  "enclosed_count": 1,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.14,
+  "bbox_mm": {
+   "w": 346.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0135",
+  "orient": "v",
+  "c": 802.56,
+  "mm": 360,
+  "a": 573.36,
+  "b": 591.6,
+  "length_mm": 642.0,
+  "area_m2": 0.2311,
+  "aspect": 1.78,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.88,
+  "bbox_mm": {
+   "w": 642.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0140",
+  "orient": "v",
+  "c": 807.6,
+  "mm": 360,
+  "a": 337.2,
+  "b": 346.8,
+  "length_mm": 337.9,
+  "area_m2": 0.1217,
+  "aspect": 0.94,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.28,
+  "bbox_mm": {
+   "w": 337.9,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0141",
+  "orient": "v",
+  "c": 807.96,
+  "mm": 360,
+  "a": 337.2,
+  "b": 346.8,
+  "length_mm": 337.9,
+  "area_m2": 0.1217,
+  "aspect": 0.94,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.27,
+  "bbox_mm": {
+   "w": 337.9,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0152",
+  "orient": "v",
+  "c": 841.56,
+  "mm": 360,
+  "a": 517.44,
+  "b": 531.6,
+  "length_mm": 498.4,
+  "area_m2": 0.1794,
+  "aspect": 1.38,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.75,
+  "bbox_mm": {
+   "w": 498.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0155",
+  "orient": "v",
+  "c": 855.0,
+  "mm": 360,
+  "a": 410.88,
+  "b": 429.12,
+  "length_mm": 642.0,
+  "area_m2": 0.2311,
+  "aspect": 1.78,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.01,
+  "bbox_mm": {
+   "w": 642.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0156",
+  "orient": "v",
+  "c": 856.56,
+  "mm": 360,
+  "a": 511.2,
+  "b": 531.12,
+  "length_mm": 701.2,
+  "area_m2": 0.2524,
+  "aspect": 1.95,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.66,
+  "bbox_mm": {
+   "w": 701.2,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0158",
+  "orient": "v",
+  "c": 863.76,
+  "mm": 360,
+  "a": 410.88,
+  "b": 429.12,
+  "length_mm": 642.0,
+  "area_m2": 0.2311,
+  "aspect": 1.78,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.1,
+  "bbox_mm": {
+   "w": 642.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0163",
+  "orient": "v",
+  "c": 865.44,
+  "mm": 360,
+  "a": 410.88,
+  "b": 429.12,
+  "length_mm": 642.0,
+  "area_m2": 0.2311,
+  "aspect": 1.78,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.05,
+  "bbox_mm": {
+   "w": 642.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0168",
+  "orient": "v",
+  "c": 867.12,
+  "mm": 360,
+  "a": 337.2,
+  "b": 365.04,
+  "length_mm": 980.0,
+  "area_m2": 0.3528,
+  "aspect": 2.72,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.0,
+  "bbox_mm": {
+   "w": 980.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0172",
+  "orient": "v",
+  "c": 871.08,
+  "mm": 360,
+  "a": 205.2,
+  "b": 242.4,
+  "length_mm": 1309.4,
+  "area_m2": 0.4714,
+  "aspect": 3.64,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.34,
+  "bbox_mm": {
+   "w": 1309.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0176",
+  "orient": "v",
+  "c": 872.52,
+  "mm": 360,
+  "a": 491.28,
+  "b": 512.16,
+  "length_mm": 735.0,
+  "area_m2": 0.2646,
+  "aspect": 2.04,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.84,
+  "bbox_mm": {
+   "w": 735.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0179",
+  "orient": "v",
+  "c": 911.76,
+  "mm": 360,
+  "a": 491.28,
+  "b": 502.8,
+  "length_mm": 405.5,
+  "area_m2": 0.146,
+  "aspect": 1.13,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.82,
+  "bbox_mm": {
+   "w": 405.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0180",
+  "orient": "v",
+  "c": 911.76,
+  "mm": 360,
+  "a": 522.24,
+  "b": 541.92,
+  "length_mm": 692.7,
+  "area_m2": 0.2494,
+  "aspect": 1.92,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.96,
+  "bbox_mm": {
+   "w": 692.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0196",
+  "orient": "v",
+  "c": 966.36,
+  "mm": 360,
+  "a": 672.24,
+  "b": 704.4,
+  "length_mm": 1132.0,
+  "area_m2": 0.4075,
+  "aspect": 3.14,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 8.31,
+  "bbox_mm": {
+   "w": 1132.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0235",
+  "orient": "v",
+  "c": 1044.48,
+  "mm": 360,
+  "a": 406.56,
+  "b": 433.2,
+  "length_mm": 937.7,
+  "area_m2": 0.3376,
+  "aspect": 2.6,
+  "enclosed_count": 1,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.01,
+  "bbox_mm": {
+   "w": 937.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0239",
+  "orient": "v",
+  "c": 1060.73,
+  "mm": 360,
+  "a": 337.2,
+  "b": 365.04,
+  "length_mm": 980.0,
+  "area_m2": 0.3528,
+  "aspect": 2.72,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.97,
+  "bbox_mm": {
+   "w": 980.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0240",
+  "orient": "v",
+  "c": 1060.73,
+  "mm": 360,
+  "a": 370.56,
+  "b": 380.88,
+  "length_mm": 363.3,
+  "area_m2": 0.1308,
+  "aspect": 1.01,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.36,
+  "bbox_mm": {
+   "w": 363.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0241",
+  "orient": "v",
+  "c": 1060.73,
+  "mm": 360,
+  "a": 404.88,
+  "b": 423.36,
+  "length_mm": 650.5,
+  "area_m2": 0.2342,
+  "aspect": 1.81,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.31,
+  "bbox_mm": {
+   "w": 650.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0242",
+  "orient": "v",
+  "c": 1060.73,
+  "mm": 360,
+  "a": 539.76,
+  "b": 553.2,
+  "length_mm": 473.1,
+  "area_m2": 0.1703,
+  "aspect": 1.31,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.19,
+  "bbox_mm": {
+   "w": 473.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0301",
+  "orient": "v",
+  "c": 1073.64,
+  "mm": 360,
+  "a": 555.36,
+  "b": 572.88,
+  "length_mm": 616.7,
+  "area_m2": 0.222,
+  "aspect": 1.71,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.93,
+  "bbox_mm": {
+   "w": 616.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0306",
+  "orient": "v",
+  "c": 1076.67,
+  "mm": 360,
+  "a": 337.2,
+  "b": 365.04,
+  "length_mm": 980.0,
+  "area_m2": 0.3528,
+  "aspect": 2.72,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.03,
+  "bbox_mm": {
+   "w": 980.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0307",
+  "orient": "v",
+  "c": 1076.67,
+  "mm": 360,
+  "a": 370.56,
+  "b": 380.88,
+  "length_mm": 363.3,
+  "area_m2": 0.1308,
+  "aspect": 1.01,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.32,
+  "bbox_mm": {
+   "w": 363.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0308",
+  "orient": "v",
+  "c": 1076.67,
+  "mm": 360,
+  "a": 404.88,
+  "b": 423.36,
+  "length_mm": 650.5,
+  "area_m2": 0.2342,
+  "aspect": 1.81,
+  "enclosed_count": 1,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.01,
+  "bbox_mm": {
+   "w": 650.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0309",
+  "orient": "v",
+  "c": 1076.67,
+  "mm": 360,
+  "a": 497.04,
+  "b": 509.52,
+  "length_mm": 439.3,
+  "area_m2": 0.1581,
+  "aspect": 1.22,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.2,
+  "bbox_mm": {
+   "w": 439.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0329",
+  "orient": "v",
+  "c": 1205.04,
+  "mm": 360,
+  "a": 491.28,
+  "b": 502.8,
+  "length_mm": 405.5,
+  "area_m2": 0.146,
+  "aspect": 1.13,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.21,
+  "bbox_mm": {
+   "w": 405.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0330",
+  "orient": "v",
+  "c": 1205.04,
+  "mm": 360,
+  "a": 525.6,
+  "b": 549.84,
+  "length_mm": 853.2,
+  "area_m2": 0.3072,
+  "aspect": 2.37,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.97,
+  "bbox_mm": {
+   "w": 853.2,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0335",
+  "orient": "v",
+  "c": 1218.12,
+  "mm": 360,
+  "a": 444.24,
+  "b": 453.84,
+  "length_mm": 337.9,
+  "area_m2": 0.1217,
+  "aspect": 0.94,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.86,
+  "bbox_mm": {
+   "w": 337.9,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0342",
+  "orient": "v",
+  "c": 1245.12,
+  "mm": 360,
+  "a": 487.2,
+  "b": 513.84,
+  "length_mm": 937.7,
+  "area_m2": 0.3376,
+  "aspect": 2.6,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.98,
+  "bbox_mm": {
+   "w": 937.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0356",
+  "orient": "v",
+  "c": 1261.8,
+  "mm": 360,
+  "a": 555.36,
+  "b": 591.6,
+  "length_mm": 1275.6,
+  "area_m2": 0.4592,
+  "aspect": 3.54,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.15,
+  "bbox_mm": {
+   "w": 1275.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0357",
+  "orient": "v",
+  "c": 1261.8,
+  "mm": 360,
+  "a": 672.24,
+  "b": 708.72,
+  "length_mm": 1284.1,
+  "area_m2": 0.4623,
+  "aspect": 3.57,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 4.15,
+  "bbox_mm": {
+   "w": 1284.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0358",
+  "orient": "v",
+  "c": 1261.8,
+  "mm": 360,
+  "a": 729.36,
+  "b": 742.8,
+  "length_mm": 473.1,
+  "area_m2": 0.1703,
+  "aspect": 1.31,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.22,
+  "bbox_mm": {
+   "w": 473.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0359",
+  "orient": "v",
+  "c": 1261.8,
+  "mm": 360,
+  "a": 754.08,
+  "b": 776.88,
+  "length_mm": 802.6,
+  "area_m2": 0.2889,
+  "aspect": 2.23,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.03,
+  "bbox_mm": {
+   "w": 802.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0360",
+  "orient": "v",
+  "c": 1264.82,
+  "mm": 360,
+  "a": 337.2,
+  "b": 365.04,
+  "length_mm": 980.0,
+  "area_m2": 0.3528,
+  "aspect": 2.72,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.99,
+  "bbox_mm": {
+   "w": 980.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0361",
+  "orient": "v",
+  "c": 1264.82,
+  "mm": 360,
+  "a": 370.56,
+  "b": 380.88,
+  "length_mm": 363.3,
+  "area_m2": 0.1308,
+  "aspect": 1.01,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.33,
+  "bbox_mm": {
+   "w": 363.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0362",
+  "orient": "v",
+  "c": 1264.82,
+  "mm": 360,
+  "a": 410.88,
+  "b": 423.36,
+  "length_mm": 439.3,
+  "area_m2": 0.1581,
+  "aspect": 1.22,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.23,
+  "bbox_mm": {
+   "w": 439.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0366",
+  "orient": "v",
+  "c": 1266.96,
+  "mm": 360,
+  "a": 434.64,
+  "b": 443.28,
+  "length_mm": 304.1,
+  "area_m2": 0.1095,
+  "aspect": 0.84,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.8,
+  "bbox_mm": {
+   "w": 304.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0378",
+  "orient": "v",
+  "c": 1273.08,
+  "mm": 360,
+  "a": 215.76,
+  "b": 248.16,
+  "length_mm": 1140.5,
+  "area_m2": 0.4106,
+  "aspect": 3.17,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.01,
+  "bbox_mm": {
+   "w": 1140.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0383",
+  "orient": "v",
+  "c": 1280.88,
+  "mm": 360,
+  "a": 410.88,
+  "b": 423.36,
+  "length_mm": 439.3,
+  "area_m2": 0.1581,
+  "aspect": 1.22,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.3,
+  "bbox_mm": {
+   "w": 439.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0384",
+  "orient": "v",
+  "c": 1286.64,
+  "mm": 360,
+  "a": 511.68,
+  "b": 525.6,
+  "length_mm": 490.0,
+  "area_m2": 0.1764,
+  "aspect": 1.36,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.07,
+  "bbox_mm": {
+   "w": 490.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0387",
+  "orient": "v",
+  "c": 1317.12,
+  "mm": 360,
+  "a": 484.32,
+  "b": 502.8,
+  "length_mm": 650.5,
+  "area_m2": 0.2342,
+  "aspect": 1.81,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.3,
+  "bbox_mm": {
+   "w": 650.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0388",
+  "orient": "v",
+  "c": 1328.64,
+  "mm": 360,
+  "a": 417.6,
+  "b": 425.76,
+  "length_mm": 287.2,
+  "area_m2": 0.1034,
+  "aspect": 0.8,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.01,
+  "bbox_mm": {
+   "w": 287.2,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0400",
+  "orient": "v",
+  "c": 1381.08,
+  "mm": 360,
+  "a": 337.2,
+  "b": 372.24,
+  "length_mm": 1233.4,
+  "area_m2": 0.444,
+  "aspect": 3.43,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.87,
+  "bbox_mm": {
+   "w": 1233.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0409",
+  "orient": "v",
+  "c": 1426.62,
+  "mm": 360,
+  "a": 489.84,
+  "b": 511.44,
+  "length_mm": 760.3,
+  "area_m2": 0.2737,
+  "aspect": 2.11,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.94,
+  "bbox_mm": {
+   "w": 760.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0410",
+  "orient": "v",
+  "c": 1426.62,
+  "mm": 360,
+  "a": 576.48,
+  "b": 661.44,
+  "length_mm": 2990.6,
+  "area_m2": 1.0766,
+  "aspect": 8.31,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.35,
+  "bbox_mm": {
+   "w": 2990.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0413",
+  "orient": "v",
+  "c": 1469.0,
+  "mm": 360,
+  "a": 367.2,
+  "b": 379.44,
+  "length_mm": 430.8,
+  "area_m2": 0.1551,
+  "aspect": 1.2,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.87,
+  "bbox_mm": {
+   "w": 430.8,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0414",
+  "orient": "v",
+  "c": 1469.0,
+  "mm": 360,
+  "a": 494.16,
+  "b": 507.12,
+  "length_mm": 456.2,
+  "area_m2": 0.1642,
+  "aspect": 1.27,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.71,
+  "bbox_mm": {
+   "w": 456.2,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0415",
+  "orient": "v",
+  "c": 1469.0,
+  "mm": 360,
+  "a": 512.88,
+  "b": 521.52,
+  "length_mm": 304.1,
+  "area_m2": 0.1095,
+  "aspect": 0.84,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 4.25,
+  "bbox_mm": {
+   "w": 304.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0416",
+  "orient": "v",
+  "c": 1471.44,
+  "mm": 360,
+  "a": 494.16,
+  "b": 504.72,
+  "length_mm": 371.7,
+  "area_m2": 0.1338,
+  "aspect": 1.03,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.63,
+  "bbox_mm": {
+   "w": 371.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0422",
+  "orient": "v",
+  "c": 1476.6,
+  "mm": 360,
+  "a": 215.76,
+  "b": 248.16,
+  "length_mm": 1140.5,
+  "area_m2": 0.4106,
+  "aspect": 3.17,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.9,
+  "bbox_mm": {
+   "w": 1140.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0441",
+  "orient": "v",
+  "c": 1479.36,
+  "mm": 360,
+  "a": 672.24,
+  "b": 704.4,
+  "length_mm": 1132.0,
+  "area_m2": 0.4075,
+  "aspect": 3.14,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 4.5,
+  "bbox_mm": {
+   "w": 1132.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0473",
+  "orient": "v",
+  "c": 1484.88,
+  "mm": 360,
+  "a": 410.88,
+  "b": 423.36,
+  "length_mm": 439.3,
+  "area_m2": 0.1581,
+  "aspect": 1.22,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.05,
+  "bbox_mm": {
+   "w": 439.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0481",
+  "orient": "v",
+  "c": 1516.68,
+  "mm": 360,
+  "a": 370.56,
+  "b": 380.88,
+  "length_mm": 363.3,
+  "area_m2": 0.1308,
+  "aspect": 1.01,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.03,
+  "bbox_mm": {
+   "w": 363.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0498",
+  "orient": "v",
+  "c": 1612.32,
+  "mm": 360,
+  "a": 414.72,
+  "b": 429.12,
+  "length_mm": 506.9,
+  "area_m2": 0.1825,
+  "aspect": 1.41,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.76,
+  "bbox_mm": {
+   "w": 506.9,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0511",
+  "orient": "v",
+  "c": 1672.92,
+  "mm": 360,
+  "a": 414.72,
+  "b": 423.36,
+  "length_mm": 304.1,
+  "area_m2": 0.1095,
+  "aspect": 0.84,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.74,
+  "bbox_mm": {
+   "w": 304.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0512",
+  "orient": "v",
+  "c": 1672.92,
+  "mm": 360,
+  "a": 497.04,
+  "b": 509.52,
+  "length_mm": 439.3,
+  "area_m2": 0.1581,
+  "aspect": 1.22,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.19,
+  "bbox_mm": {
+   "w": 439.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0578",
+  "orient": "v",
+  "c": 1688.86,
+  "mm": 360,
+  "a": 497.04,
+  "b": 509.52,
+  "length_mm": 439.3,
+  "area_m2": 0.1581,
+  "aspect": 1.22,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.01,
+  "bbox_mm": {
+   "w": 439.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0579",
+  "orient": "v",
+  "c": 1688.86,
+  "mm": 360,
+  "a": 539.52,
+  "b": 549.6,
+  "length_mm": 354.8,
+  "area_m2": 0.1277,
+  "aspect": 0.99,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.31,
+  "bbox_mm": {
+   "w": 354.8,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0580",
+  "orient": "v",
+  "c": 1688.86,
+  "mm": 360,
+  "a": 555.36,
+  "b": 579.12,
+  "length_mm": 836.4,
+  "area_m2": 0.3011,
+  "aspect": 2.32,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.98,
+  "bbox_mm": {
+   "w": 836.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0581",
+  "orient": "v",
+  "c": 1721.28,
+  "mm": 360,
+  "a": 357.12,
+  "b": 396.48,
+  "length_mm": 1385.5,
+  "area_m2": 0.4988,
+  "aspect": 3.85,
+  "enclosed_count": 1,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.05,
+  "bbox_mm": {
+   "w": 1385.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0616",
+  "orient": "v",
+  "c": 1874.04,
+  "mm": 360,
+  "a": 497.04,
+  "b": 511.2,
+  "length_mm": 498.4,
+  "area_m2": 0.1794,
+  "aspect": 1.38,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.85,
+  "bbox_mm": {
+   "w": 498.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0617",
+  "orient": "v",
+  "c": 1874.04,
+  "mm": 360,
+  "a": 555.6,
+  "b": 569.28,
+  "length_mm": 481.5,
+  "area_m2": 0.1734,
+  "aspect": 1.34,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.21,
+  "bbox_mm": {
+   "w": 481.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0619",
+  "orient": "v",
+  "c": 1874.28,
+  "mm": 360,
+  "a": 497.04,
+  "b": 509.52,
+  "length_mm": 439.3,
+  "area_m2": 0.1581,
+  "aspect": 1.22,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.85,
+  "bbox_mm": {
+   "w": 439.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0630",
+  "orient": "v",
+  "c": 1885.32,
+  "mm": 360,
+  "a": 215.76,
+  "b": 248.16,
+  "length_mm": 1140.5,
+  "area_m2": 0.4106,
+  "aspect": 3.17,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.13,
+  "bbox_mm": {
+   "w": 1140.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0631",
+  "orient": "v",
+  "c": 1885.32,
+  "mm": 360,
+  "a": 672.24,
+  "b": 704.4,
+  "length_mm": 1132.0,
+  "area_m2": 0.4075,
+  "aspect": 3.14,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.97,
+  "bbox_mm": {
+   "w": 1132.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0648",
+  "orient": "v",
+  "c": 1979.16,
+  "mm": 360,
+  "a": 544.08,
+  "b": 557.52,
+  "length_mm": 473.1,
+  "area_m2": 0.1703,
+  "aspect": 1.31,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.21,
+  "bbox_mm": {
+   "w": 473.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0659",
+  "orient": "v",
+  "c": 2050.8,
+  "mm": 360,
+  "a": 493.2,
+  "b": 507.12,
+  "length_mm": 490.0,
+  "area_m2": 0.1764,
+  "aspect": 1.36,
+  "enclosed_count": 1,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.85,
+  "bbox_mm": {
+   "w": 490.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0673",
+  "orient": "v",
+  "c": 2088.84,
+  "mm": 360,
+  "a": 672.24,
+  "b": 704.4,
+  "length_mm": 1132.0,
+  "area_m2": 0.4075,
+  "aspect": 3.14,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.92,
+  "bbox_mm": {
+   "w": 1132.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "V0707",
+  "orient": "v",
+  "c": 2116.68,
+  "mm": 360,
+  "a": 497.04,
+  "b": 509.52,
+  "length_mm": 439.3,
+  "area_m2": 0.1581,
+  "aspect": 1.22,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.11,
+  "bbox_mm": {
+   "w": 439.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0016",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 768.24,
+  "b": 779.52,
+  "length_mm": 397.1,
+  "area_m2": 0.1429,
+  "aspect": 1.1,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.61,
+  "bbox_mm": {
+   "w": 397.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0017",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 802.32,
+  "b": 862.8,
+  "length_mm": 2128.9,
+  "area_m2": 0.7664,
+  "aspect": 5.91,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.21,
+  "bbox_mm": {
+   "w": 2128.9,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0018",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 866.16,
+  "b": 926.88,
+  "length_mm": 2137.3,
+  "area_m2": 0.7694,
+  "aspect": 5.94,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.27,
+  "bbox_mm": {
+   "w": 2137.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0019",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 949.68,
+  "b": 964.8,
+  "length_mm": 532.2,
+  "area_m2": 0.1916,
+  "aspect": 1.48,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.61,
+  "bbox_mm": {
+   "w": 532.2,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0020",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 968.4,
+  "b": 983.52,
+  "length_mm": 532.2,
+  "area_m2": 0.1916,
+  "aspect": 1.48,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.35,
+  "bbox_mm": {
+   "w": 532.2,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0021",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 1006.32,
+  "b": 1067.04,
+  "length_mm": 2137.3,
+  "area_m2": 0.7694,
+  "aspect": 5.94,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.04,
+  "bbox_mm": {
+   "w": 2137.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0022",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 1070.4,
+  "b": 1131.12,
+  "length_mm": 2137.3,
+  "area_m2": 0.7694,
+  "aspect": 5.94,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.24,
+  "bbox_mm": {
+   "w": 2137.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0023",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 1153.68,
+  "b": 1169.04,
+  "length_mm": 540.7,
+  "area_m2": 0.1946,
+  "aspect": 1.5,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.63,
+  "bbox_mm": {
+   "w": 540.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0024",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 1172.4,
+  "b": 1187.76,
+  "length_mm": 540.7,
+  "area_m2": 0.1946,
+  "aspect": 1.5,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.47,
+  "bbox_mm": {
+   "w": 540.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0025",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 1210.32,
+  "b": 1266.96,
+  "length_mm": 1993.7,
+  "area_m2": 0.7177,
+  "aspect": 5.54,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.12,
+  "bbox_mm": {
+   "w": 1993.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0026",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 1482.48,
+  "b": 1544.88,
+  "length_mm": 2196.5,
+  "area_m2": 0.7907,
+  "aspect": 6.1,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.69,
+  "bbox_mm": {
+   "w": 2196.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0027",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 1567.44,
+  "b": 1590.24,
+  "length_mm": 802.6,
+  "area_m2": 0.2889,
+  "aspect": 2.23,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.62,
+  "bbox_mm": {
+   "w": 802.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0028",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 1612.8,
+  "b": 1679.28,
+  "length_mm": 2340.1,
+  "area_m2": 0.8424,
+  "aspect": 6.5,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 4.69,
+  "bbox_mm": {
+   "w": 2340.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0029",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 1682.64,
+  "b": 1748.88,
+  "length_mm": 2331.6,
+  "area_m2": 0.8394,
+  "aspect": 6.48,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.06,
+  "bbox_mm": {
+   "w": 2331.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0030",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 1771.68,
+  "b": 1794.24,
+  "length_mm": 794.1,
+  "area_m2": 0.2859,
+  "aspect": 2.21,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.24,
+  "bbox_mm": {
+   "w": 794.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0031",
+  "orient": "h",
+  "c": 253.56,
+  "mm": 360,
+  "a": 1817.04,
+  "b": 1879.2,
+  "length_mm": 2188.0,
+  "area_m2": 0.7877,
+  "aspect": 6.08,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.41,
+  "bbox_mm": {
+   "w": 2188.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0105",
+  "orient": "h",
+  "c": 365.16,
+  "mm": 360,
+  "a": 1827.36,
+  "b": 1872.72,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 1,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.04,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0122",
+  "orient": "h",
+  "c": 375.72,
+  "mm": 360,
+  "a": 574.08,
+  "b": 619.44,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.0,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0123",
+  "orient": "h",
+  "c": 375.72,
+  "mm": 360,
+  "a": 813.36,
+  "b": 858.72,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.91,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0124",
+  "orient": "h",
+  "c": 375.72,
+  "mm": 360,
+  "a": 873.12,
+  "b": 918.48,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.98,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0125",
+  "orient": "h",
+  "c": 375.72,
+  "mm": 360,
+  "a": 1010.64,
+  "b": 1056.0,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.76,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0126",
+  "orient": "h",
+  "c": 375.72,
+  "mm": 360,
+  "a": 1081.44,
+  "b": 1126.8,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.94,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0127",
+  "orient": "h",
+  "c": 375.72,
+  "mm": 360,
+  "a": 1202.4,
+  "b": 1260.0,
+  "length_mm": 2027.5,
+  "area_m2": 0.7299,
+  "aspect": 5.63,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.83,
+  "bbox_mm": {
+   "w": 2027.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0128",
+  "orient": "h",
+  "c": 375.72,
+  "mm": 360,
+  "a": 1285.2,
+  "b": 1330.56,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.8,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0129",
+  "orient": "h",
+  "c": 375.72,
+  "mm": 360,
+  "a": 1488.96,
+  "b": 1534.32,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.01,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0130",
+  "orient": "h",
+  "c": 375.72,
+  "mm": 360,
+  "a": 1827.36,
+  "b": 1872.72,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.83,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0131",
+  "orient": "h",
+  "c": 375.72,
+  "mm": 360,
+  "a": 1897.68,
+  "b": 1943.04,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.96,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0132",
+  "orient": "h",
+  "c": 375.72,
+  "mm": 360,
+  "a": 2030.88,
+  "b": 2076.24,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.97,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0133",
+  "orient": "h",
+  "c": 375.96,
+  "mm": 360,
+  "a": 598.8,
+  "b": 610.8,
+  "length_mm": 422.4,
+  "area_m2": 0.1521,
+  "aspect": 1.17,
+  "enclosed_count": 1,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.23,
+  "bbox_mm": {
+   "w": 422.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0134",
+  "orient": "h",
+  "c": 375.96,
+  "mm": 360,
+  "a": 1202.4,
+  "b": 1214.16,
+  "length_mm": 414.0,
+  "area_m2": 0.149,
+  "aspect": 1.15,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.24,
+  "bbox_mm": {
+   "w": 414.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0161",
+  "orient": "h",
+  "c": 403.8,
+  "mm": 360,
+  "a": 2074.08,
+  "b": 2088.96,
+  "length_mm": 523.8,
+  "area_m2": 0.1886,
+  "aspect": 1.45,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.13,
+  "bbox_mm": {
+   "w": 523.8,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0183",
+  "orient": "h",
+  "c": 423.72,
+  "mm": 360,
+  "a": 1867.44,
+  "b": 1902.48,
+  "length_mm": 1233.4,
+  "area_m2": 0.444,
+  "aspect": 3.43,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.39,
+  "bbox_mm": {
+   "w": 1233.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0216",
+  "orient": "h",
+  "c": 434.4,
+  "mm": 360,
+  "a": 511.68,
+  "b": 534.48,
+  "length_mm": 802.6,
+  "area_m2": 0.2889,
+  "aspect": 2.23,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.17,
+  "bbox_mm": {
+   "w": 802.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0217",
+  "orient": "h",
+  "c": 434.4,
+  "mm": 360,
+  "a": 547.68,
+  "b": 590.64,
+  "length_mm": 1512.2,
+  "area_m2": 0.5444,
+  "aspect": 4.2,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.21,
+  "bbox_mm": {
+   "w": 1512.2,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0237",
+  "orient": "h",
+  "c": 439.56,
+  "mm": 360,
+  "a": 768.24,
+  "b": 778.08,
+  "length_mm": 346.4,
+  "area_m2": 0.1247,
+  "aspect": 0.96,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.14,
+  "bbox_mm": {
+   "w": 346.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0240",
+  "orient": "h",
+  "c": 445.68,
+  "mm": 360,
+  "a": 1221.36,
+  "b": 1260.24,
+  "length_mm": 1368.6,
+  "area_m2": 0.4927,
+  "aspect": 3.8,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.66,
+  "bbox_mm": {
+   "w": 1368.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0243",
+  "orient": "h",
+  "c": 468.48,
+  "mm": 360,
+  "a": 866.64,
+  "b": 875.04,
+  "length_mm": 295.7,
+  "area_m2": 0.1064,
+  "aspect": 0.82,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.76,
+  "bbox_mm": {
+   "w": 295.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0244",
+  "orient": "h",
+  "c": 468.48,
+  "mm": 360,
+  "a": 893.28,
+  "b": 901.92,
+  "length_mm": 304.1,
+  "area_m2": 0.1095,
+  "aspect": 0.84,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.82,
+  "bbox_mm": {
+   "w": 304.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0245",
+  "orient": "h",
+  "c": 468.48,
+  "mm": 360,
+  "a": 908.64,
+  "b": 917.28,
+  "length_mm": 304.1,
+  "area_m2": 0.1095,
+  "aspect": 0.84,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.03,
+  "bbox_mm": {
+   "w": 304.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0246",
+  "orient": "h",
+  "c": 468.48,
+  "mm": 360,
+  "a": 951.84,
+  "b": 965.28,
+  "length_mm": 473.1,
+  "area_m2": 0.1703,
+  "aspect": 1.31,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.96,
+  "bbox_mm": {
+   "w": 473.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0313",
+  "orient": "h",
+  "c": 496.24,
+  "mm": 360,
+  "a": 863.04,
+  "b": 880.08,
+  "length_mm": 599.8,
+  "area_m2": 0.2159,
+  "aspect": 1.67,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.66,
+  "bbox_mm": {
+   "w": 599.8,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0314",
+  "orient": "h",
+  "c": 496.24,
+  "mm": 360,
+  "a": 1249.44,
+  "b": 1261.44,
+  "length_mm": 422.4,
+  "area_m2": 0.1521,
+  "aspect": 1.17,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.34,
+  "bbox_mm": {
+   "w": 422.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0336",
+  "orient": "h",
+  "c": 506.28,
+  "mm": 360,
+  "a": 1252.08,
+  "b": 1261.44,
+  "length_mm": 329.5,
+  "area_m2": 0.1186,
+  "aspect": 0.92,
+  "enclosed_count": 1,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.16,
+  "bbox_mm": {
+   "w": 329.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0361",
+  "orient": "h",
+  "c": 543.24,
+  "mm": 360,
+  "a": 1695.84,
+  "b": 1706.88,
+  "length_mm": 388.6,
+  "area_m2": 0.1399,
+  "aspect": 1.08,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.03,
+  "bbox_mm": {
+   "w": 388.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0362",
+  "orient": "h",
+  "c": 543.24,
+  "mm": 360,
+  "a": 1899.84,
+  "b": 1909.68,
+  "length_mm": 346.4,
+  "area_m2": 0.1247,
+  "aspect": 0.96,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.96,
+  "bbox_mm": {
+   "w": 346.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0363",
+  "orient": "h",
+  "c": 543.24,
+  "mm": 360,
+  "a": 2037.36,
+  "b": 2049.12,
+  "length_mm": 414.0,
+  "area_m2": 0.149,
+  "aspect": 1.15,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.94,
+  "bbox_mm": {
+   "w": 414.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0365",
+  "orient": "h",
+  "c": 544.67,
+  "mm": 360,
+  "a": 979.44,
+  "b": 1024.8,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.11,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0366",
+  "orient": "h",
+  "c": 544.67,
+  "mm": 360,
+  "a": 1078.56,
+  "b": 1123.92,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.86,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0367",
+  "orient": "h",
+  "c": 544.67,
+  "mm": 360,
+  "a": 1210.32,
+  "b": 1255.68,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.8,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0368",
+  "orient": "h",
+  "c": 544.67,
+  "mm": 360,
+  "a": 1479.6,
+  "b": 1518.96,
+  "length_mm": 1385.5,
+  "area_m2": 0.4988,
+  "aspect": 3.85,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 4.95,
+  "bbox_mm": {
+   "w": 1385.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0369",
+  "orient": "h",
+  "c": 544.67,
+  "mm": 360,
+  "a": 1693.68,
+  "b": 1739.04,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.98,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0370",
+  "orient": "h",
+  "c": 544.67,
+  "mm": 360,
+  "a": 1826.88,
+  "b": 1872.24,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 1,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.7,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0371",
+  "orient": "h",
+  "c": 544.67,
+  "mm": 360,
+  "a": 1897.68,
+  "b": 1943.04,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.77,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0372",
+  "orient": "h",
+  "c": 544.67,
+  "mm": 360,
+  "a": 2030.88,
+  "b": 2076.24,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 0.81,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0374",
+  "orient": "h",
+  "c": 547.56,
+  "mm": 360,
+  "a": 874.56,
+  "b": 919.92,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.45,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0385",
+  "orient": "h",
+  "c": 555.96,
+  "mm": 360,
+  "a": 1615.92,
+  "b": 1661.28,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.17,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0393",
+  "orient": "h",
+  "c": 564.48,
+  "mm": 360,
+  "a": 808.08,
+  "b": 853.44,
+  "length_mm": 1596.7,
+  "area_m2": 0.5748,
+  "aspect": 4.44,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.51,
+  "bbox_mm": {
+   "w": 1596.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0417",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 504.24,
+  "b": 581.04,
+  "length_mm": 2703.4,
+  "area_m2": 0.9732,
+  "aspect": 7.51,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 4.88,
+  "bbox_mm": {
+   "w": 2703.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0418",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 590.64,
+  "b": 671.76,
+  "length_mm": 2855.4,
+  "area_m2": 1.028,
+  "aspect": 7.93,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.9,
+  "bbox_mm": {
+   "w": 2855.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0419",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 694.56,
+  "b": 756.96,
+  "length_mm": 2196.5,
+  "area_m2": 0.7907,
+  "aspect": 6.1,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.87,
+  "bbox_mm": {
+   "w": 2196.5,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0420",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 971.76,
+  "b": 1028.88,
+  "length_mm": 2010.6,
+  "area_m2": 0.7238,
+  "aspect": 5.59,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 7.32,
+  "bbox_mm": {
+   "w": 2010.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0421",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1051.68,
+  "b": 1067.04,
+  "length_mm": 540.7,
+  "area_m2": 0.1946,
+  "aspect": 1.5,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 7.32,
+  "bbox_mm": {
+   "w": 540.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0422",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1070.4,
+  "b": 1085.76,
+  "length_mm": 540.7,
+  "area_m2": 0.1946,
+  "aspect": 1.5,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 7.33,
+  "bbox_mm": {
+   "w": 540.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0423",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1108.32,
+  "b": 1164.96,
+  "length_mm": 1993.7,
+  "area_m2": 0.7177,
+  "aspect": 5.54,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.01,
+  "bbox_mm": {
+   "w": 1993.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0424",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1168.32,
+  "b": 1176.48,
+  "length_mm": 287.2,
+  "area_m2": 0.1034,
+  "aspect": 0.8,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.44,
+  "bbox_mm": {
+   "w": 287.2,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0425",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1199.04,
+  "b": 1256.4,
+  "length_mm": 2019.1,
+  "area_m2": 0.7269,
+  "aspect": 5.61,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 4.88,
+  "bbox_mm": {
+   "w": 2019.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0426",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1485.36,
+  "b": 1524.96,
+  "length_mm": 1393.9,
+  "area_m2": 0.5018,
+  "aspect": 3.87,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.7,
+  "bbox_mm": {
+   "w": 1393.9,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0427",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1547.76,
+  "b": 1556.16,
+  "length_mm": 295.7,
+  "area_m2": 0.1064,
+  "aspect": 0.82,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 2.14,
+  "bbox_mm": {
+   "w": 295.7,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0428",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1561.92,
+  "b": 1573.2,
+  "length_mm": 397.1,
+  "area_m2": 0.1429,
+  "aspect": 1.1,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.66,
+  "bbox_mm": {
+   "w": 397.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0429",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1612.8,
+  "b": 1679.28,
+  "length_mm": 2340.1,
+  "area_m2": 0.8424,
+  "aspect": 6.5,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 1.64,
+  "bbox_mm": {
+   "w": 2340.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0430",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1682.64,
+  "b": 1748.88,
+  "length_mm": 2331.6,
+  "area_m2": 0.8394,
+  "aspect": 6.48,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.93,
+  "bbox_mm": {
+   "w": 2331.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0431",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1771.68,
+  "b": 1781.28,
+  "length_mm": 337.9,
+  "area_m2": 0.1217,
+  "aspect": 0.94,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.71,
+  "bbox_mm": {
+   "w": 337.9,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0432",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1784.64,
+  "b": 1794.24,
+  "length_mm": 337.9,
+  "area_m2": 0.1217,
+  "aspect": 0.94,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.91,
+  "bbox_mm": {
+   "w": 337.9,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0433",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 1817.04,
+  "b": 1879.92,
+  "length_mm": 2213.4,
+  "area_m2": 0.7968,
+  "aspect": 6.15,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.7,
+  "bbox_mm": {
+   "w": 2213.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0434",
+  "orient": "h",
+  "c": 666.84,
+  "mm": 360,
+  "a": 2109.12,
+  "b": 2123.76,
+  "length_mm": 515.3,
+  "area_m2": 0.1855,
+  "aspect": 1.43,
+  "enclosed_count": 1,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.46,
+  "bbox_mm": {
+   "w": 515.3,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0535",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 768.24,
+  "b": 779.52,
+  "length_mm": 397.1,
+  "area_m2": 0.1429,
+  "aspect": 1.1,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.4,
+  "bbox_mm": {
+   "w": 397.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0536",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 822.0,
+  "b": 841.92,
+  "length_mm": 701.2,
+  "area_m2": 0.2524,
+  "aspect": 1.95,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 5.42,
+  "bbox_mm": {
+   "w": 701.2,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0537",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 847.68,
+  "b": 861.84,
+  "length_mm": 498.4,
+  "area_m2": 0.1794,
+  "aspect": 1.38,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.22,
+  "bbox_mm": {
+   "w": 498.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0538",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 867.36,
+  "b": 881.52,
+  "length_mm": 498.4,
+  "area_m2": 0.1794,
+  "aspect": 1.38,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.91,
+  "bbox_mm": {
+   "w": 498.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0539",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 887.28,
+  "b": 909.12,
+  "length_mm": 768.8,
+  "area_m2": 0.2768,
+  "aspect": 2.14,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 7.74,
+  "bbox_mm": {
+   "w": 768.8,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0540",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 949.68,
+  "b": 960.96,
+  "length_mm": 397.1,
+  "area_m2": 0.1429,
+  "aspect": 1.1,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 9.1,
+  "bbox_mm": {
+   "w": 397.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0541",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 1267.2,
+  "b": 1387.44,
+  "length_mm": 4232.4,
+  "area_m2": 1.5237,
+  "aspect": 11.76,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.2,
+  "bbox_mm": {
+   "w": 4232.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0542",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 1393.2,
+  "b": 1474.08,
+  "length_mm": 2847.0,
+  "area_m2": 1.0249,
+  "aspect": 7.91,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 3.95,
+  "bbox_mm": {
+   "w": 2847.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0543",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 1890.72,
+  "b": 1902.0,
+  "length_mm": 397.1,
+  "area_m2": 0.1429,
+  "aspect": 1.1,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.64,
+  "bbox_mm": {
+   "w": 397.1,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0544",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 1907.76,
+  "b": 1928.64,
+  "length_mm": 735.0,
+  "area_m2": 0.2646,
+  "aspect": 2.04,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.58,
+  "bbox_mm": {
+   "w": 735.0,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0545",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 1969.92,
+  "b": 1984.08,
+  "length_mm": 498.4,
+  "area_m2": 0.1794,
+  "aspect": 1.38,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.84,
+  "bbox_mm": {
+   "w": 498.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0546",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 1989.84,
+  "b": 2004.0,
+  "length_mm": 498.4,
+  "area_m2": 0.1794,
+  "aspect": 1.38,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.96,
+  "bbox_mm": {
+   "w": 498.4,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0547",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 2053.2,
+  "b": 2066.4,
+  "length_mm": 464.6,
+  "area_m2": 0.1673,
+  "aspect": 1.29,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.59,
+  "bbox_mm": {
+   "w": 464.6,
+   "h": 360.0
+  }
+ },
+ {
+  "id": "H0548",
+  "orient": "h",
+  "c": 709.8,
+  "mm": 360,
+  "a": 2072.16,
+  "b": 2083.44,
+  "length_mm": 397.1,
+  "area_m2": 0.1429,
+  "aspect": 1.1,
+  "enclosed_count": 0,
+  "enclosed": false,
+  "nearest_bathroom_m": 6.62,
+  "bbox_mm": {
+   "w": 397.1,
+   "h": 360.0
+  }
+ }
+]
