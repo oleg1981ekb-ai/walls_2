@@ -96,3 +96,33 @@ def test_passage_not_found(isolated_client):
     """POST /api/passage {opening_id:"OXXXX"} → 404."""
     r = isolated_client.post("/api/passage", json={"opening_id": "OXXXX", "user": "test"})
     assert r.status_code == 404, f"Expected 404, got {r.status_code}: {r.text[:200]}"
+
+def test_rebuild_endpoint():
+    """POST /api/rebuild на реальных out/ — проверяет s9_apply + s10_export.
+    Использует backup+restore out/ во избежание порчи артефактов релиза."""
+    import shutil
+    from pathlib import Path
+
+    from fastapi.testclient import TestClient
+
+    from walls_2.app import app
+    from walls_2.common import ROOT
+
+    client = TestClient(app)
+    out = ROOT / "out"
+    backup = ROOT / "out._backup_rebuild"
+    if backup.exists():
+        shutil.rmtree(backup)
+    shutil.copytree(out, backup)
+    try:
+        r = client.post("/api/rebuild")
+        assert r.status_code == 200, f"Expected 200, got {r.status_code}: {r.text}"
+        d = r.json()
+        assert d["ok"] is True
+        assert d.get("rooms_final", 0) > 0
+    finally:
+        # restore
+        if out.exists():
+            shutil.rmtree(out)
+        shutil.copytree(backup, out)
+        shutil.rmtree(backup)
