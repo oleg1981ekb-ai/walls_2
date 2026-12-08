@@ -148,14 +148,14 @@ SPEC-этап 3 (проёмы) = модуль s6_openings. Не путать.
 
 ### Этап 6 (сборка)
 - вход: артефакты этапов 0–5.
-- выход: decisions.jsonl записи, LOCK этапа, сборные артефакты.
-- что делает человек: фиксирует решение.
+- выход: decisions.jsonl записи, LOCK этапа, сборные артефакты (rooms_final через POST /api/rebuild).
+- что делает человек: фиксирует решение (SPA таб 6, API /api/stage/6).
 - гейт: нет флагов priority≤2 без решения; deferred ≤5%.
-- DoD: артефакт + LOCK + гейт пройден + журнал целостен.
+- DoD: артефакт + LOCK + гейт пройден + журнал целостен; POST /api/rebuild пересобирает rooms_final (s9_apply + s10_export) после merge/exclude.
 
 ### Этап 7 (выпуск)
 - вход: все артефакты предыдущих этапов.
-- выход: MANIFEST, финальный экспорт (SVG/JSON), LOCK выпуска.
+- выход: MANIFEST, финальный экспорт (SVG/JSON), LOCK выпуска (SPA таб 7, API /api/stage/7, POST /api/build-manifest, GET /api/verify-release, GET /api/release-files).
 - что делает человек: утверждает выпуск.
 - гейт: --force требует comment ≥20 символов; MANIFEST подписан.
 - DoD: MANIFEST содержит хэши всех LOCK + pdf_sha256 + config_hash + code_version + подпись; повторный прогон даёт тот же хеш.
@@ -180,6 +180,10 @@ SPEC-этап 3 (проёмы) = модуль s6_openings. Не путать.
 - API: POST /api/decision — payload соответствует схеме §3.3 (decision); валидируется LOCK и журнал.
 - POST /api/passage {opening_id, user} → помечает openig.passage=true в openings.json §3.4.
 - O — открытый проход: action="passage_pending" (TASK 5 → /api/passage → openings.json §3.4).
+- GET /api/stage/{n} (n=1,3,4,5,6,7) — состояние этапа и очередь решений (SPA tabs 1/3/4/5/6/7).
+- POST /api/undo {stage, subject_id} — append-only компенсирующая запись (action="undo", payload.undoes); undo возвращает предмет в очередь (decision→undo→verify, TASK 7b-3/7c).
+- POST /api/rebuild — пересборка rooms_final (s9_apply + s10_export) после merge/exclude этапа 6.
+- POST /api/freeze {stage} — фиксация этапа (6-7 расширены в 7b-3); POST /api/build-manifest — сборка MANIFEST; GET /api/verify-release — проверка R1-R8; GET /api/release-files — список out/release/.
 
 ## 6. Формат хранения стен (явно)
 - JSON — источник правды (walls_vN.json).
@@ -200,12 +204,14 @@ SPEC-этап 3 (проёмы) = модуль s6_openings. Не путать.
 | 6 | decisions.jsonl, LOCK | нет флагов priority≤2 без решения; deferred ≤5% | журнал целостен, повторный прогон — тот же хеш |
 | 7 | MANIFEST, экспорт | --force требует comment ≥20 символов | MANIFEST подписан, все LOCK хешированы |
 
-### Known Limitations (TASK 7a-fix completed)
+### Known Limitations (TASK 7a-fix completed; TASK 8a + 7c synced)
 - verified=0 (без ручной верификации UX).
 - Коридоры=2 (граф смежности сработал, adjacency rule in s8_classify).
 - Шахты/вентканалы=0: vent pseudo-rooms V001–V174 убраны из s7_contours; классификация «Вентканал/Шахта» удалена из s8_classify (overcount 174 vs ~22 rooms, TASK 8).
 - vents: 174 pairs (kind=vent, 360mm); 0/19 enclosed (4 walls), 10/19 with 1 wall → pairs-подход НЕ находит каналы. Настоящий канал = замкнутая 360mm-коробка (4 стены). Нужен контурный алгоритм (TASK 8d) или human-in-loop (TASK 8c). Диагностика: analysis/VENTS_ANALYSIS.md.
 - Лестница: split на 2 части (было 58.76 м², стало 53.03 / 5.73 м² — s7_contours split); тип по aspect: > 3 → Коридор, < 2 → Лестница, иначе «не определён» (5.73 м² → Лестница, т.к. aspect<2).
+- test_rebuild_endpoint возвращён в TASK 7c (был deferred в 7b-3 из-за tmp_path изоляции; теперь на реальных out/ backup+restore, tests/test_app.py). E2E suite: decision→undo→verify, freeze→LOCK, manifest→release (tests/test_e2e.py, TASK 7c).
+- v2.0.0 — release candidate (TASK 7c): 48 passed (45 + test_rebuild + 2 E2E), 10 тегов до v1.5 + v2.0.0 = 11 тегов, verify_journal V1-V6 + verify_release R1-R8 PASS.
 
 ## 8. Открытые вопросы ко мне
 1. Этап 2 (размеры) — включить в основной поток или оставить опциональным просмотром? Варианты: в основной поток / опционально.
