@@ -101,7 +101,6 @@ def test_rebuild_endpoint():
     """POST /api/rebuild на реальных out/ — проверяет s9_apply + s10_export.
     Использует backup+restore out/ во избежание порчи артефактов релиза."""
     import shutil
-    from pathlib import Path
 
     from fastapi.testclient import TestClient
 

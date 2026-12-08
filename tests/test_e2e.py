@@ -124,6 +124,7 @@ def test_full_flow_decision_undo_verify(e2e_client):
 def freeze_client(tmp_path, monkeypatch):
     """TestClient с полным набором stage_1 артефактов для freeze теста."""
     from fastapi.testclient import TestClient
+
     from walls_2 import app as app_mod
     from walls_2 import s1_walls, s4_apply
 
@@ -209,6 +210,7 @@ def test_full_cycle_freeze_stage_1(freeze_client):
 def release_client(tmp_path, monkeypatch):
     """TestClient с release артефактами для manifest/verify теста."""
     from fastapi.testclient import TestClient
+
     from walls_2 import app as app_mod
     from walls_2 import s4_apply
 
