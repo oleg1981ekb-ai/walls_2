@@ -212,6 +212,8 @@ SPEC-этап 3 (проёмы) = модуль s6_openings. Не путать.
 - Лестница: split на 2 части (было 58.76 м², стало 53.03 / 5.73 м² — s7_contours split); тип по aspect: > 3 → Коридор, < 2 → Лестница, иначе «не определён» (5.73 м² → Лестница, т.к. aspect<2).
 - test_rebuild_endpoint возвращён в TASK 7c (был deferred в 7b-3 из-за tmp_path изоляции; теперь на реальных out/ backup+restore, tests/test_app.py). E2E suite: decision→undo→verify, freeze→LOCK, manifest→release (tests/test_e2e.py, TASK 7c).
 - v2.0.0 — release candidate (TASK 7c): 48 passed (45 + test_rebuild + 2 E2E), 10 тегов до v1.5 + v2.0.0 = 11 тегов, verify_journal V1-V6 + verify_release R1-R8 PASS.
+- Cross-floor robustness (TASK 9, page_006, 3-9 этажей, корпус 1, оси 33-31): пайплайн работает на другом этаже того же корпуса — ДА; параметры те же (mm_per_pt=35.2, plan_area_pt=[535,240,2145,730], формат 2526×1191 pt); метрики vs page_004 в пределах Δ≤2 (walls 1269/1271, flags 576/580, openings 210/209, final 74/76); forced freeze без ручных решений (run_all 1-7 без freeze падает на этапе 6 — нет walls_v1.0.json); vents 174 pairs на обоих листах (TASK 8d/8c). Диагностика: analysis/CROSS_FLOOR_REPORT.md.
+- Cross-corpus (TASK 9b, page_020, корпус 2): NOT tested. True held-out (другой источник/фирма): NOT tested.
 
 ## 8. Открытые вопросы ко мне
 1. Этап 2 (размеры) — включить в основной поток или оставить опциональным просмотром? Варианты: в основной поток / опционально.
