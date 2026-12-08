@@ -204,6 +204,7 @@ SPEC-этап 3 (проёмы) = модуль s6_openings. Не путать.
 - verified=0 (без ручной верификации UX).
 - Коридоры=2 (граф смежности сработал, adjacency rule in s8_classify).
 - Шахты/вентканалы=0: vent pseudo-rooms V001–V174 убраны из s7_contours; классификация «Вентканал/Шахта» удалена из s8_classify (overcount 174 vs ~22 rooms, TASK 8).
+- vents: 174 pairs (kind=vent, 360mm); 0/19 enclosed (4 walls), 10/19 with 1 wall → pairs-подход НЕ находит каналы. Настоящий канал = замкнутая 360mm-коробка (4 стены). Нужен контурный алгоритм (TASK 8d) или human-in-loop (TASK 8c). Диагностика: analysis/VENTS_ANALYSIS.md.
 - Лестница: split на 2 части (было 58.76 м², стало 53.03 / 5.73 м² — s7_contours split); тип по aspect: > 3 → Коридор, < 2 → Лестница, иначе «не определён» (5.73 м² → Лестница, т.к. aspect<2).
 
 ## 8. Открытые вопросы ко мне
