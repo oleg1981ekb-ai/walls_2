@@ -104,6 +104,8 @@ SPEC-этап 3 (проёмы) = модуль s6_openings. Не путать.
 
 Модули исполняются один раз на своём этапе, дальше — только чтение.
 
+Sequencing `run_all` (TASK 10): этапы ≥6 читают `walls_v1.0.json` (продукт freeze этапа 1/s4). Если диапазон включает этап 4 и этап ≥6, а `--freeze` не задан, `run_all` сам выполняет этап 4 с auto-freeze (`--freeze --force`, comment авторасширяемый, LOCK `forced=true`) — это dry-run удобство для новых листов; явный `--freeze` без `--force` гейт не обходит. Перед этапом ≥6 проверяется наличие `walls_v1.0.json`, иначе понятная ошибка вместо traceback (TASK 9 finding: чистый `1-7` без freeze падал на этапе 6).
+
 ### Этап 0 (kickoff: авторазбор)
 - вход: project.yaml (конфигурация), исходный PDF.
 - выход: walls_vN.json, walls_vN.svg, page.png.

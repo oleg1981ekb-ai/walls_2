@@ -35,6 +35,9 @@ out/stage_*/events.jsonl
 out/stage_*/state.json
 out/crop_*.png
 
+# out_*/ — валидационные бэкапы (TASK 9+, untracked ломает freshness check1)
+out_*/
+
 # out/: аудит и артефакты (tracked — не игнорировать)
 !out/stage_*/decisions.jsonl
 !out/stage_*/LOCK
