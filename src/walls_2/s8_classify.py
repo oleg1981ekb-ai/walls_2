@@ -1,6 +1,8 @@
 """Этап 8а. Классификация помещений по типам с указанием основания и уверенности.
 Правила (все пороги в коде видны и меняются): санузел = небольшая площадь + вентблок рядом + проём марки 3;
-коридор = длинная узкая область; лестница = проём марки 4; номер = большая область с окном и т.д.
+коридор = длинная узкая область; лестница = проём марки 4 + плотность проёмов ≥0.3/м² + aspect ≥1.5 + площадь ≥8 м²
+(TASK 11: не по счёту openings — порог по числу проёмов нестабилен между этажами);
+номер = большая область с окном и т.д.
 Результат: out/rooms_typed.json. Каждому помещению записывается тип, причины и уверенность."""
 import numpy as np
 
@@ -58,8 +60,12 @@ def run():
             t, conf = "Санузел", "высокая"
         elif 1.2 <= a <= 7 and (nv or 3 in marks):
             t, conf = "Санузел", "низкая"
-        elif 4 in marks and a >= 8:
+        elif 4 in marks and a >= 8 and len(ops) / a >= 0.3 and aspect >= 1.5:
+            # Лестница (TASK 11): марка 4 + плотность проёмов + вытянутость.
+            # R036r: density 0.47/0.46, aspect 2.29 (page_004/page_006) — настоящая клетка.
+            # R059 page_006: density 0.12 (2 проёма на 16.26 м²) — полоса, не клетка.
             t, conf = "Лестница", "средняя"
+            why.append(f"плотность проёмов {len(ops) / a:.2f}/м2, aspect {aspect:.2f}")
         elif not r["fragment"] and a > 15 and len(ops) >= 4 and len(neighbors.get(r["region"], set())) >= 3 or aspect >= 5 and a >= 25:
             t, conf = "Коридор", "средняя"
         elif a >= 12 and any(m in (7, 8, 9) for m in marks):
@@ -70,11 +76,28 @@ def run():
             t, conf = "Прихожая", "низкая"
         s7_type = r.get("type")
         r.update(type=t, why=why, confidence=conf)
-        # split-части сохраняют тип, назначенный в s7_contours (aspect-based)
-        if r.get("split_from") and s7_type:
-            r["type"] = s7_type
-            r["confidence"] = "средняя"
+        # split-части (TASK 11): уверенный s8-тип главнее s7 aspect-типа.
+        # Раньше s7-тип затирал результат s8 безусловно — pixel-aspect части
+        # флипал через порог 2.0 между этажами (R036r: Лестница→не определён).
+        # s7-тип применяем только если s8 тип не определил.
+        if r.get("split_from"):
+            if s7_type and t == "не определён":
+                r["type"] = s7_type
+                r["confidence"] = "средняя"
             r["why"] = list(why) + [f"split из {r['split_from']}"]
+    # split-группы (TASK 11): части одной исходной области — один тип клетки.
+    # Если любая часть группы — Лестница, остальные части группы — тоже Лестница
+    # (фрагмент 5.73 м² не проходит порог площади сам по себе).
+    groups = {}
+    for r in rooms:
+        if r.get("split_from"):
+            groups.setdefault(r["split_from"], []).append(r)
+    for grp in groups.values():
+        if any(x["type"] == "Лестница" for x in grp):
+            for x in grp:
+                if not x.get("fragment"):
+                    x["type"] = "Лестница"
+                    x["confidence"] = "средняя"
     jsave("rooms_typed.json", rooms)
     cnt = {}
     for r in rooms:
