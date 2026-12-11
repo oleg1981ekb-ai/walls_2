@@ -4,10 +4,10 @@ sheet:
   pdf: input/sheet_2.pdf
   mm_per_pt: 35.2
   plan_area_pt:
-  - 280
-  - 217
-  - 1275
-  - 707
+  - 233
+  - 91
+  - 1274
+  - 761
   page_width_pt: 1684
 walls:
   standard_thickness_mm:
