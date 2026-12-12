@@ -44,7 +44,9 @@ def run():
         r["no"] = n
     jsave("rooms_final.json", final)
     ver = sum(1 for r in final if r["verified"])
-    print(f"Этап 9: помещений {len(final)}, подтверждено человеком {ver}, не подтверждено {len(final) - ver}")
+    nvent = sum(1 for r in final if r.get("src") == "vent_grid")
+    print(f"Этап 9: помещений {len(final)} (вентканалов {nvent}), подтверждено человеком {ver}, "
+          f"не подтверждено {len(final) - ver}")
 
 
 if __name__ == "__main__":

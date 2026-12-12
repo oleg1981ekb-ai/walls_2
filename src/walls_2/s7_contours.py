@@ -1,12 +1,125 @@
 """Этап 7. Контуры помещений: заливка свободных областей между стенами v1.0.
 Проёмы закрываются по результатам этапа 6 (кроме широких разрывов без отметки: это открытые проходы).
-Результат: out/rooms_contours.json и out/regions.npy (карта областей)."""
+Результат: out/rooms_contours.json и out/regions.npy (карта областей).
+TASK 8d-3: сюда же добавляются 16 вентблоков grid-detection (src=vent_grid, V001–V016)
+и out/vent_extra.json (Medium 9 + Exception G-01 для листов Excel в s10)."""
 import cv2
 import numpy as np
 
 from walls_2.common import OUT, cfg, jload, journal, jsave, mm_per_pt
 
 K = 2  # пикселей на pt
+
+# --- TASK 8d-3: вентблоки grid-detection (scripts/8d3_pre_D.py, grids_D.csv) ---
+# 35 гридов (linewidth>=0.48, шаг 100-400мм, >=4 intersections); bbox в pt.
+VENT_GRIDS = [
+    {"id": "G-01", "bbox": [855.8, 471.1, 883.0, 504.7], "v_count": 3, "h_count": 6, "intersections": 10, "matched_room_id": "R033", "matched_room_type": "Прихожая", "distance_mm": 0},
+    {"id": "G-02", "bbox": [809.5, 559.4, 851.3, 569.5], "v_count": 4, "h_count": 2, "intersections": 8, "matched_room_id": "R044", "matched_room_type": "Гостиничный номер", "distance_mm": 54},
+    {"id": "G-03", "bbox": [1255.9, 425.5, 1286.6, 453.8], "v_count": 3, "h_count": 4, "intersections": 8, "matched_room_id": "R036l", "matched_room_type": "Лестница", "distance_mm": 0},
+    {"id": "G-04", "bbox": [1856.4, 372.0, 1914.0, 423.8], "v_count": 4, "h_count": 3, "intersections": 7, "matched_room_id": "R016", "matched_room_type": "Гостиничный номер", "distance_mm": 0},
+    {"id": "G-05", "bbox": [814.8, 372.0, 856.6, 380.9], "v_count": 3, "h_count": 2, "intersections": 6, "matched_room_id": "R025", "matched_room_type": "Санузел", "distance_mm": 56},
+    {"id": "G-06", "bbox": [1016.9, 370.6, 1053.8, 380.9], "v_count": 3, "h_count": 2, "intersections": 6, "matched_room_id": "R027", "matched_room_type": "Санузел", "distance_mm": 56},
+    {"id": "G-07", "bbox": [1309.0, 370.6, 1338.2, 401.8], "v_count": 3, "h_count": 3, "intersections": 6, "matched_room_id": "R003", "matched_room_type": "Гостиничный номер", "distance_mm": 0},
+    {"id": "G-08", "bbox": [1899.8, 370.6, 1937.5, 380.9], "v_count": 3, "h_count": 2, "intersections": 6, "matched_room_id": "R020", "matched_room_type": "Санузел", "distance_mm": 56},
+    {"id": "G-09", "bbox": [1899.8, 541.0, 1937.5, 549.8], "v_count": 3, "h_count": 2, "intersections": 6, "matched_room_id": "R050", "matched_room_type": "Гостиничный номер", "distance_mm": 62},
+    {"id": "G-10", "bbox": [758.2, 425.5, 779.3, 453.8], "v_count": 3, "h_count": 3, "intersections": 5, "matched_room_id": "R001", "matched_room_type": "Коридор", "distance_mm": 0},
+    {"id": "G-11", "bbox": [799.4, 481.4, 827.8, 515.5], "v_count": 2, "h_count": 3, "intersections": 5, "matched_room_id": "R033", "matched_room_type": "Прихожая", "distance_mm": 0},
+    {"id": "G-12", "bbox": [1243.7, 372.0, 1301.5, 414.2], "v_count": 2, "h_count": 3, "intersections": 5, "matched_room_id": "R018", "matched_room_type": "Санузел", "distance_mm": 0},
+    {"id": "G-13", "bbox": [1598.2, 546.0, 1636.6, 565.0], "v_count": 3, "h_count": 2, "intersections": 5, "matched_room_id": "R054", "matched_room_type": "Санузел", "distance_mm": 0},
+    {"id": "G-14", "bbox": [1645.0, 541.0, 1710.0, 579.1], "v_count": 2, "h_count": 4, "intersections": 5, "matched_room_id": "R048", "matched_room_type": "Гостиничный номер", "distance_mm": 0},
+    {"id": "G-15", "bbox": [1855.9, 541.0, 1914.0, 579.8], "v_count": 3, "h_count": 3, "intersections": 5, "matched_room_id": "R049", "matched_room_type": "Гостиничный номер", "distance_mm": 0},
+    {"id": "G-16", "bbox": [2084.9, 425.5, 2109.4, 453.8], "v_count": 4, "h_count": 2, "intersections": 5, "matched_room_id": "R032", "matched_room_type": "Прихожая", "distance_mm": 0},
+    {"id": "G-17", "bbox": [576.2, 372.0, 613.7, 433.2], "v_count": 2, "h_count": 3, "intersections": 4, "matched_room_id": "R001", "matched_room_type": "Коридор", "distance_mm": 0},
+    {"id": "G-18", "bbox": [837.1, 543.8, 890.9, 568.1], "v_count": 2, "h_count": 4, "intersections": 4, "matched_room_id": "R042", "matched_room_type": "Гостиничный номер", "distance_mm": 0},
+    {"id": "G-19", "bbox": [842.4, 372.0, 889.4, 379.4], "v_count": 2, "h_count": 2, "intersections": 4, "matched_room_id": "R008", "matched_room_type": "Коридор", "distance_mm": 106},
+    {"id": "G-20", "bbox": [981.6, 541.0, 1018.3, 548.4], "v_count": 2, "h_count": 2, "intersections": 4, "matched_room_id": "R045", "matched_room_type": "Гостиничный номер", "distance_mm": 93},
+    {"id": "G-21", "bbox": [996.2, 372.0, 1031.0, 397.4], "v_count": 2, "h_count": 3, "intersections": 4, "matched_room_id": "R010", "matched_room_type": "Гостиничный номер", "distance_mm": 0},
+    {"id": "G-22", "bbox": [1039.7, 372.0, 1097.8, 379.4], "v_count": 2, "h_count": 2, "intersections": 4, "matched_room_id": "R027", "matched_room_type": "Санузел", "distance_mm": 109},
+    {"id": "G-23", "bbox": [1050.2, 471.1, 1072.1, 494.6], "v_count": 3, "h_count": 2, "intersections": 4, "matched_room_id": "R035", "matched_room_type": "Прихожая", "distance_mm": 0},
+    {"id": "G-24", "bbox": [1083.6, 370.6, 1121.0, 380.9], "v_count": 2, "h_count": 2, "intersections": 4, "matched_room_id": "R028", "matched_room_type": "Санузел", "distance_mm": 56},
+    {"id": "G-25", "bbox": [1216.8, 541.0, 1253.5, 548.4], "v_count": 2, "h_count": 2, "intersections": 4, "matched_room_id": "R053", "matched_room_type": "Санузел", "distance_mm": 106},
+    {"id": "G-26", "bbox": [1249.4, 471.1, 1294.8, 512.6], "v_count": 4, "h_count": 3, "intersections": 4, "matched_room_id": "R036l", "matched_room_type": "Лестница", "distance_mm": 0},
+    {"id": "G-27", "bbox": [1287.4, 370.6, 1325.5, 380.9], "v_count": 2, "h_count": 2, "intersections": 4, "matched_room_id": "R018", "matched_room_type": "Санузел", "distance_mm": 56},
+    {"id": "G-28", "bbox": [1491.1, 372.0, 1528.1, 379.4], "v_count": 2, "h_count": 2, "intersections": 4, "matched_room_id": "R013", "matched_room_type": "Прихожая", "distance_mm": 107},
+    {"id": "G-29", "bbox": [1513.9, 370.6, 1532.9, 380.9], "v_count": 2, "h_count": 2, "intersections": 4, "matched_room_id": "R019", "matched_room_type": "Санузел", "distance_mm": 56},
+    {"id": "G-30", "bbox": [1622.4, 550.8, 1659.1, 561.1], "v_count": 2, "h_count": 2, "intersections": 4, "matched_room_id": "R054", "matched_room_type": "Санузел", "distance_mm": 63},
+    {"id": "G-31", "bbox": [1861.7, 487.9, 1888.3, 509.5], "v_count": 3, "h_count": 3, "intersections": 4, "matched_room_id": "R049", "matched_room_type": "Гостиничный номер", "distance_mm": 0},
+    {"id": "G-32", "bbox": [1922.6, 365.5, 1960.3, 400.3], "v_count": 2, "h_count": 3, "intersections": 4, "matched_room_id": "R005", "matched_room_type": "Гостиничный номер", "distance_mm": 0},
+    {"id": "G-33", "bbox": [2037.4, 372.0, 2074.1, 379.4], "v_count": 2, "h_count": 2, "intersections": 4, "matched_room_id": "R006", "matched_room_type": "Гостиничный номер", "distance_mm": 93},
+    {"id": "G-34", "bbox": [2037.4, 539.5, 2074.1, 549.8], "v_count": 2, "h_count": 2, "intersections": 4, "matched_room_id": "R057", "matched_room_type": "Санузел", "distance_mm": 53},
+    {"id": "G-35", "bbox": [2084.9, 471.1, 2109.4, 494.6], "v_count": 3, "h_count": 2, "intersections": 4, "matched_room_id": "R032", "matched_room_type": "Прихожая", "distance_mm": 0},
+]
+
+# Близость к санузлам (bathrooms_audit_D.csv, полоса 500мм); MISSING R024/R043 отсутствуют.
+BATHROOM_GRIDS = {
+    "R017": ["G-17"], "R018": ["G-07", "G-12", "G-27"], "R019": ["G-28", "G-29"],
+    "R020": ["G-04", "G-08", "G-32"], "R021": ["G-07", "G-27"], "R022": ["G-28", "G-29"],
+    "R025": ["G-05", "G-19"], "R026": ["G-05", "G-19"], "R027": ["G-06", "G-21", "G-22"],
+    "R028": ["G-22", "G-24"], "R029": ["G-03", "G-12"], "R053": ["G-25", "G-26"],
+    "R054": ["G-13", "G-14", "G-30"], "R055": ["G-14"], "R056": ["G-09", "G-15", "G-31"],
+    "R057": ["G-34"],
+}
+
+
+def select_main_vents():
+    """16 санузлов с has_vent → по 1 гриду (Option A: 1 grid = 1 вентблок):
+    неиспользованные гриды первыми, внутри — max intersections (тай-брейк: меньший id)."""
+    by_id = {g["id"]: g for g in VENT_GRIDS}
+    used, picked = set(), []
+    for bath, gids in BATHROOM_GRIDS.items():
+        cand = [by_id[g] for g in gids]
+        fresh = [g for g in cand if g["id"] not in used] or cand
+        g = min(fresh, key=lambda x: (-x["intersections"], x["id"]))
+        used.add(g["id"])
+        picked.append({**g, "selected_for": bath})
+    return picked
+
+
+def add_vent_rooms(vent_grids, rooms, k=None):
+    """TASK 8d-3: добавляет vent rooms (type=Вентканал, src=vent_grid) в rooms_contours,
+    существующие помещения не трогает."""
+    if k is None:
+        k = mm_per_pt(cfg())
+    for n, g in enumerate(vent_grids, 1):
+        x0, y0, x1, y1 = g["bbox"]
+        rooms.append({
+            "id": f"V{n:03d}", "region": -1,
+            "area_m2": round((x1 - x0) * (y1 - y0) * k * k / 1e6, 2),
+            "bbox": [x0, y0, x1, y1],
+            "pole": [round((x0 + x1) / 2, 1), round((y0 + y1) / 2, 1)],
+            "polygon": [[x0, y0], [x1, y0], [x1, y1], [x0, y1]],
+            "fragment": False,
+            "type": "Вентканал", "confidence": "средняя", "src": "vent_grid",
+            "matched_room_id": g["selected_for"], "grid_id": g["id"],
+            "grid_matched_room_id": g["matched_room_id"],
+            "why": [f"grid {g['v_count']}V×{g['h_count']}H, {g['intersections']} intersections",
+                    f"matched {g['selected_for']}"],
+        })
+    return rooms
+
+
+def vent_extra_rooms(main_grids, k=None):
+    """Листы Excel вне rooms_final: Medium = matched Коридор/Прихожая (только новые:
+    не в main и не G-01, TASK 8d-3-fix), Exception = G-01 (1)."""
+    if k is None:
+        k = mm_per_pt(cfg())
+    main_for = {g["id"]: g["selected_for"] for g in main_grids}
+
+    def pseudo(g, rtype, conf, note):
+        x0, y0, x1, y1 = g["bbox"]
+        why = [f"grid {g['id']} {g['v_count']}V×{g['h_count']}H, {g['intersections']} intersections",
+               f"matched {g['matched_room_id']} ({g['matched_room_type']})", note]
+        if g["id"] in main_for:
+            why.append(f"также выбран вентблоком для {main_for[g['id']]} (основной лист)")
+        return {"no": g["id"], "type": rtype, "area_m2": round((x1 - x0) * (y1 - y0) * k * k / 1e6, 2),
+                "confidence": conf, "verified": False, "why": why}
+
+    medium = [pseudo(g, g["matched_room_type"], "средняя", "Medium Type B — проверить")
+              for g in VENT_GRIDS if g["matched_room_type"] in ("Коридор", "Прихожая")
+              and g["id"] not in main_for and g["id"] != "G-01"]   # TASK 8d-3-fix: только новые
+    exception = [pseudo(g, "Вентканал (exception)", "низкая", "Exception G-01 — проверить вручную (mix размеров)")
+                 for g in VENT_GRIDS if g["id"] == "G-01"]
+    return {"medium": medium, "exception": exception}
 
 
 def run(walls_file="walls_v1.0.json"):
@@ -165,11 +278,16 @@ def run(walls_file="walls_v1.0.json"):
             r["split_attempted"] = True
             split_rooms.append(r)
     rooms = split_rooms
+    main_vents = select_main_vents()                       # TASK 8d-3: 16 вентблоков
+    rooms = add_vent_rooms(main_vents, rooms, k)
     np.save(OUT / "regions.npy", lab)
     jsave("rooms_contours.json", rooms)
+    jsave("vent_extra.json", vent_extra_rooms(main_vents, k))
     frag = sum(1 for r in rooms if r["fragment"])
-    journal("contours", stage=4, rooms=len(rooms), fragments=frag, closed_openings=closed, stair_split=split_done)
-    print(f"Этап 7: областей {len(rooms)} (обломков-полос {frag}), закрыто проёмов {closed}, split={split_done}")
+    journal("contours", stage=4, rooms=len(rooms), fragments=frag, closed_openings=closed,
+            stair_split=split_done, vent_rooms=len(main_vents))
+    print(f"Этап 7: областей {len(rooms)} (обломков-полос {frag}), закрыто проёмов {closed}, "
+          f"split={split_done}, вентблоков {len(main_vents)}")
 
 
 if __name__ == "__main__":
