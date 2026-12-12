@@ -23,3 +23,14 @@
 - Не в main, ветки feat/<N>-<name>
 - R-REPORT — единственный формат отчёта
 - Sample output обязателен (curl, pytest tail, git log)
+
+## Окружение (важно)
+- Python: `python3` (3.15.2, `/usr/local/bin/python3`). В PATH **нет** `python` (command not found).
+  Все команды: `python3 -m walls_2.run_all`, `python3 -m walls_2.app`,
+  `python3 -m pytest`, `python3 -m pip install ...`.
+- Poppler: `/usr/local/bin/pdftoppm` (26.12.0).
+- venv: `.venv/` (Python 3.14.10, `/usr/local/opt/python@3.14`). Активация: `source .venv/bin/activate`.
+  Системный pytest/ruff работают на python3 3.15; в активированном venv — на 3.14.
+- Ruff/pytest: через `python3 -m ruff`, `python3 -m pytest`.
+- Если хочешь `python` → `ln -sf $(which python3) ~/.local/bin/python`
+  (опционально, symlink).
