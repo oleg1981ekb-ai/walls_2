@@ -18,7 +18,8 @@ Before completing any task or running `/ship`, all checks must exit with code `0
 - Linter: `ruff check .`
 - Tests: `pytest`
 - AI Infrastructure Smoke Test: `make ai-smoke`
-- Freshness Gate: `python scripts/freshness_gate.py` — validates state before `/resume` and at `/ship` entry
+- Freshness Gate: `python3 scripts/freshness_gate.py` — validates state before `/resume` and at `/ship` entry
+- Python: в этом окружении `python` отсутствует в PATH, использовать `python3` (см. docs/HANDOFF.md §Окружение).
 
 ## 3b. State Persistence (handoff/resume)
 - `activeContext.md` — not versioned, gitignored, not in agent-ignore.txt; holds current context and tree fingerprints
