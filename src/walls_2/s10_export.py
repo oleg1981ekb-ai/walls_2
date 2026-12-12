@@ -60,7 +60,8 @@ SECTIONS = [("Номера", ["Гостиничный номер"]), ("Сану�
             ("Коридоры", ["Коридор"]), ("Лестничное ядро", ["Лестница", "Лифтовый холл"]),
             ("Шахты и вентканалы", ["Шахта", "Вентканал", "Техпомещение"]), ("Не определено", ["не определён"])]
 COLORS = {"Гостиничный номер": (0, 90, 200), "Санузел": (210, 50, 0), "Прихожая": (0, 150, 60),
-          "Коридор": (0, 150, 60), "Лестница": (120, 40, 160), "не определён": (90, 90, 90)}
+          "Коридор": (0, 150, 60), "Лестница": (120, 40, 160), "не определён": (90, 90, 90),
+          "Вентканал": (220, 30, 30)}
 
 
 def excel(rooms):
@@ -84,6 +85,15 @@ def excel(rooms):
     for title, types in SECTIONS:
         sheet(title, [r for r in rooms if r["type"] in types])
     sheet("Неподтверждённые", [r for r in rooms if not r["verified"]])
+    try:                                    # TASK 8d-3: Medium (Type B) + Exception вне rooms_final
+        extra = jload("vent_extra.json")
+    except FileNotFoundError:
+        extra = {}
+    medium, exception = extra.get("medium") or [], extra.get("exception") or []
+    if medium:
+        sheet("Medium (Type B, проверить)", medium)
+    if exception:
+        sheet("Exception (G-01, проверить)", exception)
     sm.append(["Раздел", "Количество"])
     for cell in sm[1]:
         cell.font, cell.fill = fnt, fill
@@ -92,6 +102,10 @@ def excel(rooms):
     n = len(SECTIONS) + 1
     sm.append(["ВСЕГО", f"=SUM(B2:B{n})"])
     sm.append(["Из них не подтверждено человеком", "=COUNTA('Неподтверждённые'!A2:A1000)"])
+    if medium:
+        sm.append(["Medium (Type B, проверить)", "=COUNTA('Medium (Type B, проверить)'!A2:A1000)"])
+    if exception:
+        sm.append(["Exception (G-01, проверить)", "=COUNTA('Exception (G-01, проверить)'!A2:A1000)"])
     sm.column_dimensions["A"].width, sm.column_dimensions["B"].width = 36, 14
     wb.save(OUT / "rooms_count.xlsx")
 
