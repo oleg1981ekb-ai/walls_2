@@ -63,3 +63,6 @@ out/state.json
 
 # Build artifacts (gitignored)
 docker-compose.yml
+
+# out/vents_review/ — отчёты 8d-viz-1 (untracked, воспроизводятся скриптом)
+out/vents_review/
