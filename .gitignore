@@ -69,3 +69,6 @@ out/vents_review/
 
 # out/lines_classification/ — TASK 13-pre диагностика (gitignored, воспроизводится скриптом)
 out/lines_classification/
+
+# out/lines_merged/ — TASK 13-pre-2 диагностика (gitignored)
+out/lines_merged/
