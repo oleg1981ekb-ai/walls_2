@@ -90,6 +90,8 @@ def excel(rooms):
     except FileNotFoundError:
         extra = {}
     medium, exception = extra.get("medium") or [], extra.get("exception") or []
+    main_ids = {r["grid_id"] for r in rooms if r.get("src") == "vent_grid"}   # TASK 8d-3-fix: без дублей с main
+    medium = [r for r in medium if r["no"] not in main_ids and r["no"] != "G-01"]
     if medium:
         sheet("Medium (Type B, проверить)", medium)
     if exception:

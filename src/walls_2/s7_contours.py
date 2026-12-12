@@ -99,8 +99,8 @@ def add_vent_rooms(vent_grids, rooms, k=None):
 
 
 def vent_extra_rooms(main_grids, k=None):
-    """Листы Excel вне rooms_final: Medium = matched Коридор/Прихожая (9, Type B),
-    Exception = G-01 (1). Пересечения с основным списком помечаются в why."""
+    """Листы Excel вне rooms_final: Medium = matched Коридор/Прихожая (только новые:
+    не в main и не G-01, TASK 8d-3-fix), Exception = G-01 (1)."""
     if k is None:
         k = mm_per_pt(cfg())
     main_for = {g["id"]: g["selected_for"] for g in main_grids}
@@ -115,7 +115,8 @@ def vent_extra_rooms(main_grids, k=None):
                 "confidence": conf, "verified": False, "why": why}
 
     medium = [pseudo(g, g["matched_room_type"], "средняя", "Medium Type B — проверить")
-              for g in VENT_GRIDS if g["matched_room_type"] in ("Коридор", "Прихожая")]
+              for g in VENT_GRIDS if g["matched_room_type"] in ("Коридор", "Прихожая")
+              and g["id"] not in main_for and g["id"] != "G-01"]   # TASK 8d-3-fix: только новые
     exception = [pseudo(g, "Вентканал (exception)", "низкая", "Exception G-01 — проверить вручную (mix размеров)")
                  for g in VENT_GRIDS if g["id"] == "G-01"]
     return {"medium": medium, "exception": exception}
