@@ -66,3 +66,6 @@ docker-compose.yml
 
 # out/vents_review/ — отчёты 8d-viz-1 (untracked, воспроизводятся скриптом)
 out/vents_review/
+
+# out/lines_classification/ — TASK 13-pre диагностика (gitignored, воспроизводится скриптом)
+out/lines_classification/
