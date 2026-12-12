@@ -72,3 +72,6 @@ out/lines_classification/
 
 # out/lines_merged/ — TASK 13-pre-2 диагностика (gitignored)
 out/lines_merged/
+
+# out/walls_hybrid/ — отчёты 13-pre-3 (untracked, воспроизводятся)
+out/walls_hybrid/
