@@ -1,7 +1,7 @@
-"""TASK 16: 77 стен c3 (фасад) — HTML review с клавиатурой.
+"""TASK 16: 77 стен c3 (фасад) — статический HTML review (карточки пишет Python).
 Фильтрует 77 стен cluster_k5==3/type=fasad, вырезает каждый в crop_*.png,
-добавляет серые прямоугольники соседних стен и HTML-страницу с навигацией j/k/1/2/a.
-Внимание: src/walls_2/review.py НЕ меняется — инъекция <script> делается пост-обработкой HTML.
+добавляет серые прямоугольники соседних стен и пишет статический HTML со
+карточками (без JS-рендера). В браузере только showJSON — выводит решение.
 """
 import csv
 import json
@@ -74,8 +74,57 @@ def add_grey_neighbors(crop_path, crop_box_pt, all_walls_bboxes, scale, skip_id)
     result.save(crop_path)
 
 
-def build_html_review(walls77, page_png, all_walls_bboxes, scale):
-    """Build review HTML with crops, grey neighbors, and keyboard injection."""
+def build_static_page(items, out_path: Path):
+    """Пишет статический HTML: список строк карточек .card (img/title/text/2 radio),
+    кнопка showJSON, textarea json, один маленький <script> только для showJSON."""
+    lines = [
+        "<!doctype html><html lang=\"ru\"><meta charset=\"utf-8\">",
+        "<title>77 стен c3 (фасад) — подтверди до исключения</title>",
+        "<style>body{font:15px system-ui;max-width:1100px;margin:24px auto;padding:0 12px}",
+        ".card{border:1px solid #bbb;border-radius:8px;margin:12px 0;padding:10px;display:flex;gap:14px}",
+        ".card img{max-width:420px;border:1px solid #ddd}",
+        "label{display:block;margin:4px 0} button{padding:6px 12px}",
+        "textarea{width:100%;height:220px;font:12px monospace}</style>",
+        f'<div class="bar"><b>77 стен c3 (фасад)</b> — решено <span>0</span> из {len(items)}</div>',
+        '<button onclick="showJSON()">Показать решение</button>',
+        '<textarea id="json" readonly></textarea>',
+    ]
+    for it in items:
+        esc_id = _esc(it["id"])
+        esc_title = _esc(it["title"])
+        esc_text = _esc(it["text"])
+        esc_img = _esc(it["img"])
+        lines.append(f'<div class="card" id="card_{esc_id}">')
+        lines.append(f'  <img src="{esc_img}" alt="{esc_id}">')
+        lines.append(f'  <div><b>{esc_id}</b> · {esc_title}<p>{esc_text}</p>')
+        lines.append(f'    <label><input type="radio" name="{esc_id}" value="фасад"> фасад</label>')
+        lines.append(f'    <label><input type="radio" name="{esc_id}" value="не фасад"> не фасад</label>')
+        lines.append("  </div>")
+        lines.append("</div>")
+    lines.extend([
+        "<script>",
+        "function showJSON(){",
+        "  var out = {};",
+        "  document.querySelectorAll('.card').forEach(function(c){",
+        "    var id = c.id.replace(/^card_/, '');",
+        "    var r = c.querySelector('input[type=radio]:checked');",
+        "    if (r) out[id] = r.value;",
+        "  });",
+        "  document.getElementById('json').value = JSON.stringify(out, null, 1);",
+        "}",
+        "</script></html>",
+    ])
+    out_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return out_path
+
+
+def _esc(v):
+    return (str(v).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+            .replace('"', "&quot;"))
+
+
+def build_items(walls77, page_png, all_walls_bboxes, scale):
+    """Режет crops + grey-соседей, собирает items [{id,title,text,img}]."""
     k = mm_per_pt(cfg())
     items = []
     for wall in walls77:
@@ -99,33 +148,6 @@ def build_html_review(walls77, page_png, all_walls_bboxes, scale):
             "text": f"angle={angle_mean:.1f}°, std={angle_std:.1f}°, density={density:.2e}, lw={lw_mean:.2f}",
             "img": f"crop_{w_id}.png",
         })
-    review.build_page("fasad_review", "77 стен c3 (фасад) — подтверди до исключения", items, ["фасад", "не фасад"])
-    html_text = HTML_PATH.read_text(encoding="utf-8")
-    keyboard_script = """<script>
-document.addEventListener('keydown', function(e){
-  const key = e.key;
-  const cards = Array.from(document.querySelectorAll('.card'));
-  if(!cards.length) return;
-  const slugKey = "rooms-fasad_review";
-  const a0text = (cards[0].querySelectorAll('input[type="radio"]')[0]||{}).parentElement?.textContent?.trim()||"фасад";
-  const a1text = (cards[0].querySelectorAll('input[type="radio"]')[1]||{}).parentElement?.textContent?.trim()||"не фасад";
-  let activeIdx = cards.findIndex(c => c.classList.contains('done'));
-  if(activeIdx < 0) activeIdx = 0;
-  function setActive(){ cards.forEach((c,i)=> c.style.outline = i===activeIdx ? "3px solid #0066cc" : ""); }
-  setActive();
-  if(key==='j'){ activeIdx=(activeIdx+1)%cards.length; setActive(); }
-  else if(key==='k'){ activeIdx=(activeIdx-1+cards.length)%cards.length; setActive(); }
-  else if(key==='1'){ const c=cards[activeIdx]; const r=c.querySelectorAll('input[type="radio"]'); if(r[0]){ r[0].checked=true; pick(c.id, a0text); } }
-  else if(key==='2'){ const c=cards[activeIdx]; const r=c.querySelectorAll('input[type="radio"]'); if(r[1]){ r[1].checked=true; pick(c.id, a1text); } }
-  else if(key==='a'){ cards.forEach(c=>{ const r=c.querySelectorAll('input[type="radio"]'); if(r[0]){ r[0].checked=true; pick(c.id, a0text); } }); }
-});
-render();
-</script></html>"""
-    if "</html>" in html_text:
-        html_text = html_text.replace("</script></html>", keyboard_script)
-        assert html_text.count("</script>") == 1, "duplicate </script>"
-    assert html_text.endswith("</script></html>"), html_text[-30:]
-    HTML_PATH.write_text(html_text, encoding="utf-8")
     return items
 
 
@@ -192,7 +214,8 @@ def main():
     all_walls = json.loads(Path("out/walls_v1.0.json").read_text(encoding="utf-8"))
     k = mm_per_pt(cfg())
     all_walls_bboxes = {w["id"]: wall_bbox(w, k) for w in all_walls}
-    build_html_review(walls77, page_png, all_walls_bboxes, sx)
+    items = build_items(walls77, page_png, all_walls_bboxes, sx)
+    build_static_page(items, HTML_PATH)
     save_csv_walls(walls77, sx)
     save_csv_summary(walls77)
     import collections
