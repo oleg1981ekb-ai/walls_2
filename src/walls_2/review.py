@@ -42,12 +42,13 @@ label{{display:block;margin:4px 0}} button{{padding:6px 12px}}</style>
 <button onclick="dl()">Скачать решения</button></div><div id="c"></div>
 <script>
 const items={items};const acts={acts};const key="rooms-{slug}";
-let st=JSON.parse(localStorage.getItem(key)||"{{}}");
+let st={{}};
+try {{ st=JSON.parse(localStorage.getItem(key)||"{{}}"); }} catch(e) {{}}
 function render(){{document.getElementById("c").innerHTML=items.map(it=>`<div class="card ${{st[it.id]?"done":""}}">
 <img src="${{it.img}}"><div><b>${{it.id}}</b> ${{it.title}}<p>${{it.text}}</p>
 ${{acts.map(a=>`<label><input type="radio" name="${{it.id}}" ${{st[it.id]==a?"checked":""}} onchange="pick('${{it.id}}','${{a}}')"> ${{a}}</label>`).join("")}}</div></div>`).join("");
 document.getElementById("n").textContent=Object.keys(st).length;}}
-function pick(i,a){{st[i]=a;localStorage.setItem(key,JSON.stringify(st));render();}}
+function pick(i,a){{st[i]=a;try{{localStorage.setItem(key,JSON.stringify(st));}}catch(e){{}}render();}}
 function dl(){{const b=new Blob([JSON.stringify(st,null,1)],{{type:"application/json"}});
 const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="{slug}_decisions.json";a.click();}}
 render();</script></html>"""

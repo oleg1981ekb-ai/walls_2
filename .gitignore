@@ -28,7 +28,9 @@ out/walls_current.svg
 out/dimcheck.json
 out/flags.json
 out/walls_review.html
+out/fasad_review.html
 out/types_*.html
+out/fasad_77_summary.csv
 out/journal.jsonl
 out/stage_*/events.jsonl
 !out/stage_0/events.jsonl
