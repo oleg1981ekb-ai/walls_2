@@ -119,9 +119,12 @@ document.addEventListener('keydown', function(e){
   else if(key==='2'){ const c=cards[activeIdx]; const r=c.querySelectorAll('input[type="radio"]'); if(r[1]){ r[1].checked=true; pick(c.id, a1text); } }
   else if(key==='a'){ cards.forEach(c=>{ const r=c.querySelectorAll('input[type="radio"]'); if(r[0]){ r[0].checked=true; pick(c.id, a0text); } }); }
 });
-</script>"""
+render();
+</script></html>"""
     if "</html>" in html_text:
-        html_text = html_text.replace("</script></html>", keyboard_script + "</script></html>")
+        html_text = html_text.replace("</script></html>", keyboard_script)
+        assert html_text.count("</script>") == 1, "duplicate </script>"
+    assert html_text.endswith("</script></html>"), html_text[-30:]
     HTML_PATH.write_text(html_text, encoding="utf-8")
     return items
 
