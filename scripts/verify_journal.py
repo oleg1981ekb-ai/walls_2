@@ -11,6 +11,8 @@ from pathlib import Path
 
 import yaml
 
+LABEL_KEYS = {"type", "src_type"}
+
 
 def _find_project_root(start: Path) -> Path:
     p = start.resolve()
@@ -66,9 +68,18 @@ def _apply_decisions(walls, records):
 
 
 def _walls_diff(actual, expected):
-    """Число отличий: по составу id + по полям (mm/geom)."""
-    a_map = {w["id"]: w for w in actual}
-    e_map = {w["id"]: w for w in expected}
+    """Число отличий: по составу id + по полям (mm/geom).
+
+    Ключи-метки type/src_type (слой ручной разметки TASK 17 поверх
+    замороженного walls_v1.0) в сравнение не входят: V6 проверяет
+    применение decisions (состав id, mm, геометрия), а не последующие
+    слои разметки.
+    """
+    def norm(w):
+        return {k: v for k, v in w.items() if k not in LABEL_KEYS}
+
+    a_map = {w["id"]: norm(w) for w in actual}
+    e_map = {w["id"]: norm(w) for w in expected}
     diff = len(a_map.keys() ^ e_map.keys())
     for wid in a_map.keys() & e_map.keys():
         if a_map[wid] != e_map[wid]:
@@ -162,6 +173,7 @@ def verify(stage_dir):
         v1_path = project_root / "out" / "walls_v1.0.json"
         if v1_path.exists():
             walls = json.loads(v1_path.read_text(encoding="utf-8"))
+            walls = [{k: v for k, v in w.items() if k not in LABEL_KEYS} for w in walls]
             expected = _sha256_obj(walls)
             actual = lock.get("output_hash")
             if actual == expected:
