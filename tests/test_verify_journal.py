@@ -143,6 +143,20 @@ def test_verify_v6_mismatch(tmp_path):
     assert "V6 semantic apply: FAIL" in result.stdout
 
 
+def test_verify_v6_ignores_label_keys(tmp_path):
+    """V6 semantic apply: label-ключи type/src_type (TASK 17) не считаются отличием."""
+    (tmp_path / "pyproject.toml").write_text("[project]\nname='x'\n", encoding="utf-8")
+    (tmp_path / "out").mkdir()
+    v0 = [{"id": "V1", "mm": 100}, {"id": "V2", "mm": 200}]
+    v1 = [{"id": "V1", "mm": 100, "type": "фасад", "src_type": "manual_review"}]
+    (tmp_path / "out" / "walls_v0.json").write_text(json.dumps(v0), encoding="utf-8")
+    (tmp_path / "out" / "walls_v1.0.json").write_text(json.dumps(v1), encoding="utf-8")
+    _write_decisions(tmp_path / "decisions.jsonl", _make_v6_decisions())
+    result = _run(tmp_path)
+    assert result.returncode == 0
+    assert "V6 semantic apply: PASS" in result.stdout
+
+
 def _make_rec_stage(stage: int):
     return {
         "schema": 1,

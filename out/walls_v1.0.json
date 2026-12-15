@@ -7,7 +7,8 @@
   "a": 169.2,
   "b": 189.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0001",
@@ -17,7 +18,8 @@
   "a": 205.2,
   "b": 257.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0002",
@@ -27,7 +29,9 @@
   "a": 276.0,
   "b": 427.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "V0003",
@@ -37,7 +41,8 @@
   "a": 438.72,
   "b": 461.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0004",
@@ -47,7 +52,8 @@
   "a": 472.8,
   "b": 495.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0005",
@@ -57,7 +63,8 @@
   "a": 506.88,
   "b": 529.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0006",
@@ -67,7 +74,8 @@
   "a": 540.96,
   "b": 563.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0007",
@@ -77,7 +85,8 @@
   "a": 574.8,
   "b": 597.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0008",
@@ -87,7 +96,8 @@
   "a": 608.88,
   "b": 631.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0009",
@@ -97,7 +107,8 @@
   "a": 642.96,
   "b": 665.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0010",
@@ -107,7 +118,8 @@
   "a": 676.8,
   "b": 699.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0011",
@@ -117,7 +129,8 @@
   "a": 169.2,
   "b": 189.36,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0012",
@@ -127,7 +140,8 @@
   "a": 205.2,
   "b": 257.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0013",
@@ -137,7 +151,9 @@
   "a": 264.72,
   "b": 427.44,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "V0014",
@@ -147,7 +163,8 @@
   "a": 438.72,
   "b": 461.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0015",
@@ -157,7 +174,8 @@
   "a": 472.8,
   "b": 495.6,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0016",
@@ -167,7 +185,8 @@
   "a": 506.88,
   "b": 529.44,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0017",
@@ -177,7 +196,8 @@
   "a": 540.96,
   "b": 563.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0018",
@@ -187,7 +207,8 @@
   "a": 574.8,
   "b": 597.6,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0019",
@@ -197,7 +218,8 @@
   "a": 608.88,
   "b": 631.44,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0020",
@@ -207,7 +229,8 @@
   "a": 642.96,
   "b": 665.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0021",
@@ -217,7 +240,8 @@
   "a": 676.8,
   "b": 699.6,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0022",
@@ -227,7 +251,8 @@
   "a": 210.24,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0024",
@@ -237,7 +262,8 @@
   "a": 612.24,
   "b": 650.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0026",
@@ -247,7 +273,8 @@
   "a": 210.24,
   "b": 257.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0027",
@@ -257,7 +284,9 @@
   "a": 264.72,
   "b": 427.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "V0029",
@@ -267,7 +296,8 @@
   "a": 612.24,
   "b": 631.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0030",
@@ -277,7 +307,8 @@
   "a": 655.68,
   "b": 665.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0031",
@@ -287,7 +318,8 @@
   "a": 276.0,
   "b": 343.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0032",
@@ -297,7 +329,8 @@
   "a": 276.0,
   "b": 343.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0033",
@@ -307,7 +340,8 @@
   "a": 612.24,
   "b": 650.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0034",
@@ -317,7 +351,8 @@
   "a": 276.0,
   "b": 343.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0035",
@@ -327,7 +362,8 @@
   "a": 276.0,
   "b": 343.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0036",
@@ -337,7 +373,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0037",
@@ -347,7 +384,8 @@
   "a": 485.76,
   "b": 495.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0038",
@@ -357,7 +395,8 @@
   "a": 612.24,
   "b": 631.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0039",
@@ -367,7 +406,8 @@
   "a": 642.96,
   "b": 653.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0040",
@@ -377,7 +417,8 @@
   "a": 655.68,
   "b": 665.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0041",
@@ -387,7 +428,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0042",
@@ -397,7 +439,8 @@
   "a": 485.76,
   "b": 495.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0043",
@@ -407,7 +450,8 @@
   "a": 612.24,
   "b": 631.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0044",
@@ -417,7 +461,8 @@
   "a": 642.96,
   "b": 653.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0045",
@@ -427,7 +472,8 @@
   "a": 655.68,
   "b": 665.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0046",
@@ -437,7 +483,8 @@
   "a": 612.24,
   "b": 653.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0047",
@@ -447,7 +494,8 @@
   "a": 439.68,
   "b": 462.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0048",
@@ -457,7 +505,8 @@
   "a": 485.76,
   "b": 659.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0049",
@@ -467,7 +516,8 @@
   "a": 439.68,
   "b": 462.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0050",
@@ -477,7 +527,8 @@
   "a": 485.76,
   "b": 659.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0051",
@@ -487,7 +538,8 @@
   "a": 439.68,
   "b": 462.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0052",
@@ -497,7 +549,9 @@
   "a": 485.76,
   "b": 561.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "V0053",
@@ -507,7 +561,8 @@
   "a": 567.6,
   "b": 659.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0054",
@@ -517,7 +572,8 @@
   "a": 439.68,
   "b": 462.96,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0055",
@@ -527,7 +583,9 @@
   "a": 485.76,
   "b": 561.84,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "V0056",
@@ -537,7 +595,8 @@
   "a": 567.6,
   "b": 659.76,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0057",
@@ -547,7 +606,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0058",
@@ -557,7 +617,8 @@
   "a": 434.64,
   "b": 462.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0059",
@@ -567,7 +628,9 @@
   "a": 485.76,
   "b": 561.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "V0060",
@@ -577,7 +640,8 @@
   "a": 567.6,
   "b": 661.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0061",
@@ -587,7 +651,8 @@
   "a": 434.64,
   "b": 462.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0062",
@@ -597,7 +662,9 @@
   "a": 485.76,
   "b": 561.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "V0063",
@@ -607,7 +674,8 @@
   "a": 567.6,
   "b": 661.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0064",
@@ -617,7 +685,8 @@
   "a": 485.76,
   "b": 536.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0065",
@@ -627,7 +696,8 @@
   "a": 485.76,
   "b": 536.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0066",
@@ -637,7 +707,8 @@
   "a": 485.76,
   "b": 536.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0067",
@@ -647,7 +718,8 @@
   "a": 395.04,
   "b": 408.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0068",
@@ -657,7 +729,8 @@
   "a": 420.48,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0069",
@@ -667,7 +740,8 @@
   "a": 395.04,
   "b": 408.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0070",
@@ -677,7 +751,8 @@
   "a": 420.48,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0071",
@@ -687,7 +762,8 @@
   "a": 337.2,
   "b": 383.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0072",
@@ -697,7 +773,8 @@
   "a": 337.2,
   "b": 383.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0073",
@@ -707,7 +784,8 @@
   "a": 337.2,
   "b": 383.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0074",
@@ -717,7 +795,8 @@
   "a": 215.76,
   "b": 386.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0075",
@@ -727,7 +806,8 @@
   "a": 431.76,
   "b": 448.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0076",
@@ -737,7 +817,8 @@
   "a": 474.72,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0077",
@@ -747,7 +828,8 @@
   "a": 508.32,
   "b": 561.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0078",
@@ -757,7 +839,8 @@
   "a": 508.32,
   "b": 561.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0079",
@@ -767,7 +850,8 @@
   "a": 392.16,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0080",
@@ -777,7 +861,8 @@
   "a": 215.76,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0081",
@@ -787,7 +872,8 @@
   "a": 268.8,
   "b": 291.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0082",
@@ -797,7 +883,8 @@
   "a": 302.88,
   "b": 325.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0083",
@@ -807,7 +894,8 @@
   "a": 336.72,
   "b": 355.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0084",
@@ -817,7 +905,8 @@
   "a": 485.76,
   "b": 495.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0085",
@@ -827,7 +916,8 @@
   "a": 643.2,
   "b": 665.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0086",
@@ -837,7 +927,8 @@
   "a": 215.76,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0087",
@@ -847,7 +938,8 @@
   "a": 268.8,
   "b": 291.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0088",
@@ -857,7 +949,8 @@
   "a": 302.88,
   "b": 325.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0089",
@@ -867,7 +960,8 @@
   "a": 336.72,
   "b": 355.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0090",
@@ -877,7 +971,8 @@
   "a": 485.76,
   "b": 495.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0091",
@@ -887,7 +982,8 @@
   "a": 643.2,
   "b": 665.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0092",
@@ -897,7 +993,8 @@
   "a": 215.76,
   "b": 248.16,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0093",
@@ -907,7 +1004,8 @@
   "a": 264.72,
   "b": 355.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0094",
@@ -917,7 +1015,8 @@
   "a": 672.24,
   "b": 710.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0095",
@@ -927,7 +1026,8 @@
   "a": 715.2,
   "b": 723.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0096",
@@ -937,7 +1037,8 @@
   "a": 744.96,
   "b": 767.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0097",
@@ -947,7 +1048,8 @@
   "a": 779.04,
   "b": 788.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0098",
@@ -957,7 +1059,8 @@
   "a": 672.24,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0099",
@@ -967,7 +1070,8 @@
   "a": 672.24,
   "b": 704.4,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0100",
@@ -977,7 +1081,8 @@
   "a": 268.8,
   "b": 291.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0101",
@@ -987,7 +1092,8 @@
   "a": 302.88,
   "b": 325.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0102",
@@ -997,7 +1103,8 @@
   "a": 336.72,
   "b": 355.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0103",
@@ -1007,7 +1114,8 @@
   "a": 381.12,
   "b": 389.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0104",
@@ -1017,7 +1125,8 @@
   "a": 268.8,
   "b": 291.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0105",
@@ -1027,7 +1136,8 @@
   "a": 302.88,
   "b": 325.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0106",
@@ -1037,7 +1147,8 @@
   "a": 336.72,
   "b": 355.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0107",
@@ -1047,7 +1158,8 @@
   "a": 381.12,
   "b": 389.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0108",
@@ -1057,7 +1169,8 @@
   "a": 169.2,
   "b": 189.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0109",
@@ -1067,7 +1180,8 @@
   "a": 205.2,
   "b": 248.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0110",
@@ -1077,7 +1191,8 @@
   "a": 268.8,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0111",
@@ -1087,7 +1202,8 @@
   "a": 434.64,
   "b": 453.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0112",
@@ -1097,7 +1213,8 @@
   "a": 474.24,
   "b": 495.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0113",
@@ -1107,7 +1224,8 @@
   "a": 574.8,
   "b": 597.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0114",
@@ -1117,7 +1235,8 @@
   "a": 608.88,
   "b": 631.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0115",
@@ -1127,7 +1246,8 @@
   "a": 642.96,
   "b": 665.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0116",
@@ -1137,7 +1257,8 @@
   "a": 667.2,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0117",
@@ -1147,7 +1268,8 @@
   "a": 715.2,
   "b": 723.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0118",
@@ -1157,7 +1279,8 @@
   "a": 574.8,
   "b": 597.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0119",
@@ -1167,7 +1290,8 @@
   "a": 608.88,
   "b": 631.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0120",
@@ -1177,7 +1301,8 @@
   "a": 642.96,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0121",
@@ -1187,7 +1312,8 @@
   "a": 574.8,
   "b": 597.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0122",
@@ -1197,7 +1323,8 @@
   "a": 608.88,
   "b": 631.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0123",
@@ -1207,7 +1334,8 @@
   "a": 642.96,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0124",
@@ -1217,7 +1345,8 @@
   "a": 567.6,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0125",
@@ -1227,7 +1356,8 @@
   "a": 567.6,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0126",
@@ -1237,7 +1367,8 @@
   "a": 573.36,
   "b": 591.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0127",
@@ -1247,7 +1378,8 @@
   "a": 434.64,
   "b": 444.48,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0128",
@@ -1257,7 +1389,8 @@
   "a": 471.12,
   "b": 480.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0129",
@@ -1267,7 +1400,8 @@
   "a": 573.36,
   "b": 591.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0130",
@@ -1277,7 +1411,8 @@
   "a": 471.12,
   "b": 480.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0131",
@@ -1287,7 +1422,8 @@
   "a": 573.36,
   "b": 591.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0132",
@@ -1297,7 +1433,8 @@
   "a": 248.16,
   "b": 258.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0133",
@@ -1307,7 +1444,8 @@
   "a": 337.2,
   "b": 346.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0134",
@@ -1317,7 +1455,8 @@
   "a": 337.2,
   "b": 346.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0135",
@@ -1327,7 +1466,8 @@
   "a": 573.36,
   "b": 591.6,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0136",
@@ -1337,7 +1477,8 @@
   "a": 491.28,
   "b": 505.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0137",
@@ -1347,7 +1488,8 @@
   "a": 511.2,
   "b": 525.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0138",
@@ -1357,7 +1499,8 @@
   "a": 491.28,
   "b": 505.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0139",
@@ -1367,7 +1510,8 @@
   "a": 511.2,
   "b": 525.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0140",
@@ -1377,7 +1521,8 @@
   "a": 337.2,
   "b": 346.8,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0141",
@@ -1387,7 +1532,8 @@
   "a": 337.2,
   "b": 346.8,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0142",
@@ -1397,7 +1543,8 @@
   "a": 511.2,
   "b": 524.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0143",
@@ -1407,7 +1554,8 @@
   "a": 547.68,
   "b": 564.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0144",
@@ -1417,7 +1565,8 @@
   "a": 511.2,
   "b": 524.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0145",
@@ -1427,7 +1576,8 @@
   "a": 547.68,
   "b": 564.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0146",
@@ -1437,7 +1587,8 @@
   "a": 355.2,
   "b": 394.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0147",
@@ -1447,7 +1598,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0148",
@@ -1457,7 +1609,8 @@
   "a": 355.2,
   "b": 365.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0149",
@@ -1467,7 +1620,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0150",
@@ -1477,7 +1631,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0151",
@@ -1487,7 +1642,8 @@
   "a": 559.44,
   "b": 569.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0152",
@@ -1497,7 +1653,8 @@
   "a": 517.44,
   "b": 531.6,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0153",
@@ -1507,7 +1664,8 @@
   "a": 511.2,
   "b": 531.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0154",
@@ -1517,7 +1675,8 @@
   "a": 511.2,
   "b": 529.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0155",
@@ -1527,7 +1686,8 @@
   "a": 410.88,
   "b": 429.12,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0156",
@@ -1537,7 +1697,8 @@
   "a": 511.2,
   "b": 531.12,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0157",
@@ -1547,7 +1708,8 @@
   "a": 196.56,
   "b": 205.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0158",
@@ -1557,7 +1719,8 @@
   "a": 410.88,
   "b": 429.12,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0159",
@@ -1567,7 +1730,8 @@
   "a": 337.2,
   "b": 365.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0160",
@@ -1577,7 +1741,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0161",
@@ -1587,7 +1752,8 @@
   "a": 337.2,
   "b": 365.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0162",
@@ -1597,7 +1763,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0163",
@@ -1607,7 +1774,8 @@
   "a": 410.88,
   "b": 429.12,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0164",
@@ -1617,7 +1785,8 @@
   "a": 258.96,
   "b": 410.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0165",
@@ -1627,7 +1796,8 @@
   "a": 491.28,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0166",
@@ -1637,7 +1807,8 @@
   "a": 258.96,
   "b": 410.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0167",
@@ -1647,7 +1818,8 @@
   "a": 491.28,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0168",
@@ -1657,7 +1829,8 @@
   "a": 337.2,
   "b": 365.04,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0169",
@@ -1667,7 +1840,8 @@
   "a": 337.2,
   "b": 365.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0170",
@@ -1677,7 +1851,8 @@
   "a": 205.2,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0171",
@@ -1687,7 +1862,8 @@
   "a": 205.2,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0172",
@@ -1697,7 +1873,8 @@
   "a": 205.2,
   "b": 242.4,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0173",
@@ -1707,7 +1884,8 @@
   "a": 337.2,
   "b": 365.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0174",
@@ -1717,7 +1895,8 @@
   "a": 337.2,
   "b": 365.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0175",
@@ -1727,7 +1906,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0176",
@@ -1737,7 +1917,8 @@
   "a": 491.28,
   "b": 512.16,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0177",
@@ -1747,7 +1928,8 @@
   "a": 196.56,
   "b": 205.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0178",
@@ -1757,7 +1939,8 @@
   "a": 497.04,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0179",
@@ -1767,7 +1950,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0180",
@@ -1777,7 +1961,8 @@
   "a": 522.24,
   "b": 541.92,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0181",
@@ -1787,7 +1972,8 @@
   "a": 381.36,
   "b": 394.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0182",
@@ -1797,7 +1983,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0183",
@@ -1807,7 +1994,8 @@
   "a": 381.36,
   "b": 394.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0184",
@@ -1817,7 +2005,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0185",
@@ -1827,7 +2016,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0186",
@@ -1837,7 +2027,8 @@
   "a": 525.6,
   "b": 541.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0187",
@@ -1847,7 +2038,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0188",
@@ -1857,7 +2049,8 @@
   "a": 525.6,
   "b": 541.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0189",
@@ -1867,7 +2060,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0190",
@@ -1877,7 +2071,8 @@
   "a": 423.36,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0191",
@@ -1887,7 +2082,8 @@
   "a": 485.76,
   "b": 497.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0192",
@@ -1897,7 +2093,8 @@
   "a": 655.68,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0193",
@@ -1907,7 +2104,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0194",
@@ -1917,7 +2115,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0195",
@@ -1927,7 +2126,8 @@
   "a": 672.24,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0196",
@@ -1937,7 +2137,8 @@
   "a": 672.24,
   "b": 704.4,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0197",
@@ -1947,7 +2148,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0198",
@@ -1957,7 +2159,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0199",
@@ -1967,7 +2170,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0200",
@@ -1977,7 +2181,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0201",
@@ -1987,7 +2192,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0202",
@@ -1997,7 +2203,8 @@
   "a": 205.2,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0203",
@@ -2007,7 +2214,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0204",
@@ -2017,7 +2225,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0205",
@@ -2027,7 +2236,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0206",
@@ -2037,7 +2247,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0207",
@@ -2047,7 +2258,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0208",
@@ -2057,7 +2269,8 @@
   "a": 264.72,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0209",
@@ -2067,7 +2280,8 @@
   "a": 264.72,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0210",
@@ -2077,7 +2291,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0211",
@@ -2087,7 +2302,8 @@
   "a": 423.36,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0212",
@@ -2097,7 +2313,8 @@
   "a": 485.76,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0213",
@@ -2107,7 +2324,8 @@
   "a": 672.24,
   "b": 710.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0214",
@@ -2117,7 +2335,8 @@
   "a": 729.36,
   "b": 742.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0215",
@@ -2127,7 +2346,8 @@
   "a": 754.08,
   "b": 776.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0216",
@@ -2137,7 +2357,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0217",
@@ -2147,7 +2368,8 @@
   "a": 423.36,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0218",
@@ -2157,7 +2379,8 @@
   "a": 485.76,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0219",
@@ -2167,7 +2390,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0220",
@@ -2177,7 +2401,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0221",
@@ -2187,7 +2412,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0222",
@@ -2197,7 +2423,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0223",
@@ -2207,7 +2434,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0224",
@@ -2217,7 +2445,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0225",
@@ -2227,7 +2456,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0226",
@@ -2237,7 +2467,8 @@
   "a": 677.76,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0227",
@@ -2247,7 +2478,8 @@
   "a": 729.36,
   "b": 788.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0228",
@@ -2257,7 +2489,8 @@
   "a": 381.36,
   "b": 394.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0229",
@@ -2267,7 +2500,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0230",
@@ -2277,7 +2511,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0231",
@@ -2287,7 +2522,8 @@
   "a": 525.6,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0232",
@@ -2297,7 +2533,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0233",
@@ -2307,7 +2544,8 @@
   "a": 525.6,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0234",
@@ -2317,7 +2555,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0235",
@@ -2327,7 +2566,8 @@
   "a": 406.56,
   "b": 433.2,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0236",
@@ -2337,7 +2577,8 @@
   "a": 409.2,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0237",
@@ -2347,7 +2588,8 @@
   "a": 406.56,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0238",
@@ -2357,7 +2599,8 @@
   "a": 406.56,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0239",
@@ -2367,7 +2610,8 @@
   "a": 337.2,
   "b": 365.04,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0240",
@@ -2377,7 +2621,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0241",
@@ -2387,7 +2632,8 @@
   "a": 404.88,
   "b": 423.36,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0242",
@@ -2397,7 +2643,8 @@
   "a": 539.76,
   "b": 553.2,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0243",
@@ -2407,7 +2654,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0244",
@@ -2417,7 +2665,8 @@
   "a": 414.0,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0245",
@@ -2427,7 +2676,8 @@
   "a": 485.76,
   "b": 497.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0246",
@@ -2437,7 +2687,8 @@
   "a": 655.68,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0247",
@@ -2447,7 +2698,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0248",
@@ -2457,7 +2709,8 @@
   "a": 643.2,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0249",
@@ -2467,7 +2720,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0250",
@@ -2477,7 +2731,8 @@
   "a": 643.2,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0251",
@@ -2487,7 +2742,8 @@
   "a": 205.2,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0252",
@@ -2497,7 +2753,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0253",
@@ -2507,7 +2764,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0254",
@@ -2517,7 +2775,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0255",
@@ -2527,7 +2786,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0256",
@@ -2537,7 +2797,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0257",
@@ -2547,7 +2808,8 @@
   "a": 516.0,
   "b": 538.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0258",
@@ -2557,7 +2819,8 @@
   "a": 550.08,
   "b": 572.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0259",
@@ -2567,7 +2830,8 @@
   "a": 584.16,
   "b": 606.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0260",
@@ -2577,7 +2841,8 @@
   "a": 618.24,
   "b": 640.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0261",
@@ -2587,7 +2852,8 @@
   "a": 667.2,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0262",
@@ -2597,7 +2863,8 @@
   "a": 205.2,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0263",
@@ -2607,7 +2874,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0264",
@@ -2617,7 +2885,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0265",
@@ -2627,7 +2896,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0266",
@@ -2637,7 +2907,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0267",
@@ -2647,7 +2918,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0268",
@@ -2657,7 +2929,8 @@
   "a": 516.0,
   "b": 538.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0269",
@@ -2667,7 +2940,8 @@
   "a": 550.08,
   "b": 572.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0270",
@@ -2677,7 +2951,8 @@
   "a": 584.16,
   "b": 606.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0271",
@@ -2687,7 +2962,8 @@
   "a": 618.24,
   "b": 640.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0272",
@@ -2697,7 +2973,8 @@
   "a": 667.2,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0273",
@@ -2707,7 +2984,8 @@
   "a": 264.72,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0274",
@@ -2717,7 +2995,8 @@
   "a": 497.04,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0275",
@@ -2727,7 +3006,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0276",
@@ -2737,7 +3017,8 @@
   "a": 414.0,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0277",
@@ -2747,7 +3028,8 @@
   "a": 485.76,
   "b": 497.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0278",
@@ -2757,7 +3039,8 @@
   "a": 655.68,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0279",
@@ -2767,7 +3050,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0280",
@@ -2777,7 +3061,8 @@
   "a": 414.0,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0281",
@@ -2787,7 +3072,8 @@
   "a": 485.76,
   "b": 497.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0282",
@@ -2797,7 +3083,8 @@
   "a": 655.68,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0283",
@@ -2807,7 +3094,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0284",
@@ -2817,7 +3105,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0285",
@@ -2827,7 +3116,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0286",
@@ -2837,7 +3127,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0287",
@@ -2847,7 +3138,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0288",
@@ -2857,7 +3149,8 @@
   "a": 516.0,
   "b": 538.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0289",
@@ -2867,7 +3160,8 @@
   "a": 550.08,
   "b": 572.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0290",
@@ -2877,7 +3171,8 @@
   "a": 584.16,
   "b": 606.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0291",
@@ -2887,7 +3182,8 @@
   "a": 618.24,
   "b": 640.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0292",
@@ -2897,7 +3193,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0293",
@@ -2907,7 +3204,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0294",
@@ -2917,7 +3215,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0295",
@@ -2927,7 +3226,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0296",
@@ -2937,7 +3237,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0297",
@@ -2947,7 +3248,8 @@
   "a": 516.0,
   "b": 538.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0298",
@@ -2957,7 +3259,8 @@
   "a": 550.08,
   "b": 572.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0299",
@@ -2967,7 +3270,8 @@
   "a": 584.16,
   "b": 606.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0300",
@@ -2977,7 +3281,8 @@
   "a": 618.24,
   "b": 640.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0301",
@@ -2987,7 +3292,8 @@
   "a": 555.36,
   "b": 572.88,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0302",
@@ -2997,7 +3303,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0303",
@@ -3007,7 +3314,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0304",
@@ -3017,7 +3325,8 @@
   "a": 497.04,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0305",
@@ -3027,7 +3336,8 @@
   "a": 643.2,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0306",
@@ -3037,7 +3347,8 @@
   "a": 337.2,
   "b": 365.04,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0307",
@@ -3047,7 +3358,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0308",
@@ -3057,7 +3369,8 @@
   "a": 404.88,
   "b": 423.36,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0309",
@@ -3067,7 +3380,8 @@
   "a": 497.04,
   "b": 509.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0310",
@@ -3077,7 +3391,8 @@
   "a": 539.52,
   "b": 549.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0311",
@@ -3087,7 +3402,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0312",
@@ -3097,7 +3413,8 @@
   "a": 494.16,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0313",
@@ -3107,7 +3424,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0314",
@@ -3117,7 +3435,8 @@
   "a": 525.6,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0315",
@@ -3127,7 +3446,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0316",
@@ -3137,7 +3457,8 @@
   "a": 525.6,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0317",
@@ -3147,7 +3468,8 @@
   "a": 381.36,
   "b": 394.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0318",
@@ -3157,7 +3479,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0319",
@@ -3167,7 +3490,8 @@
   "a": 381.36,
   "b": 394.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0320",
@@ -3177,7 +3501,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0321",
@@ -3187,7 +3512,8 @@
   "a": 677.76,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0322",
@@ -3197,7 +3523,8 @@
   "a": 491.28,
   "b": 661.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0323",
@@ -3207,7 +3534,8 @@
   "a": 667.2,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0324",
@@ -3217,7 +3545,8 @@
   "a": 667.2,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0325",
@@ -3227,7 +3556,8 @@
   "a": 677.76,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0326",
@@ -3237,7 +3567,8 @@
   "a": 258.96,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0327",
@@ -3247,7 +3578,8 @@
   "a": 205.2,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0328",
@@ -3257,7 +3589,8 @@
   "a": 205.2,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0329",
@@ -3267,7 +3600,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0330",
@@ -3277,7 +3611,8 @@
   "a": 525.6,
   "b": 549.84,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0331",
@@ -3287,7 +3622,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0332",
@@ -3297,7 +3633,8 @@
   "a": 525.6,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0333",
@@ -3307,7 +3644,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0334",
@@ -3317,7 +3655,8 @@
   "a": 525.6,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0335",
@@ -3327,7 +3666,8 @@
   "a": 444.24,
   "b": 453.84,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0336",
@@ -3337,7 +3677,8 @@
   "a": 381.36,
   "b": 394.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0337",
@@ -3347,7 +3688,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0338",
@@ -3357,7 +3699,8 @@
   "a": 381.36,
   "b": 394.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0339",
@@ -3367,7 +3710,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0340",
@@ -3377,7 +3721,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0341",
@@ -3387,7 +3732,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0342",
@@ -3397,7 +3743,8 @@
   "a": 487.2,
   "b": 513.84,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0343",
@@ -3407,7 +3754,8 @@
   "a": 646.56,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0344",
@@ -3417,7 +3765,8 @@
   "a": 491.28,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0345",
@@ -3427,7 +3776,8 @@
   "a": 491.28,
   "b": 513.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0346",
@@ -3437,7 +3787,8 @@
   "a": 410.88,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0347",
@@ -3447,7 +3798,8 @@
   "a": 181.2,
   "b": 198.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0348",
@@ -3457,7 +3809,8 @@
   "a": 210.0,
   "b": 232.56,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0349",
@@ -3467,7 +3820,8 @@
   "a": 555.36,
   "b": 591.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0350",
@@ -3477,7 +3831,8 @@
   "a": 672.24,
   "b": 708.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0351",
@@ -3487,7 +3842,8 @@
   "a": 754.08,
   "b": 776.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0352",
@@ -3497,7 +3853,8 @@
   "a": 539.52,
   "b": 549.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0353",
@@ -3507,7 +3864,8 @@
   "a": 555.36,
   "b": 591.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0354",
@@ -3517,7 +3875,8 @@
   "a": 555.36,
   "b": 591.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0355",
@@ -3527,7 +3886,8 @@
   "a": 672.24,
   "b": 710.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0356",
@@ -3537,7 +3897,8 @@
   "a": 555.36,
   "b": 591.6,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0357",
@@ -3547,7 +3908,8 @@
   "a": 672.24,
   "b": 708.72,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0358",
@@ -3557,7 +3919,8 @@
   "a": 729.36,
   "b": 742.8,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0359",
@@ -3567,7 +3930,8 @@
   "a": 754.08,
   "b": 776.88,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0360",
@@ -3577,7 +3941,8 @@
   "a": 337.2,
   "b": 365.04,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0361",
@@ -3587,7 +3952,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0362",
@@ -3597,7 +3963,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0363",
@@ -3607,7 +3974,8 @@
   "a": 491.28,
   "b": 504.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0364",
@@ -3617,7 +3985,8 @@
   "a": 508.32,
   "b": 661.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0365",
@@ -3627,7 +3996,8 @@
   "a": 667.2,
   "b": 708.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0366",
@@ -3637,7 +4007,8 @@
   "a": 434.64,
   "b": 443.28,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0367",
@@ -3647,7 +4018,8 @@
   "a": 264.72,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0368",
@@ -3657,7 +4029,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0369",
@@ -3667,7 +4040,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0370",
@@ -3677,7 +4051,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0371",
@@ -3687,7 +4062,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0372",
@@ -3697,7 +4073,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0373",
@@ -3707,7 +4084,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0374",
@@ -3717,7 +4095,8 @@
   "a": 210.24,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0375",
@@ -3727,7 +4106,8 @@
   "a": 210.24,
   "b": 232.56,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0376",
@@ -3737,7 +4117,8 @@
   "a": 244.08,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0377",
@@ -3747,7 +4128,8 @@
   "a": 215.76,
   "b": 248.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0378",
@@ -3757,7 +4139,8 @@
   "a": 215.76,
   "b": 248.16,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0379",
@@ -3767,7 +4150,8 @@
   "a": 264.72,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0380",
@@ -3777,7 +4161,8 @@
   "a": 215.76,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0381",
@@ -3787,7 +4172,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0382",
@@ -3797,7 +4183,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0383",
@@ -3807,7 +4194,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0384",
@@ -3817,7 +4205,8 @@
   "a": 511.68,
   "b": 525.6,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0385",
@@ -3827,7 +4216,8 @@
   "a": 409.2,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0386",
@@ -3837,7 +4227,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0387",
@@ -3847,7 +4238,8 @@
   "a": 484.32,
   "b": 502.8,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0388",
@@ -3857,7 +4249,8 @@
   "a": 417.6,
   "b": 425.76,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0389",
@@ -3867,7 +4260,8 @@
   "a": 471.12,
   "b": 482.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0390",
@@ -3877,7 +4271,8 @@
   "a": 488.64,
   "b": 508.32,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0391",
@@ -3887,7 +4282,8 @@
   "a": 559.2,
   "b": 586.32,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0392",
@@ -3897,7 +4293,8 @@
   "a": 604.56,
   "b": 618.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0393",
@@ -3907,7 +4304,8 @@
   "a": 637.2,
   "b": 664.32,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0394",
@@ -3917,7 +4315,8 @@
   "a": 380.88,
   "b": 394.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0395",
@@ -3927,7 +4326,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0396",
@@ -3937,7 +4337,8 @@
   "a": 380.88,
   "b": 394.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0397",
@@ -3947,7 +4348,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0398",
@@ -3957,7 +4359,8 @@
   "a": 215.76,
   "b": 378.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0399",
@@ -3967,7 +4370,8 @@
   "a": 215.76,
   "b": 378.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0400",
@@ -3977,7 +4381,8 @@
   "a": 337.2,
   "b": 372.24,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0401",
@@ -3987,7 +4392,8 @@
   "a": 494.16,
   "b": 508.32,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0402",
@@ -3997,7 +4403,8 @@
   "a": 514.08,
   "b": 586.32,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0403",
@@ -4007,7 +4414,8 @@
   "a": 592.08,
   "b": 664.32,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0404",
@@ -4017,7 +4425,8 @@
   "a": 669.84,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0405",
@@ -4027,7 +4436,8 @@
   "a": 494.16,
   "b": 505.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0406",
@@ -4037,7 +4447,8 @@
   "a": 494.16,
   "b": 505.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0407",
@@ -4047,7 +4458,8 @@
   "a": 532.56,
   "b": 546.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0408",
@@ -4057,7 +4469,8 @@
   "a": 532.56,
   "b": 546.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0409",
@@ -4067,7 +4480,8 @@
   "a": 489.84,
   "b": 511.44,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0410",
@@ -4077,7 +4491,8 @@
   "a": 576.48,
   "b": 661.44,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0411",
@@ -4087,7 +4502,8 @@
   "a": 380.88,
   "b": 409.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0412",
@@ -4097,7 +4513,8 @@
   "a": 494.16,
   "b": 507.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0413",
@@ -4107,7 +4524,8 @@
   "a": 367.2,
   "b": 379.44,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0414",
@@ -4117,7 +4535,8 @@
   "a": 494.16,
   "b": 507.12,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0415",
@@ -4127,7 +4546,8 @@
   "a": 512.88,
   "b": 521.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0416",
@@ -4137,7 +4557,8 @@
   "a": 494.16,
   "b": 504.72,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0417",
@@ -4147,7 +4568,8 @@
   "a": 215.76,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0418",
@@ -4157,7 +4579,8 @@
   "a": 423.36,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0419",
@@ -4167,7 +4590,8 @@
   "a": 215.76,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0420",
@@ -4177,7 +4601,8 @@
   "a": 423.36,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0421",
@@ -4187,7 +4612,8 @@
   "a": 215.76,
   "b": 248.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0422",
@@ -4197,7 +4623,8 @@
   "a": 215.76,
   "b": 248.16,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0423",
@@ -4207,7 +4634,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0424",
@@ -4217,7 +4645,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0425",
@@ -4227,7 +4656,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0426",
@@ -4237,7 +4667,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0427",
@@ -4247,7 +4678,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0428",
@@ -4257,7 +4689,8 @@
   "a": 485.76,
   "b": 504.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0429",
@@ -4267,7 +4700,8 @@
   "a": 516.0,
   "b": 538.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0430",
@@ -4277,7 +4711,8 @@
   "a": 550.08,
   "b": 572.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0431",
@@ -4287,7 +4722,8 @@
   "a": 584.16,
   "b": 606.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0432",
@@ -4297,7 +4733,8 @@
   "a": 618.24,
   "b": 640.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0433",
@@ -4307,7 +4744,8 @@
   "a": 655.68,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0434",
@@ -4317,7 +4755,8 @@
   "a": 686.16,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0435",
@@ -4327,7 +4766,8 @@
   "a": 264.72,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0436",
@@ -4337,7 +4777,8 @@
   "a": 497.04,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0437",
@@ -4347,7 +4788,8 @@
   "a": 667.2,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0438",
@@ -4357,7 +4799,8 @@
   "a": 264.72,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0439",
@@ -4367,7 +4810,8 @@
   "a": 497.04,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0440",
@@ -4377,7 +4821,8 @@
   "a": 667.2,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0441",
@@ -4387,7 +4832,8 @@
   "a": 672.24,
   "b": 704.4,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0442",
@@ -4397,7 +4843,8 @@
   "a": 181.2,
   "b": 191.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0443",
@@ -4407,7 +4854,8 @@
   "a": 210.0,
   "b": 248.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0444",
@@ -4417,7 +4865,8 @@
   "a": 181.2,
   "b": 191.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0445",
@@ -4427,7 +4876,8 @@
   "a": 210.0,
   "b": 248.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0446",
@@ -4437,7 +4887,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0447",
@@ -4447,7 +4898,8 @@
   "a": 414.0,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0448",
@@ -4457,7 +4909,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0449",
@@ -4467,7 +4920,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0450",
@@ -4477,7 +4931,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0451",
@@ -4487,7 +4942,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0452",
@@ -4497,7 +4953,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0453",
@@ -4507,7 +4964,8 @@
   "a": 516.0,
   "b": 538.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0454",
@@ -4517,7 +4975,8 @@
   "a": 550.08,
   "b": 572.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0455",
@@ -4527,7 +4986,8 @@
   "a": 584.16,
   "b": 606.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0456",
@@ -4537,7 +4997,8 @@
   "a": 618.24,
   "b": 640.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0457",
@@ -4547,7 +5008,8 @@
   "a": 686.16,
   "b": 708.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0458",
@@ -4557,7 +5019,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0459",
@@ -4567,7 +5030,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0460",
@@ -4577,7 +5041,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0461",
@@ -4587,7 +5052,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0462",
@@ -4597,7 +5063,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0463",
@@ -4607,7 +5074,8 @@
   "a": 516.0,
   "b": 538.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0464",
@@ -4617,7 +5085,8 @@
   "a": 550.08,
   "b": 572.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0465",
@@ -4627,7 +5096,8 @@
   "a": 584.16,
   "b": 606.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0466",
@@ -4637,7 +5107,8 @@
   "a": 618.24,
   "b": 640.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0467",
@@ -4647,7 +5118,8 @@
   "a": 686.16,
   "b": 708.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0468",
@@ -4657,7 +5129,8 @@
   "a": 346.08,
   "b": 365.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0469",
@@ -4667,7 +5140,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0470",
@@ -4677,7 +5151,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0471",
@@ -4687,7 +5162,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0472",
@@ -4697,7 +5173,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0473",
@@ -4707,7 +5184,8 @@
   "a": 410.88,
   "b": 423.36,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0474",
@@ -4717,7 +5195,8 @@
   "a": 638.64,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0475",
@@ -4727,7 +5206,8 @@
   "a": 518.64,
   "b": 541.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0476",
@@ -4737,7 +5217,8 @@
   "a": 672.24,
   "b": 710.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0477",
@@ -4747,7 +5228,8 @@
   "a": 169.2,
   "b": 191.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0478",
@@ -4757,7 +5239,8 @@
   "a": 205.2,
   "b": 242.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0479",
@@ -4767,7 +5250,8 @@
   "a": 539.52,
   "b": 549.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0480",
@@ -4777,7 +5261,8 @@
   "a": 491.28,
   "b": 519.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0481",
@@ -4787,7 +5272,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0482",
@@ -4797,7 +5283,8 @@
   "a": 502.8,
   "b": 516.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0483",
@@ -4807,7 +5294,8 @@
   "a": 471.12,
   "b": 480.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0484",
@@ -4817,7 +5305,8 @@
   "a": 337.2,
   "b": 372.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0485",
@@ -4827,7 +5316,8 @@
   "a": 380.88,
   "b": 396.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0486",
@@ -4837,7 +5327,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0487",
@@ -4847,7 +5338,8 @@
   "a": 502.8,
   "b": 661.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0488",
@@ -4857,7 +5349,8 @@
   "a": 196.56,
   "b": 205.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0489",
@@ -4867,7 +5360,8 @@
   "a": 337.2,
   "b": 372.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0490",
@@ -4877,7 +5371,8 @@
   "a": 337.2,
   "b": 372.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0491",
@@ -4887,7 +5382,8 @@
   "a": 667.2,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0492",
@@ -4897,7 +5393,8 @@
   "a": 667.2,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0493",
@@ -4907,7 +5404,8 @@
   "a": 677.76,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0494",
@@ -4917,7 +5415,8 @@
   "a": 258.96,
   "b": 378.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0495",
@@ -4927,7 +5426,8 @@
   "a": 337.2,
   "b": 372.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0496",
@@ -4937,7 +5437,8 @@
   "a": 196.56,
   "b": 205.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0497",
@@ -4947,7 +5448,8 @@
   "a": 414.72,
   "b": 429.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0498",
@@ -4957,7 +5459,8 @@
   "a": 414.72,
   "b": 429.12,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0499",
@@ -4967,7 +5470,8 @@
   "a": 502.8,
   "b": 514.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0500",
@@ -4977,7 +5481,8 @@
   "a": 536.88,
   "b": 550.32,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0501",
@@ -4987,7 +5492,8 @@
   "a": 502.8,
   "b": 514.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0502",
@@ -4997,7 +5503,8 @@
   "a": 536.88,
   "b": 550.32,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0503",
@@ -5007,7 +5514,8 @@
   "a": 378.0,
   "b": 409.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0504",
@@ -5017,7 +5525,8 @@
   "a": 380.88,
   "b": 409.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0505",
@@ -5027,7 +5536,8 @@
   "a": 380.88,
   "b": 409.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0506",
@@ -5037,7 +5547,8 @@
   "a": 556.8,
   "b": 565.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0507",
@@ -5047,7 +5558,8 @@
   "a": 192.24,
   "b": 242.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0508",
@@ -5057,7 +5569,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0509",
@@ -5067,7 +5580,8 @@
   "a": 192.24,
   "b": 242.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0510",
@@ -5077,7 +5591,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0511",
@@ -5087,7 +5602,8 @@
   "a": 414.72,
   "b": 423.36,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0512",
@@ -5097,7 +5613,8 @@
   "a": 497.04,
   "b": 509.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0513",
@@ -5107,7 +5624,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0514",
@@ -5117,7 +5635,8 @@
   "a": 414.72,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0515",
@@ -5127,7 +5646,8 @@
   "a": 485.76,
   "b": 497.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0516",
@@ -5137,7 +5657,8 @@
   "a": 655.68,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0517",
@@ -5147,7 +5668,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0518",
@@ -5157,7 +5679,8 @@
   "a": 414.72,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0519",
@@ -5167,7 +5690,8 @@
   "a": 497.04,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0520",
@@ -5177,7 +5701,8 @@
   "a": 638.64,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0521",
@@ -5187,7 +5712,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0522",
@@ -5197,7 +5723,8 @@
   "a": 414.72,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0523",
@@ -5207,7 +5734,8 @@
   "a": 497.04,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0524",
@@ -5217,7 +5745,8 @@
   "a": 638.64,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0525",
@@ -5227,7 +5756,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0526",
@@ -5237,7 +5767,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0527",
@@ -5247,7 +5778,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0528",
@@ -5257,7 +5789,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0529",
@@ -5267,7 +5800,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0530",
@@ -5277,7 +5811,8 @@
   "a": 516.0,
   "b": 538.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0531",
@@ -5287,7 +5822,8 @@
   "a": 550.08,
   "b": 572.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0532",
@@ -5297,7 +5833,8 @@
   "a": 584.16,
   "b": 606.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0533",
@@ -5307,7 +5844,8 @@
   "a": 618.24,
   "b": 640.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0534",
@@ -5317,7 +5855,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0535",
@@ -5327,7 +5866,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0536",
@@ -5337,7 +5877,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0537",
@@ -5347,7 +5888,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0538",
@@ -5357,7 +5899,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0539",
@@ -5367,7 +5910,8 @@
   "a": 516.0,
   "b": 538.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0540",
@@ -5377,7 +5921,8 @@
   "a": 550.08,
   "b": 572.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0541",
@@ -5387,7 +5932,8 @@
   "a": 584.16,
   "b": 606.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0542",
@@ -5397,7 +5943,8 @@
   "a": 618.24,
   "b": 640.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0543",
@@ -5407,7 +5954,8 @@
   "a": 264.72,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0544",
@@ -5417,7 +5965,8 @@
   "a": 497.04,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0545",
@@ -5427,7 +5976,8 @@
   "a": 205.2,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0546",
@@ -5437,7 +5987,8 @@
   "a": 667.2,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0547",
@@ -5447,7 +5998,8 @@
   "a": 205.2,
   "b": 253.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0548",
@@ -5457,7 +6009,8 @@
   "a": 667.2,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0549",
@@ -5467,7 +6020,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0550",
@@ -5477,7 +6031,8 @@
   "a": 423.36,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0551",
@@ -5487,7 +6042,8 @@
   "a": 485.76,
   "b": 497.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0552",
@@ -5497,7 +6053,8 @@
   "a": 655.68,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0553",
@@ -5507,7 +6064,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0554",
@@ -5517,7 +6075,8 @@
   "a": 423.36,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0555",
@@ -5527,7 +6086,8 @@
   "a": 485.76,
   "b": 497.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0556",
@@ -5537,7 +6097,8 @@
   "a": 655.68,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0557",
@@ -5547,7 +6108,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0558",
@@ -5557,7 +6119,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0559",
@@ -5567,7 +6130,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0560",
@@ -5577,7 +6141,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0561",
@@ -5587,7 +6152,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0562",
@@ -5597,7 +6163,8 @@
   "a": 516.0,
   "b": 538.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0563",
@@ -5607,7 +6174,8 @@
   "a": 550.08,
   "b": 572.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0564",
@@ -5617,7 +6185,8 @@
   "a": 584.16,
   "b": 606.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0565",
@@ -5627,7 +6196,8 @@
   "a": 618.24,
   "b": 640.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0566",
@@ -5637,7 +6207,8 @@
   "a": 277.92,
   "b": 300.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0567",
@@ -5647,7 +6218,8 @@
   "a": 312.0,
   "b": 334.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0568",
@@ -5657,7 +6229,8 @@
   "a": 346.08,
   "b": 368.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0569",
@@ -5667,7 +6240,8 @@
   "a": 380.16,
   "b": 402.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0570",
@@ -5677,7 +6251,8 @@
   "a": 414.0,
   "b": 423.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0571",
@@ -5687,7 +6262,8 @@
   "a": 516.0,
   "b": 538.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0572",
@@ -5697,7 +6273,8 @@
   "a": 550.08,
   "b": 572.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0573",
@@ -5707,7 +6284,8 @@
   "a": 584.16,
   "b": 606.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0574",
@@ -5717,7 +6295,8 @@
   "a": 618.24,
   "b": 640.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0575",
@@ -5727,7 +6306,8 @@
   "a": 264.72,
   "b": 278.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0576",
@@ -5737,7 +6317,8 @@
   "a": 497.04,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0577",
@@ -5747,7 +6328,8 @@
   "a": 638.64,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0578",
@@ -5757,7 +6339,8 @@
   "a": 497.04,
   "b": 509.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0579",
@@ -5767,7 +6350,8 @@
   "a": 539.52,
   "b": 549.6,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0580",
@@ -5777,7 +6361,8 @@
   "a": 555.36,
   "b": 579.12,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0581",
@@ -5787,7 +6372,8 @@
   "a": 357.12,
   "b": 396.48,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0582",
@@ -5797,7 +6383,8 @@
   "a": 380.88,
   "b": 409.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0583",
@@ -5807,7 +6394,8 @@
   "a": 380.88,
   "b": 409.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0584",
@@ -5817,7 +6405,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0585",
@@ -5827,7 +6416,8 @@
   "a": 525.6,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0586",
@@ -5837,7 +6427,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0587",
@@ -5847,7 +6438,8 @@
   "a": 525.6,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0588",
@@ -5857,7 +6449,8 @@
   "a": 196.56,
   "b": 205.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0589",
@@ -5867,7 +6460,8 @@
   "a": 715.2,
   "b": 723.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0590",
@@ -5877,7 +6471,8 @@
   "a": 196.56,
   "b": 205.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0591",
@@ -5887,7 +6482,8 @@
   "a": 715.2,
   "b": 723.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0592",
@@ -5897,7 +6493,8 @@
   "a": 491.28,
   "b": 661.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0593",
@@ -5907,7 +6504,8 @@
   "a": 258.96,
   "b": 378.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0594",
@@ -5917,7 +6515,8 @@
   "a": 667.2,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0595",
@@ -5927,7 +6526,8 @@
   "a": 258.96,
   "b": 378.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0596",
@@ -5937,7 +6537,8 @@
   "a": 667.2,
   "b": 715.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0597",
@@ -5947,7 +6548,8 @@
   "a": 357.12,
   "b": 372.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0598",
@@ -5957,7 +6559,8 @@
   "a": 196.56,
   "b": 205.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0599",
@@ -5967,7 +6570,8 @@
   "a": 715.2,
   "b": 723.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0600",
@@ -5977,7 +6581,8 @@
   "a": 196.56,
   "b": 205.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0601",
@@ -5987,7 +6592,8 @@
   "a": 715.2,
   "b": 723.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0602",
@@ -5997,7 +6603,8 @@
   "a": 380.88,
   "b": 397.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0603",
@@ -6007,7 +6614,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0604",
@@ -6017,7 +6625,8 @@
   "a": 380.88,
   "b": 397.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0605",
@@ -6027,7 +6636,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0606",
@@ -6037,7 +6647,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0607",
@@ -6047,7 +6658,8 @@
   "a": 525.6,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0608",
@@ -6057,7 +6669,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0609",
@@ -6067,7 +6680,8 @@
   "a": 525.6,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0610",
@@ -6077,7 +6691,8 @@
   "a": 539.52,
   "b": 549.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0611",
@@ -6087,7 +6702,8 @@
   "a": 539.52,
   "b": 549.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0612",
@@ -6097,7 +6713,8 @@
   "a": 410.88,
   "b": 428.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0613",
@@ -6107,7 +6724,8 @@
   "a": 491.28,
   "b": 511.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0614",
@@ -6117,7 +6735,8 @@
   "a": 491.28,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0615",
@@ -6127,7 +6746,8 @@
   "a": 555.6,
   "b": 569.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0616",
@@ -6137,7 +6757,8 @@
   "a": 497.04,
   "b": 511.2,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0617",
@@ -6147,7 +6768,8 @@
   "a": 555.6,
   "b": 569.28,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0618",
@@ -6157,7 +6779,8 @@
   "a": 497.04,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0619",
@@ -6167,7 +6790,8 @@
   "a": 497.04,
   "b": 509.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0620",
@@ -6177,7 +6801,8 @@
   "a": 253.2,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0621",
@@ -6187,7 +6812,8 @@
   "a": 485.76,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0622",
@@ -6197,7 +6823,8 @@
   "a": 181.2,
   "b": 191.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0623",
@@ -6207,7 +6834,8 @@
   "a": 210.0,
   "b": 248.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0624",
@@ -6217,7 +6845,8 @@
   "a": 497.04,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0625",
@@ -6227,7 +6856,8 @@
   "a": 672.24,
   "b": 710.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0626",
@@ -6237,7 +6867,8 @@
   "a": 729.36,
   "b": 742.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0627",
@@ -6247,7 +6878,8 @@
   "a": 754.08,
   "b": 776.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0628",
@@ -6257,7 +6889,8 @@
   "a": 215.76,
   "b": 248.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0629",
@@ -6267,7 +6900,8 @@
   "a": 672.24,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0630",
@@ -6277,7 +6911,8 @@
   "a": 215.76,
   "b": 248.16,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0631",
@@ -6287,7 +6922,8 @@
   "a": 672.24,
   "b": 704.4,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0632",
@@ -6297,7 +6933,8 @@
   "a": 215.76,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0633",
@@ -6307,7 +6944,8 @@
   "a": 410.88,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0634",
@@ -6317,7 +6955,8 @@
   "a": 485.76,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0635",
@@ -6327,7 +6966,8 @@
   "a": 655.68,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0636",
@@ -6337,7 +6977,8 @@
   "a": 491.28,
   "b": 511.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0637",
@@ -6347,7 +6988,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0638",
@@ -6357,7 +6999,8 @@
   "a": 539.52,
   "b": 549.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0639",
@@ -6367,7 +7010,8 @@
   "a": 539.52,
   "b": 549.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0640",
@@ -6377,7 +7021,8 @@
   "a": 381.36,
   "b": 394.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0641",
@@ -6387,7 +7032,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0642",
@@ -6397,7 +7043,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0643",
@@ -6407,7 +7054,8 @@
   "a": 523.44,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0644",
@@ -6417,7 +7065,8 @@
   "a": 381.36,
   "b": 394.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0645",
@@ -6427,7 +7076,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0646",
@@ -6437,7 +7087,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0647",
@@ -6447,7 +7098,8 @@
   "a": 523.44,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0648",
@@ -6457,7 +7109,8 @@
   "a": 544.08,
   "b": 557.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0649",
@@ -6467,7 +7120,8 @@
   "a": 215.76,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0650",
@@ -6477,7 +7131,8 @@
   "a": 491.28,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0651",
@@ -6487,7 +7142,8 @@
   "a": 381.36,
   "b": 401.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0652",
@@ -6497,7 +7153,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0653",
@@ -6507,7 +7164,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0654",
@@ -6517,7 +7175,8 @@
   "a": 525.6,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0655",
@@ -6527,7 +7186,8 @@
   "a": 381.36,
   "b": 401.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0656",
@@ -6537,7 +7197,8 @@
   "a": 417.6,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0657",
@@ -6547,7 +7208,8 @@
   "a": 491.28,
   "b": 502.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0658",
@@ -6557,7 +7219,8 @@
   "a": 525.6,
   "b": 539.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0659",
@@ -6567,7 +7230,8 @@
   "a": 493.2,
   "b": 507.12,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0660",
@@ -6577,7 +7241,8 @@
   "a": 370.56,
   "b": 380.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0661",
@@ -6587,7 +7252,8 @@
   "a": 539.52,
   "b": 549.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0662",
@@ -6597,7 +7263,8 @@
   "a": 410.88,
   "b": 429.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0663",
@@ -6607,7 +7274,8 @@
   "a": 491.28,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0664",
@@ -6617,7 +7285,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0665",
@@ -6627,7 +7296,8 @@
   "a": 410.88,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0666",
@@ -6637,7 +7307,8 @@
   "a": 487.2,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0667",
@@ -6647,7 +7318,8 @@
   "a": 657.36,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0668",
@@ -6657,7 +7329,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0669",
@@ -6667,7 +7340,8 @@
   "a": 410.88,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0670",
@@ -6677,7 +7351,8 @@
   "a": 487.2,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0671",
@@ -6687,7 +7362,8 @@
   "a": 657.36,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0672",
@@ -6697,7 +7373,8 @@
   "a": 672.24,
   "b": 704.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0673",
@@ -6707,7 +7384,8 @@
   "a": 672.24,
   "b": 704.4,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0674",
@@ -6717,7 +7395,8 @@
   "a": 215.04,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0675",
@@ -6727,7 +7406,8 @@
   "a": 471.12,
   "b": 480.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0676",
@@ -6737,7 +7417,8 @@
   "a": 487.2,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0677",
@@ -6747,7 +7428,8 @@
   "a": 657.36,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0678",
@@ -6757,7 +7439,8 @@
   "a": 497.04,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0679",
@@ -6767,7 +7450,8 @@
   "a": 672.24,
   "b": 714.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0680",
@@ -6777,7 +7461,8 @@
   "a": 729.36,
   "b": 748.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0681",
@@ -6787,7 +7472,8 @@
   "a": 759.36,
   "b": 781.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0682",
@@ -6797,7 +7483,8 @@
   "a": 672.24,
   "b": 714.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0683",
@@ -6807,7 +7494,8 @@
   "a": 729.36,
   "b": 748.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0684",
@@ -6817,7 +7505,8 @@
   "a": 759.36,
   "b": 781.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0685",
@@ -6827,7 +7516,9 @@
   "a": 210.24,
   "b": 230.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "V0686",
@@ -6837,7 +7528,8 @@
   "a": 276.0,
   "b": 298.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0687",
@@ -6847,7 +7539,8 @@
   "a": 310.08,
   "b": 332.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0688",
@@ -6857,7 +7550,8 @@
   "a": 344.16,
   "b": 366.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0689",
@@ -6867,7 +7561,8 @@
   "a": 378.0,
   "b": 400.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0690",
@@ -6877,7 +7572,9 @@
   "a": 497.04,
   "b": 655.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "V0691",
@@ -6887,7 +7584,8 @@
   "a": 684.24,
   "b": 706.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0692",
@@ -6897,7 +7595,8 @@
   "a": 752.16,
   "b": 788.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0693",
@@ -6907,7 +7606,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0694",
@@ -6917,7 +7617,8 @@
   "a": 423.36,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0695",
@@ -6927,7 +7628,8 @@
   "a": 485.76,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0696",
@@ -6937,7 +7639,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0697",
@@ -6947,7 +7650,8 @@
   "a": 423.36,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0698",
@@ -6957,7 +7661,8 @@
   "a": 485.76,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0699",
@@ -6967,7 +7672,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0700",
@@ -6977,7 +7683,8 @@
   "a": 423.36,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0701",
@@ -6987,7 +7694,8 @@
   "a": 485.76,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0702",
@@ -6997,7 +7705,8 @@
   "a": 181.2,
   "b": 196.56,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0703",
@@ -7007,7 +7716,8 @@
   "a": 253.2,
   "b": 264.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0704",
@@ -7017,7 +7727,8 @@
   "a": 423.36,
   "b": 434.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0705",
@@ -7027,7 +7738,8 @@
   "a": 485.76,
   "b": 509.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0706",
@@ -7037,7 +7749,8 @@
   "a": 655.68,
   "b": 667.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "V0707",
@@ -7047,7 +7760,8 @@
   "a": 497.04,
   "b": 509.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0000",
@@ -7057,7 +7771,8 @@
   "a": 767.52,
   "b": 779.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0001",
@@ -7067,7 +7782,8 @@
   "a": 802.32,
   "b": 862.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0002",
@@ -7077,7 +7793,9 @@
   "a": 866.16,
   "b": 926.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0003",
@@ -7087,7 +7805,8 @@
   "a": 949.68,
   "b": 964.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0004",
@@ -7097,7 +7816,8 @@
   "a": 968.4,
   "b": 983.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0005",
@@ -7107,7 +7827,9 @@
   "a": 1006.32,
   "b": 1067.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0006",
@@ -7117,7 +7839,9 @@
   "a": 1070.4,
   "b": 1131.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0007",
@@ -7127,7 +7851,8 @@
   "a": 1153.68,
   "b": 1169.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0008",
@@ -7137,7 +7862,8 @@
   "a": 1172.4,
   "b": 1187.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0009",
@@ -7147,7 +7873,9 @@
   "a": 1210.32,
   "b": 1267.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0010",
@@ -7157,7 +7885,9 @@
   "a": 1482.0,
   "b": 1544.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0011",
@@ -7167,7 +7897,8 @@
   "a": 1567.44,
   "b": 1590.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0012",
@@ -7177,7 +7908,9 @@
   "a": 1612.8,
   "b": 1679.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0013",
@@ -7187,7 +7920,9 @@
   "a": 1682.64,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0014",
@@ -7197,7 +7932,8 @@
   "a": 1771.68,
   "b": 1794.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0015",
@@ -7207,7 +7943,9 @@
   "a": 1817.04,
   "b": 1879.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0016",
@@ -7217,7 +7955,9 @@
   "a": 768.24,
   "b": 779.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0017",
@@ -7227,7 +7967,9 @@
   "a": 802.32,
   "b": 862.8,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0018",
@@ -7237,7 +7979,9 @@
   "a": 866.16,
   "b": 926.88,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0019",
@@ -7247,7 +7991,9 @@
   "a": 949.68,
   "b": 964.8,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0020",
@@ -7257,7 +8003,9 @@
   "a": 968.4,
   "b": 983.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0021",
@@ -7267,7 +8015,9 @@
   "a": 1006.32,
   "b": 1067.04,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0022",
@@ -7277,7 +8027,9 @@
   "a": 1070.4,
   "b": 1131.12,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0023",
@@ -7287,7 +8039,8 @@
   "a": 1153.68,
   "b": 1169.04,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0024",
@@ -7297,7 +8050,9 @@
   "a": 1172.4,
   "b": 1187.76,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0025",
@@ -7307,7 +8062,9 @@
   "a": 1210.32,
   "b": 1266.96,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0026",
@@ -7317,7 +8074,9 @@
   "a": 1482.48,
   "b": 1544.88,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0027",
@@ -7327,7 +8086,9 @@
   "a": 1567.44,
   "b": 1590.24,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0028",
@@ -7337,7 +8098,9 @@
   "a": 1612.8,
   "b": 1679.28,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0029",
@@ -7347,7 +8110,9 @@
   "a": 1682.64,
   "b": 1748.88,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0030",
@@ -7357,7 +8122,9 @@
   "a": 1771.68,
   "b": 1794.24,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0031",
@@ -7367,7 +8134,9 @@
   "a": 1817.04,
   "b": 1879.2,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0032",
@@ -7377,7 +8146,8 @@
   "a": 802.32,
   "b": 853.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0033",
@@ -7387,7 +8157,9 @@
   "a": 876.0,
   "b": 926.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0034",
@@ -7397,7 +8169,8 @@
   "a": 1006.32,
   "b": 1051.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0035",
@@ -7407,7 +8180,8 @@
   "a": 1085.76,
   "b": 1131.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0036",
@@ -7417,7 +8191,9 @@
   "a": 1210.32,
   "b": 1255.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0037",
@@ -7427,7 +8203,8 @@
   "a": 1493.76,
   "b": 1544.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0038",
@@ -7437,7 +8214,8 @@
   "a": 1567.44,
   "b": 1590.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0039",
@@ -7447,7 +8225,9 @@
   "a": 1612.8,
   "b": 1663.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0040",
@@ -7457,7 +8237,8 @@
   "a": 1698.0,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0041",
@@ -7467,7 +8248,8 @@
   "a": 1771.68,
   "b": 1794.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0042",
@@ -7477,7 +8259,8 @@
   "a": 1817.04,
   "b": 1867.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0043",
@@ -7487,7 +8270,8 @@
   "a": 552.72,
   "b": 564.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0044",
@@ -7497,7 +8281,8 @@
   "a": 756.96,
   "b": 779.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0045",
@@ -7507,7 +8292,9 @@
   "a": 802.32,
   "b": 926.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0046",
@@ -7517,7 +8304,8 @@
   "a": 949.68,
   "b": 983.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0047",
@@ -7527,7 +8315,9 @@
   "a": 1006.32,
   "b": 1131.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0048",
@@ -7537,7 +8327,8 @@
   "a": 1153.68,
   "b": 1187.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0049",
@@ -7547,7 +8338,8 @@
   "a": 1210.32,
   "b": 1278.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0050",
@@ -7557,7 +8349,8 @@
   "a": 1471.2,
   "b": 1544.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0051",
@@ -7567,7 +8360,8 @@
   "a": 1567.44,
   "b": 1590.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0052",
@@ -7577,7 +8371,9 @@
   "a": 1612.8,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0053",
@@ -7587,7 +8383,8 @@
   "a": 1771.68,
   "b": 1794.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0054",
@@ -7597,7 +8394,8 @@
   "a": 1817.04,
   "b": 1890.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0055",
@@ -7607,7 +8405,8 @@
   "a": 2083.44,
   "b": 2094.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0056",
@@ -7617,7 +8416,8 @@
   "a": 802.32,
   "b": 853.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0057",
@@ -7627,7 +8427,8 @@
   "a": 876.0,
   "b": 926.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0058",
@@ -7637,7 +8438,8 @@
   "a": 1006.32,
   "b": 1051.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0059",
@@ -7647,7 +8449,8 @@
   "a": 1085.76,
   "b": 1131.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0060",
@@ -7657,7 +8460,8 @@
   "a": 1210.32,
   "b": 1255.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0061",
@@ -7667,7 +8471,8 @@
   "a": 1493.76,
   "b": 1544.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0062",
@@ -7677,7 +8482,8 @@
   "a": 1612.8,
   "b": 1663.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0063",
@@ -7687,7 +8493,8 @@
   "a": 1698.0,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0064",
@@ -7697,7 +8504,8 @@
   "a": 1817.04,
   "b": 1867.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0065",
@@ -7707,7 +8515,8 @@
   "a": 802.32,
   "b": 853.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0066",
@@ -7717,7 +8526,8 @@
   "a": 876.0,
   "b": 926.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0067",
@@ -7727,7 +8537,8 @@
   "a": 1006.32,
   "b": 1051.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0068",
@@ -7737,7 +8548,8 @@
   "a": 1085.76,
   "b": 1131.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0069",
@@ -7747,7 +8559,8 @@
   "a": 1210.32,
   "b": 1255.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0070",
@@ -7757,7 +8570,8 @@
   "a": 1493.76,
   "b": 1544.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0071",
@@ -7767,7 +8581,8 @@
   "a": 1612.8,
   "b": 1663.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0072",
@@ -7777,7 +8592,8 @@
   "a": 1698.0,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0073",
@@ -7787,7 +8603,8 @@
   "a": 1817.04,
   "b": 1867.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0074",
@@ -7797,7 +8614,8 @@
   "a": 802.32,
   "b": 853.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0075",
@@ -7807,7 +8625,8 @@
   "a": 876.0,
   "b": 926.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0076",
@@ -7817,7 +8636,8 @@
   "a": 1006.32,
   "b": 1051.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0077",
@@ -7827,7 +8647,8 @@
   "a": 1085.76,
   "b": 1131.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0078",
@@ -7837,7 +8658,8 @@
   "a": 1210.32,
   "b": 1255.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0079",
@@ -7847,7 +8669,8 @@
   "a": 1493.76,
   "b": 1544.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0080",
@@ -7857,7 +8680,8 @@
   "a": 1612.8,
   "b": 1663.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0081",
@@ -7867,7 +8691,8 @@
   "a": 1698.0,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0082",
@@ -7877,7 +8702,8 @@
   "a": 1817.04,
   "b": 1867.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0083",
@@ -7887,7 +8713,8 @@
   "a": 802.32,
   "b": 853.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0084",
@@ -7897,7 +8724,8 @@
   "a": 876.0,
   "b": 926.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0085",
@@ -7907,7 +8735,8 @@
   "a": 1006.32,
   "b": 1051.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0086",
@@ -7917,7 +8746,8 @@
   "a": 1085.76,
   "b": 1131.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0087",
@@ -7927,7 +8757,8 @@
   "a": 1210.32,
   "b": 1255.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0088",
@@ -7937,7 +8768,8 @@
   "a": 1493.76,
   "b": 1544.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0089",
@@ -7947,7 +8779,8 @@
   "a": 1612.8,
   "b": 1663.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0090",
@@ -7957,7 +8790,8 @@
   "a": 1698.0,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0091",
@@ -7967,7 +8801,8 @@
   "a": 1817.04,
   "b": 1867.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0092",
@@ -7977,7 +8812,8 @@
   "a": 552.72,
   "b": 564.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0093",
@@ -7987,7 +8823,8 @@
   "a": 756.96,
   "b": 768.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0094",
@@ -7997,7 +8834,8 @@
   "a": 960.96,
   "b": 972.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0095",
@@ -8007,7 +8845,8 @@
   "a": 1062.96,
   "b": 1074.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0096",
@@ -8017,7 +8856,8 @@
   "a": 1266.96,
   "b": 1278.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0097",
@@ -8027,7 +8867,8 @@
   "a": 1471.2,
   "b": 1482.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0098",
@@ -8037,7 +8878,8 @@
   "a": 1675.2,
   "b": 1686.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0099",
@@ -8047,7 +8889,8 @@
   "a": 1879.2,
   "b": 1890.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0100",
@@ -8057,7 +8900,8 @@
   "a": 2083.44,
   "b": 2094.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0101",
@@ -8067,7 +8911,8 @@
   "a": 564.0,
   "b": 581.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0102",
@@ -8077,7 +8922,8 @@
   "a": 759.6,
   "b": 776.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0103",
@@ -8087,7 +8933,8 @@
   "a": 794.64,
   "b": 804.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0104",
@@ -8097,7 +8944,8 @@
   "a": 1827.36,
   "b": 1872.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0105",
@@ -8107,7 +8955,8 @@
   "a": 1827.36,
   "b": 1872.72,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0106",
@@ -8117,7 +8966,8 @@
   "a": 558.48,
   "b": 573.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0107",
@@ -8127,7 +8977,8 @@
   "a": 1056.48,
   "b": 1065.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0108",
@@ -8137,7 +8988,8 @@
   "a": 1071.6,
   "b": 1080.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0109",
@@ -8147,7 +8999,8 @@
   "a": 1260.48,
   "b": 1269.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0110",
@@ -8157,7 +9010,8 @@
   "a": 1275.6,
   "b": 1284.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0111",
@@ -8167,7 +9021,8 @@
   "a": 1479.6,
   "b": 1488.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0112",
@@ -8177,7 +9032,8 @@
   "a": 1884.96,
   "b": 1897.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0113",
@@ -8187,7 +9043,8 @@
   "a": 2076.96,
   "b": 2088.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0114",
@@ -8197,7 +9054,8 @@
   "a": 558.48,
   "b": 573.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0115",
@@ -8207,7 +9065,8 @@
   "a": 1056.48,
   "b": 1065.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0116",
@@ -8217,7 +9076,8 @@
   "a": 1071.6,
   "b": 1080.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0117",
@@ -8227,7 +9087,8 @@
   "a": 1260.48,
   "b": 1269.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0118",
@@ -8237,7 +9098,8 @@
   "a": 1275.6,
   "b": 1284.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0119",
@@ -8247,7 +9109,8 @@
   "a": 1479.6,
   "b": 1488.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0120",
@@ -8257,7 +9120,8 @@
   "a": 1884.96,
   "b": 1897.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0121",
@@ -8267,7 +9131,8 @@
   "a": 2076.96,
   "b": 2088.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0122",
@@ -8277,7 +9142,8 @@
   "a": 574.08,
   "b": 619.44,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0123",
@@ -8287,7 +9153,8 @@
   "a": 813.36,
   "b": 858.72,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0124",
@@ -8297,7 +9164,8 @@
   "a": 873.12,
   "b": 918.48,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0125",
@@ -8307,7 +9175,8 @@
   "a": 1010.64,
   "b": 1056.0,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0126",
@@ -8317,7 +9186,8 @@
   "a": 1081.44,
   "b": 1126.8,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0127",
@@ -8327,7 +9197,8 @@
   "a": 1202.4,
   "b": 1260.0,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0128",
@@ -8337,7 +9208,8 @@
   "a": 1285.2,
   "b": 1330.56,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0129",
@@ -8347,7 +9219,8 @@
   "a": 1488.96,
   "b": 1534.32,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0130",
@@ -8357,7 +9230,8 @@
   "a": 1827.36,
   "b": 1872.72,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0131",
@@ -8367,7 +9241,8 @@
   "a": 1897.68,
   "b": 1943.04,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0132",
@@ -8377,7 +9252,8 @@
   "a": 2030.88,
   "b": 2076.24,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0133",
@@ -8387,7 +9263,8 @@
   "a": 598.8,
   "b": 610.8,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0134",
@@ -8397,7 +9274,8 @@
   "a": 1202.4,
   "b": 1214.16,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0135",
@@ -8407,7 +9285,8 @@
   "a": 1333.92,
   "b": 1343.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0136",
@@ -8417,7 +9296,8 @@
   "a": 1369.2,
   "b": 1386.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0137",
@@ -8427,7 +9307,8 @@
   "a": 1411.92,
   "b": 1428.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0138",
@@ -8437,7 +9318,8 @@
   "a": 1537.68,
   "b": 1546.32,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0139",
@@ -8447,7 +9329,8 @@
   "a": 1572.0,
   "b": 1589.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0140",
@@ -8457,7 +9340,8 @@
   "a": 1614.96,
   "b": 1632.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0141",
@@ -8467,7 +9351,8 @@
   "a": 1729.2,
   "b": 1746.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0142",
@@ -8477,7 +9362,8 @@
   "a": 1772.4,
   "b": 1789.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0143",
@@ -8487,7 +9373,8 @@
   "a": 1815.36,
   "b": 1824.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0144",
@@ -8497,7 +9384,8 @@
   "a": 1333.92,
   "b": 1343.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0145",
@@ -8507,7 +9395,8 @@
   "a": 1369.2,
   "b": 1386.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0146",
@@ -8517,7 +9406,8 @@
   "a": 1411.92,
   "b": 1428.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0147",
@@ -8527,7 +9417,8 @@
   "a": 1537.68,
   "b": 1546.32,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0148",
@@ -8537,7 +9428,8 @@
   "a": 1572.0,
   "b": 1589.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0149",
@@ -8547,7 +9439,8 @@
   "a": 1614.96,
   "b": 1632.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0150",
@@ -8557,7 +9450,8 @@
   "a": 1729.2,
   "b": 1746.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0151",
@@ -8567,7 +9461,8 @@
   "a": 1772.4,
   "b": 1789.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0152",
@@ -8577,7 +9472,8 @@
   "a": 1815.36,
   "b": 1824.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0153",
@@ -8587,7 +9483,8 @@
   "a": 663.36,
   "b": 734.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0154",
@@ -8597,7 +9494,8 @@
   "a": 739.92,
   "b": 756.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0155",
@@ -8607,7 +9505,8 @@
   "a": 739.92,
   "b": 756.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0156",
@@ -8617,7 +9516,8 @@
   "a": 1431.36,
   "b": 1474.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0157",
@@ -8627,7 +9527,8 @@
   "a": 1683.84,
   "b": 1726.32,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0158",
@@ -8637,7 +9538,8 @@
   "a": 1431.36,
   "b": 1474.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0159",
@@ -8647,7 +9549,8 @@
   "a": 1683.84,
   "b": 1726.32,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0160",
@@ -8657,7 +9560,8 @@
   "a": 1329.6,
   "b": 1338.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0161",
@@ -8667,7 +9571,8 @@
   "a": 2074.08,
   "b": 2088.96,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0162",
@@ -8677,7 +9582,8 @@
   "a": 558.48,
   "b": 571.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0163",
@@ -8687,7 +9593,8 @@
   "a": 577.44,
   "b": 588.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0164",
@@ -8697,7 +9604,8 @@
   "a": 1601.52,
   "b": 1610.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0165",
@@ -8707,7 +9615,8 @@
   "a": 1250.4,
   "b": 1261.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0166",
@@ -8717,7 +9626,8 @@
   "a": 1858.08,
   "b": 1872.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0167",
@@ -8727,7 +9637,8 @@
   "a": 1055.28,
   "b": 1065.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0168",
@@ -8737,7 +9648,8 @@
   "a": 1071.6,
   "b": 1081.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0169",
@@ -8747,7 +9659,8 @@
   "a": 1055.28,
   "b": 1065.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0170",
@@ -8757,7 +9670,8 @@
   "a": 1071.6,
   "b": 1081.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0171",
@@ -8767,7 +9681,8 @@
   "a": 1607.28,
   "b": 1678.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0172",
@@ -8777,7 +9692,8 @@
   "a": 1607.28,
   "b": 1678.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0173",
@@ -8787,7 +9703,8 @@
   "a": 1275.6,
   "b": 1286.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0174",
@@ -8797,7 +9714,8 @@
   "a": 539.28,
   "b": 547.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0175",
@@ -8807,7 +9725,8 @@
   "a": 554.16,
   "b": 564.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0176",
@@ -8817,7 +9736,8 @@
   "a": 1266.96,
   "b": 1278.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0177",
@@ -8827,7 +9747,8 @@
   "a": 2083.44,
   "b": 2093.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0178",
@@ -8837,7 +9758,8 @@
   "a": 2100.48,
   "b": 2109.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0179",
@@ -8847,7 +9769,8 @@
   "a": 539.28,
   "b": 547.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0180",
@@ -8857,7 +9780,8 @@
   "a": 554.16,
   "b": 564.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0181",
@@ -8867,7 +9791,8 @@
   "a": 2083.44,
   "b": 2093.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0182",
@@ -8877,7 +9802,8 @@
   "a": 2100.48,
   "b": 2109.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0183",
@@ -8887,7 +9813,8 @@
   "a": 1867.44,
   "b": 1902.48,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0184",
@@ -8897,7 +9824,8 @@
   "a": 1880.64,
   "b": 1890.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0185",
@@ -8907,7 +9835,8 @@
   "a": 860.16,
   "b": 869.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0186",
@@ -8917,7 +9846,8 @@
   "a": 1471.2,
   "b": 1479.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0187",
@@ -8927,7 +9857,8 @@
   "a": 860.16,
   "b": 869.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0188",
@@ -8937,7 +9868,8 @@
   "a": 1471.2,
   "b": 1479.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0189",
@@ -8947,7 +9879,8 @@
   "a": 552.72,
   "b": 564.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0190",
@@ -8957,7 +9890,8 @@
   "a": 756.96,
   "b": 768.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0191",
@@ -8967,7 +9901,8 @@
   "a": 860.16,
   "b": 869.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0192",
@@ -8977,7 +9912,8 @@
   "a": 960.96,
   "b": 972.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0193",
@@ -8987,7 +9923,8 @@
   "a": 1062.96,
   "b": 1074.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0194",
@@ -8997,7 +9934,8 @@
   "a": 1266.96,
   "b": 1278.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0195",
@@ -9007,7 +9945,8 @@
   "a": 1471.2,
   "b": 1482.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0196",
@@ -9017,7 +9956,8 @@
   "a": 1675.2,
   "b": 1686.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0197",
@@ -9027,7 +9967,8 @@
   "a": 1879.2,
   "b": 1890.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0198",
@@ -9037,7 +9978,8 @@
   "a": 2083.44,
   "b": 2094.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0199",
@@ -9047,7 +9989,8 @@
   "a": 2111.76,
   "b": 2120.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0200",
@@ -9057,7 +10000,8 @@
   "a": 2111.76,
   "b": 2120.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0201",
@@ -9067,7 +10011,8 @@
   "a": 2111.76,
   "b": 2120.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0202",
@@ -9077,7 +10022,8 @@
   "a": 2111.76,
   "b": 2120.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0203",
@@ -9087,7 +10033,8 @@
   "a": 552.72,
   "b": 595.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0204",
@@ -9097,7 +10044,8 @@
   "a": 739.92,
   "b": 779.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0205",
@@ -9107,7 +10055,8 @@
   "a": 807.6,
   "b": 921.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0206",
@@ -9117,7 +10066,8 @@
   "a": 949.68,
   "b": 980.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0207",
@@ -9127,7 +10077,8 @@
   "a": 1009.2,
   "b": 1128.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0208",
@@ -9137,7 +10088,8 @@
   "a": 1156.56,
   "b": 1184.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0209",
@@ -9147,7 +10099,8 @@
   "a": 1202.4,
   "b": 1360.56,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0210",
@@ -9157,7 +10110,8 @@
   "a": 1388.88,
   "b": 1559.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0211",
@@ -9167,7 +10121,8 @@
   "a": 1587.36,
   "b": 1622.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0212",
@@ -9177,7 +10132,8 @@
   "a": 1675.2,
   "b": 1771.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0213",
@@ -9187,7 +10143,8 @@
   "a": 1800.0,
   "b": 1944.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0214",
@@ -9197,7 +10154,8 @@
   "a": 1972.8,
   "b": 2001.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0215",
@@ -9207,7 +10165,8 @@
   "a": 2029.44,
   "b": 2094.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0216",
@@ -9217,7 +10176,8 @@
   "a": 511.68,
   "b": 534.48,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0217",
@@ -9227,7 +10187,8 @@
   "a": 547.68,
   "b": 590.64,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0218",
@@ -9237,7 +10198,8 @@
   "a": 552.72,
   "b": 595.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0219",
@@ -9247,7 +10209,8 @@
   "a": 739.92,
   "b": 779.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0220",
@@ -9257,7 +10220,8 @@
   "a": 807.6,
   "b": 921.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0221",
@@ -9267,7 +10231,8 @@
   "a": 949.68,
   "b": 980.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0222",
@@ -9277,7 +10242,8 @@
   "a": 1009.2,
   "b": 1128.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0223",
@@ -9287,7 +10253,8 @@
   "a": 1156.56,
   "b": 1184.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0224",
@@ -9297,7 +10264,8 @@
   "a": 1202.4,
   "b": 1360.56,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0225",
@@ -9307,7 +10275,8 @@
   "a": 1388.88,
   "b": 1559.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0226",
@@ -9317,7 +10286,8 @@
   "a": 1587.36,
   "b": 1622.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0227",
@@ -9327,7 +10297,8 @@
   "a": 1675.2,
   "b": 1771.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0228",
@@ -9337,7 +10308,8 @@
   "a": 1800.0,
   "b": 1944.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0229",
@@ -9347,7 +10319,8 @@
   "a": 1972.8,
   "b": 2001.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0230",
@@ -9357,7 +10330,8 @@
   "a": 2029.44,
   "b": 2094.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0231",
@@ -9367,7 +10341,8 @@
   "a": 601.44,
   "b": 704.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0232",
@@ -9377,7 +10352,8 @@
   "a": 708.96,
   "b": 722.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0233",
@@ -9387,7 +10363,8 @@
   "a": 2111.76,
   "b": 2120.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0234",
@@ -9397,7 +10374,8 @@
   "a": 1221.36,
   "b": 1260.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0235",
@@ -9407,7 +10385,8 @@
   "a": 552.72,
   "b": 590.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0236",
@@ -9417,7 +10396,8 @@
   "a": 731.28,
   "b": 756.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0237",
@@ -9427,7 +10407,8 @@
   "a": 768.24,
   "b": 778.08,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0238",
@@ -9437,7 +10418,8 @@
   "a": 1221.36,
   "b": 1260.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0239",
@@ -9447,7 +10429,8 @@
   "a": 547.68,
   "b": 590.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0240",
@@ -9457,7 +10440,8 @@
   "a": 1221.36,
   "b": 1260.24,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0241",
@@ -9467,7 +10451,8 @@
   "a": 1260.24,
   "b": 1272.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0242",
@@ -9477,7 +10462,8 @@
   "a": 731.28,
   "b": 756.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0243",
@@ -9487,7 +10473,8 @@
   "a": 866.64,
   "b": 875.04,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0244",
@@ -9497,7 +10484,8 @@
   "a": 893.28,
   "b": 901.92,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0245",
@@ -9507,7 +10495,8 @@
   "a": 908.64,
   "b": 917.28,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0246",
@@ -9517,7 +10506,8 @@
   "a": 951.84,
   "b": 965.28,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0247",
@@ -9527,7 +10517,8 @@
   "a": 876.96,
   "b": 905.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0248",
@@ -9537,7 +10528,8 @@
   "a": 989.04,
   "b": 1009.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0249",
@@ -9547,7 +10539,8 @@
   "a": 1854.96,
   "b": 1875.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0250",
@@ -9557,7 +10550,8 @@
   "a": 989.04,
   "b": 1009.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0251",
@@ -9567,7 +10561,8 @@
   "a": 1854.96,
   "b": 1875.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0252",
@@ -9577,7 +10572,8 @@
   "a": 731.28,
   "b": 756.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0253",
@@ -9587,7 +10583,8 @@
   "a": 876.96,
   "b": 905.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0254",
@@ -9597,7 +10594,8 @@
   "a": 2102.64,
   "b": 2111.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0255",
@@ -9607,7 +10605,8 @@
   "a": 876.96,
   "b": 905.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0256",
@@ -9617,7 +10616,8 @@
   "a": 2102.64,
   "b": 2111.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0257",
@@ -9627,7 +10627,8 @@
   "a": 522.72,
   "b": 545.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0258",
@@ -9637,7 +10638,9 @@
   "a": 556.8,
   "b": 579.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0259",
@@ -9647,7 +10650,8 @@
   "a": 590.88,
   "b": 601.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0260",
@@ -9657,7 +10661,8 @@
   "a": 731.28,
   "b": 749.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0261",
@@ -9667,7 +10672,8 @@
   "a": 789.12,
   "b": 858.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0262",
@@ -9677,7 +10683,8 @@
   "a": 863.04,
   "b": 921.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0263",
@@ -9687,7 +10694,8 @@
   "a": 926.88,
   "b": 937.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0264",
@@ -9697,7 +10705,8 @@
   "a": 949.68,
   "b": 960.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0265",
@@ -9707,7 +10716,8 @@
   "a": 972.24,
   "b": 1026.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0266",
@@ -9717,7 +10727,8 @@
   "a": 1054.56,
   "b": 1062.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0267",
@@ -9727,7 +10738,8 @@
   "a": 1074.24,
   "b": 1128.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0268",
@@ -9737,7 +10749,8 @@
   "a": 1156.8,
   "b": 1164.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0269",
@@ -9747,7 +10760,8 @@
   "a": 1169.04,
   "b": 1179.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0270",
@@ -9757,7 +10771,8 @@
   "a": 1207.92,
   "b": 1261.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0271",
@@ -9767,7 +10782,8 @@
   "a": 1266.96,
   "b": 1278.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0272",
@@ -9777,7 +10793,8 @@
   "a": 1474.08,
   "b": 1519.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0273",
@@ -9787,7 +10804,8 @@
   "a": 1613.04,
   "b": 1745.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0274",
@@ -9797,7 +10815,8 @@
   "a": 1774.08,
   "b": 1796.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0275",
@@ -9807,7 +10826,8 @@
   "a": 1825.2,
   "b": 1950.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0276",
@@ -9817,7 +10837,8 @@
   "a": 1978.32,
   "b": 2000.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0277",
@@ -9827,7 +10848,8 @@
   "a": 2029.2,
   "b": 2094.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0278",
@@ -9837,7 +10859,8 @@
   "a": 2111.76,
   "b": 2123.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0279",
@@ -9847,7 +10870,8 @@
   "a": 522.72,
   "b": 545.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0280",
@@ -9857,7 +10881,9 @@
   "a": 556.8,
   "b": 579.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0281",
@@ -9867,7 +10893,8 @@
   "a": 590.88,
   "b": 601.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0282",
@@ -9877,7 +10904,8 @@
   "a": 731.28,
   "b": 749.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0283",
@@ -9887,7 +10915,8 @@
   "a": 789.12,
   "b": 858.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0284",
@@ -9897,7 +10926,8 @@
   "a": 863.04,
   "b": 921.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0285",
@@ -9907,7 +10937,8 @@
   "a": 926.88,
   "b": 937.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0286",
@@ -9917,7 +10948,8 @@
   "a": 949.68,
   "b": 960.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0287",
@@ -9927,7 +10959,8 @@
   "a": 972.24,
   "b": 1026.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0288",
@@ -9937,7 +10970,8 @@
   "a": 1054.56,
   "b": 1062.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0289",
@@ -9947,7 +10981,8 @@
   "a": 1074.24,
   "b": 1128.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0290",
@@ -9957,7 +10992,8 @@
   "a": 1156.8,
   "b": 1164.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0291",
@@ -9967,7 +11003,8 @@
   "a": 1169.04,
   "b": 1179.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0292",
@@ -9977,7 +11014,8 @@
   "a": 1207.92,
   "b": 1261.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0293",
@@ -9987,7 +11025,8 @@
   "a": 1266.96,
   "b": 1278.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0294",
@@ -9997,7 +11036,8 @@
   "a": 1474.08,
   "b": 1519.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0295",
@@ -10007,7 +11047,8 @@
   "a": 1613.04,
   "b": 1745.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0296",
@@ -10017,7 +11058,8 @@
   "a": 1774.08,
   "b": 1796.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0297",
@@ -10027,7 +11069,8 @@
   "a": 1825.2,
   "b": 1950.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0298",
@@ -10037,7 +11080,8 @@
   "a": 1978.32,
   "b": 2000.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0299",
@@ -10047,7 +11091,8 @@
   "a": 2029.2,
   "b": 2094.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0300",
@@ -10057,7 +11102,8 @@
   "a": 2111.76,
   "b": 2123.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0301",
@@ -10067,7 +11113,8 @@
   "a": 1335.12,
   "b": 1349.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0302",
@@ -10077,7 +11124,8 @@
   "a": 1360.8,
   "b": 1383.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0303",
@@ -10087,7 +11135,8 @@
   "a": 1394.88,
   "b": 1417.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0304",
@@ -10097,7 +11146,8 @@
   "a": 1463.04,
   "b": 1474.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0305",
@@ -10107,7 +11157,8 @@
   "a": 1335.12,
   "b": 1387.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0306",
@@ -10117,7 +11168,8 @@
   "a": 1393.2,
   "b": 1421.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0307",
@@ -10127,7 +11179,8 @@
   "a": 1462.56,
   "b": 1474.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0308",
@@ -10137,7 +11190,8 @@
   "a": 1335.12,
   "b": 1387.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0309",
@@ -10147,7 +11201,8 @@
   "a": 1393.2,
   "b": 1421.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0310",
@@ -10157,7 +11212,8 @@
   "a": 1462.56,
   "b": 1474.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0311",
@@ -10167,7 +11223,8 @@
   "a": 660.48,
   "b": 681.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0312",
@@ -10177,7 +11234,8 @@
   "a": 726.96,
   "b": 749.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0313",
@@ -10187,7 +11245,8 @@
   "a": 863.04,
   "b": 880.08,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0314",
@@ -10197,7 +11256,8 @@
   "a": 1249.44,
   "b": 1261.44,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0315",
@@ -10207,7 +11267,8 @@
   "a": 1266.96,
   "b": 1281.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0316",
@@ -10217,7 +11278,8 @@
   "a": 1474.08,
   "b": 1485.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0317",
@@ -10227,7 +11289,8 @@
   "a": 1565.04,
   "b": 1576.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0318",
@@ -10237,7 +11300,8 @@
   "a": 1604.4,
   "b": 1613.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0319",
@@ -10247,7 +11311,8 @@
   "a": 1675.2,
   "b": 1686.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0320",
@@ -10257,7 +11322,8 @@
   "a": 1879.2,
   "b": 1890.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0321",
@@ -10267,7 +11333,8 @@
   "a": 2083.44,
   "b": 2094.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0322",
@@ -10277,7 +11344,8 @@
   "a": 1335.12,
   "b": 1349.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0323",
@@ -10287,7 +11355,8 @@
   "a": 1360.8,
   "b": 1383.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0324",
@@ -10297,7 +11366,8 @@
   "a": 1394.88,
   "b": 1417.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0325",
@@ -10307,7 +11377,8 @@
   "a": 1463.04,
   "b": 1474.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0326",
@@ -10317,7 +11388,8 @@
   "a": 1335.12,
   "b": 1349.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0327",
@@ -10327,7 +11399,8 @@
   "a": 1360.8,
   "b": 1383.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0328",
@@ -10337,7 +11410,8 @@
   "a": 1394.88,
   "b": 1417.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0329",
@@ -10347,7 +11421,8 @@
   "a": 1463.04,
   "b": 1474.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0330",
@@ -10357,7 +11432,8 @@
   "a": 1393.2,
   "b": 1418.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0331",
@@ -10367,7 +11443,8 @@
   "a": 1062.96,
   "b": 1071.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0332",
@@ -10377,7 +11454,8 @@
   "a": 1267.2,
   "b": 1294.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0333",
@@ -10387,7 +11465,8 @@
   "a": 1561.92,
   "b": 1576.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0334",
@@ -10397,7 +11476,8 @@
   "a": 1604.4,
   "b": 1613.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0335",
@@ -10407,7 +11487,8 @@
   "a": 1272.72,
   "b": 1294.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0336",
@@ -10417,7 +11498,8 @@
   "a": 1252.08,
   "b": 1261.44,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0337",
@@ -10427,7 +11509,8 @@
   "a": 706.08,
   "b": 756.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0338",
@@ -10437,7 +11520,8 @@
   "a": 1267.2,
   "b": 1294.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0339",
@@ -10447,7 +11531,8 @@
   "a": 1308.96,
   "b": 1323.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0340",
@@ -10457,7 +11542,8 @@
   "a": 706.08,
   "b": 756.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0341",
@@ -10467,7 +11553,8 @@
   "a": 1267.2,
   "b": 1294.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0342",
@@ -10477,7 +11564,8 @@
   "a": 1308.96,
   "b": 1323.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0343",
@@ -10487,7 +11575,8 @@
   "a": 1071.6,
   "b": 1081.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0344",
@@ -10497,7 +11586,8 @@
   "a": 1667.52,
   "b": 1678.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0345",
@@ -10507,7 +11597,8 @@
   "a": 1683.84,
   "b": 1694.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0346",
@@ -10517,7 +11608,8 @@
   "a": 1870.8,
   "b": 1879.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0347",
@@ -10527,7 +11619,8 @@
   "a": 1884.96,
   "b": 1898.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0348",
@@ -10537,7 +11630,8 @@
   "a": 804.96,
   "b": 861.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0349",
@@ -10547,7 +11641,8 @@
   "a": 2074.08,
   "b": 2088.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0350",
@@ -10557,7 +11652,8 @@
   "a": 1393.2,
   "b": 1419.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0351",
@@ -10567,7 +11663,8 @@
   "a": 1335.12,
   "b": 1387.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0352",
@@ -10577,7 +11674,8 @@
   "a": 972.24,
   "b": 981.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0353",
@@ -10587,7 +11685,8 @@
   "a": 852.96,
   "b": 861.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0354",
@@ -10597,7 +11696,8 @@
   "a": 852.96,
   "b": 861.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0355",
@@ -10607,7 +11707,8 @@
   "a": 851.28,
   "b": 861.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0356",
@@ -10617,7 +11718,8 @@
   "a": 1695.84,
   "b": 1706.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0357",
@@ -10627,7 +11729,8 @@
   "a": 1899.84,
   "b": 1909.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0358",
@@ -10637,7 +11740,8 @@
   "a": 2037.36,
   "b": 2049.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0359",
@@ -10647,7 +11751,8 @@
   "a": 1695.84,
   "b": 1706.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0360",
@@ -10657,7 +11762,8 @@
   "a": 2037.36,
   "b": 2049.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0361",
@@ -10667,7 +11773,8 @@
   "a": 1695.84,
   "b": 1706.88,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0362",
@@ -10677,7 +11784,8 @@
   "a": 1899.84,
   "b": 1909.68,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0363",
@@ -10687,7 +11795,8 @@
   "a": 2037.36,
   "b": 2049.12,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0364",
@@ -10697,7 +11806,8 @@
   "a": 876.72,
   "b": 888.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0365",
@@ -10707,7 +11817,8 @@
   "a": 979.44,
   "b": 1024.8,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0366",
@@ -10717,7 +11828,8 @@
   "a": 1078.56,
   "b": 1123.92,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0367",
@@ -10727,7 +11839,8 @@
   "a": 1210.32,
   "b": 1255.68,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0368",
@@ -10737,7 +11850,8 @@
   "a": 1479.6,
   "b": 1518.96,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0369",
@@ -10747,7 +11861,8 @@
   "a": 1693.68,
   "b": 1739.04,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0370",
@@ -10757,7 +11872,8 @@
   "a": 1826.88,
   "b": 1872.24,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0371",
@@ -10767,7 +11883,8 @@
   "a": 1897.68,
   "b": 1943.04,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0372",
@@ -10777,7 +11894,8 @@
   "a": 2030.88,
   "b": 2076.24,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0373",
@@ -10787,7 +11905,8 @@
   "a": 1479.6,
   "b": 1495.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0374",
@@ -10797,7 +11916,8 @@
   "a": 874.56,
   "b": 919.92,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0375",
@@ -10807,7 +11927,8 @@
   "a": 1479.6,
   "b": 1495.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0376",
@@ -10817,7 +11938,8 @@
   "a": 1683.84,
   "b": 1693.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0377",
@@ -10827,7 +11949,8 @@
   "a": 1884.96,
   "b": 1897.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0378",
@@ -10837,7 +11960,8 @@
   "a": 2076.96,
   "b": 2088.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0379",
@@ -10847,7 +11971,8 @@
   "a": 2106.0,
   "b": 2123.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0380",
@@ -10857,7 +11982,8 @@
   "a": 1479.6,
   "b": 1495.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0381",
@@ -10867,7 +11993,8 @@
   "a": 1884.96,
   "b": 1897.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0382",
@@ -10877,7 +12004,8 @@
   "a": 2076.96,
   "b": 2088.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0383",
@@ -10887,7 +12015,8 @@
   "a": 2106.0,
   "b": 2123.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0384",
@@ -10897,7 +12026,8 @@
   "a": 1479.6,
   "b": 1495.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0385",
@@ -10907,7 +12037,8 @@
   "a": 1615.92,
   "b": 1661.28,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0386",
@@ -10917,7 +12048,8 @@
   "a": 808.08,
   "b": 853.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0387",
@@ -10927,7 +12059,8 @@
   "a": 814.56,
   "b": 828.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0388",
@@ -10937,7 +12070,8 @@
   "a": 837.12,
   "b": 851.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0389",
@@ -10947,7 +12081,8 @@
   "a": 814.56,
   "b": 828.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0390",
@@ -10957,7 +12092,8 @@
   "a": 837.12,
   "b": 851.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0391",
@@ -10967,7 +12103,8 @@
   "a": 1662.0,
   "b": 1678.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0392",
@@ -10977,7 +12114,8 @@
   "a": 1662.0,
   "b": 1678.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0393",
@@ -10987,7 +12125,8 @@
   "a": 808.08,
   "b": 853.44,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0394",
@@ -10997,7 +12136,8 @@
   "a": 601.44,
   "b": 700.56,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0395",
@@ -11007,7 +12147,8 @@
   "a": 706.08,
   "b": 723.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0396",
@@ -11017,7 +12158,8 @@
   "a": 749.04,
   "b": 771.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0397",
@@ -11027,7 +12169,8 @@
   "a": 706.08,
   "b": 723.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0398",
@@ -11037,7 +12180,8 @@
   "a": 749.04,
   "b": 771.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0399",
@@ -11047,7 +12191,8 @@
   "a": 1393.2,
   "b": 1474.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0400",
@@ -11057,7 +12202,8 @@
   "a": 1393.2,
   "b": 1474.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0401",
@@ -11067,7 +12213,8 @@
   "a": 1335.12,
   "b": 1387.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0402",
@@ -11077,7 +12224,8 @@
   "a": 1393.2,
   "b": 1431.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0403",
@@ -11087,7 +12235,8 @@
   "a": 1435.68,
   "b": 1474.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0404",
@@ -11097,7 +12246,8 @@
   "a": 1393.2,
   "b": 1431.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0405",
@@ -11107,7 +12257,8 @@
   "a": 1435.68,
   "b": 1474.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0406",
@@ -11117,7 +12268,8 @@
   "a": 552.72,
   "b": 564.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0407",
@@ -11127,7 +12279,8 @@
   "a": 756.96,
   "b": 768.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0408",
@@ -11137,7 +12290,8 @@
   "a": 960.96,
   "b": 972.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0409",
@@ -11147,7 +12301,8 @@
   "a": 1062.96,
   "b": 1074.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0410",
@@ -11157,7 +12312,8 @@
   "a": 1266.96,
   "b": 1278.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0411",
@@ -11167,7 +12323,8 @@
   "a": 1474.08,
   "b": 1485.36,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0412",
@@ -11177,7 +12334,8 @@
   "a": 1675.2,
   "b": 1686.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0413",
@@ -11187,7 +12345,8 @@
   "a": 1879.2,
   "b": 1890.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0414",
@@ -11197,7 +12356,8 @@
   "a": 2083.44,
   "b": 2094.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0415",
@@ -11207,7 +12367,8 @@
   "a": 564.0,
   "b": 595.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0416",
@@ -11217,7 +12378,8 @@
   "a": 564.0,
   "b": 595.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0417",
@@ -11227,7 +12389,9 @@
   "a": 504.24,
   "b": 581.04,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0418",
@@ -11237,7 +12401,9 @@
   "a": 590.64,
   "b": 671.76,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0419",
@@ -11247,7 +12413,9 @@
   "a": 694.56,
   "b": 756.96,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0420",
@@ -11257,7 +12425,9 @@
   "a": 971.76,
   "b": 1028.88,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0421",
@@ -11267,7 +12437,8 @@
   "a": 1051.68,
   "b": 1067.04,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0422",
@@ -11277,7 +12448,8 @@
   "a": 1070.4,
   "b": 1085.76,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0423",
@@ -11287,7 +12459,9 @@
   "a": 1108.32,
   "b": 1164.96,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0424",
@@ -11297,7 +12471,8 @@
   "a": 1168.32,
   "b": 1176.48,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0425",
@@ -11307,7 +12482,9 @@
   "a": 1199.04,
   "b": 1256.4,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0426",
@@ -11317,7 +12494,9 @@
   "a": 1485.36,
   "b": 1524.96,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0427",
@@ -11327,7 +12506,9 @@
   "a": 1547.76,
   "b": 1556.16,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0428",
@@ -11337,7 +12518,8 @@
   "a": 1561.92,
   "b": 1573.2,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0429",
@@ -11347,7 +12529,9 @@
   "a": 1612.8,
   "b": 1679.28,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0430",
@@ -11357,7 +12541,9 @@
   "a": 1682.64,
   "b": 1748.88,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0431",
@@ -11367,7 +12553,8 @@
   "a": 1771.68,
   "b": 1781.28,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0432",
@@ -11377,7 +12564,8 @@
   "a": 1784.64,
   "b": 1794.24,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0433",
@@ -11387,7 +12575,9 @@
   "a": 1817.04,
   "b": 1879.92,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0434",
@@ -11397,7 +12587,8 @@
   "a": 2109.12,
   "b": 2123.76,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0435",
@@ -11407,7 +12598,9 @@
   "a": 511.68,
   "b": 581.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0436",
@@ -11417,7 +12610,9 @@
   "a": 592.32,
   "b": 671.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0437",
@@ -11427,7 +12622,8 @@
   "a": 694.56,
   "b": 739.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0438",
@@ -11437,7 +12633,9 @@
   "a": 983.52,
   "b": 1028.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0439",
@@ -11447,7 +12645,9 @@
   "a": 1108.32,
   "b": 1153.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0440",
@@ -11457,7 +12657,9 @@
   "a": 1199.04,
   "b": 1244.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0441",
@@ -11467,7 +12669,9 @@
   "a": 1496.64,
   "b": 1524.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0442",
@@ -11477,7 +12681,9 @@
   "a": 1612.8,
   "b": 1663.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0443",
@@ -11487,7 +12693,9 @@
   "a": 1698.0,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0444",
@@ -11497,7 +12705,9 @@
   "a": 1817.04,
   "b": 1879.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0445",
@@ -11507,7 +12717,8 @@
   "a": 552.72,
   "b": 564.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0446",
@@ -11517,7 +12728,9 @@
   "a": 595.92,
   "b": 671.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0447",
@@ -11527,7 +12740,9 @@
   "a": 694.56,
   "b": 768.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0448",
@@ -11537,7 +12752,8 @@
   "a": 960.96,
   "b": 1028.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0449",
@@ -11547,7 +12763,8 @@
   "a": 1051.68,
   "b": 1085.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0450",
@@ -11557,7 +12774,9 @@
   "a": 1108.32,
   "b": 1176.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0451",
@@ -11567,7 +12786,8 @@
   "a": 1199.04,
   "b": 1261.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0452",
@@ -11577,7 +12797,8 @@
   "a": 1266.96,
   "b": 1278.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0453",
@@ -11587,7 +12808,8 @@
   "a": 1474.08,
   "b": 1524.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0454",
@@ -11597,7 +12819,8 @@
   "a": 1547.76,
   "b": 1556.16,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0455",
@@ -11607,7 +12830,8 @@
   "a": 1561.92,
   "b": 1584.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0456",
@@ -11617,7 +12841,8 @@
   "a": 1612.8,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0457",
@@ -11627,7 +12852,8 @@
   "a": 1771.68,
   "b": 1794.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0458",
@@ -11637,7 +12863,8 @@
   "a": 1817.04,
   "b": 1890.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0459",
@@ -11647,7 +12874,8 @@
   "a": 2083.44,
   "b": 2094.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0460",
@@ -11657,7 +12885,8 @@
   "a": 2111.76,
   "b": 2123.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0461",
@@ -11667,7 +12896,8 @@
   "a": 626.4,
   "b": 671.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0462",
@@ -11677,7 +12907,8 @@
   "a": 694.56,
   "b": 739.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0463",
@@ -11687,7 +12918,8 @@
   "a": 983.52,
   "b": 1028.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0464",
@@ -11697,7 +12929,8 @@
   "a": 1108.32,
   "b": 1153.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0465",
@@ -11707,7 +12940,8 @@
   "a": 1199.04,
   "b": 1244.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0466",
@@ -11717,7 +12951,8 @@
   "a": 1335.12,
   "b": 1350.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0467",
@@ -11727,7 +12962,8 @@
   "a": 1360.8,
   "b": 1384.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0468",
@@ -11737,7 +12973,8 @@
   "a": 1496.64,
   "b": 1524.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0469",
@@ -11747,7 +12984,8 @@
   "a": 1612.8,
   "b": 1663.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0470",
@@ -11757,7 +12995,8 @@
   "a": 1698.0,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0471",
@@ -11767,7 +13006,8 @@
   "a": 1817.04,
   "b": 1867.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0472",
@@ -11777,7 +13017,8 @@
   "a": 2111.76,
   "b": 2123.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0473",
@@ -11787,7 +13028,8 @@
   "a": 626.4,
   "b": 671.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0474",
@@ -11797,7 +13039,8 @@
   "a": 694.56,
   "b": 739.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0475",
@@ -11807,7 +13050,8 @@
   "a": 983.52,
   "b": 1028.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0476",
@@ -11817,7 +13061,8 @@
   "a": 1108.32,
   "b": 1153.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0477",
@@ -11827,7 +13072,8 @@
   "a": 1199.04,
   "b": 1244.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0478",
@@ -11837,7 +13083,8 @@
   "a": 1335.12,
   "b": 1350.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0479",
@@ -11847,7 +13094,8 @@
   "a": 1360.8,
   "b": 1384.8,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0480",
@@ -11857,7 +13105,8 @@
   "a": 1496.64,
   "b": 1524.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0481",
@@ -11867,7 +13116,8 @@
   "a": 1612.8,
   "b": 1663.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0482",
@@ -11877,7 +13127,8 @@
   "a": 1698.0,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0483",
@@ -11887,7 +13138,8 @@
   "a": 1817.04,
   "b": 1867.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0484",
@@ -11897,7 +13149,8 @@
   "a": 2111.76,
   "b": 2123.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0485",
@@ -11907,7 +13160,8 @@
   "a": 626.4,
   "b": 671.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0486",
@@ -11917,7 +13171,8 @@
   "a": 694.56,
   "b": 739.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0487",
@@ -11927,7 +13182,8 @@
   "a": 983.52,
   "b": 1028.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0488",
@@ -11937,7 +13193,8 @@
   "a": 1108.32,
   "b": 1153.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0489",
@@ -11947,7 +13204,8 @@
   "a": 1199.04,
   "b": 1244.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0490",
@@ -11957,7 +13215,8 @@
   "a": 1496.64,
   "b": 1524.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0491",
@@ -11967,7 +13226,8 @@
   "a": 1612.8,
   "b": 1663.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0492",
@@ -11977,7 +13237,8 @@
   "a": 1698.0,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0493",
@@ -11987,7 +13248,8 @@
   "a": 1817.04,
   "b": 1867.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0494",
@@ -11997,7 +13259,8 @@
   "a": 2111.76,
   "b": 2123.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0495",
@@ -12007,7 +13270,8 @@
   "a": 626.4,
   "b": 671.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0496",
@@ -12017,7 +13281,8 @@
   "a": 694.56,
   "b": 739.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0497",
@@ -12027,7 +13292,8 @@
   "a": 983.52,
   "b": 1028.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0498",
@@ -12037,7 +13303,8 @@
   "a": 1108.32,
   "b": 1153.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0499",
@@ -12047,7 +13314,8 @@
   "a": 1199.04,
   "b": 1244.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0500",
@@ -12057,7 +13325,8 @@
   "a": 1496.64,
   "b": 1524.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0501",
@@ -12067,7 +13336,8 @@
   "a": 1612.8,
   "b": 1663.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0502",
@@ -12077,7 +13347,8 @@
   "a": 1698.0,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0503",
@@ -12087,7 +13358,8 @@
   "a": 1817.04,
   "b": 1867.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0504",
@@ -12097,7 +13369,8 @@
   "a": 2111.76,
   "b": 2123.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0505",
@@ -12107,7 +13380,8 @@
   "a": 1335.12,
   "b": 1387.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0506",
@@ -12117,7 +13391,8 @@
   "a": 1335.12,
   "b": 1387.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0507",
@@ -12127,7 +13402,8 @@
   "a": 539.28,
   "b": 547.68,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0508",
@@ -12137,7 +13413,8 @@
   "a": 552.72,
   "b": 564.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0509",
@@ -12147,7 +13424,8 @@
   "a": 595.92,
   "b": 671.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0510",
@@ -12157,7 +13435,9 @@
   "a": 694.56,
   "b": 757.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0511",
@@ -12167,7 +13447,9 @@
   "a": 971.76,
   "b": 1028.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0512",
@@ -12177,7 +13459,8 @@
   "a": 1051.68,
   "b": 1067.04,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0513",
@@ -12187,7 +13470,8 @@
   "a": 1070.4,
   "b": 1085.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0514",
@@ -12197,7 +13481,9 @@
   "a": 1108.32,
   "b": 1164.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0515",
@@ -12207,7 +13493,8 @@
   "a": 1168.32,
   "b": 1176.48,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0516",
@@ -12217,7 +13504,9 @@
   "a": 1199.04,
   "b": 1256.4,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0517",
@@ -12227,7 +13516,9 @@
   "a": 1484.64,
   "b": 1524.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0518",
@@ -12237,7 +13528,8 @@
   "a": 1547.76,
   "b": 1573.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0519",
@@ -12247,7 +13539,9 @@
   "a": 1612.8,
   "b": 1679.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0520",
@@ -12257,7 +13551,9 @@
   "a": 1682.64,
   "b": 1748.88,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0521",
@@ -12267,7 +13563,8 @@
   "a": 1771.68,
   "b": 1781.28,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0522",
@@ -12277,7 +13574,8 @@
   "a": 1784.64,
   "b": 1794.24,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0523",
@@ -12287,7 +13585,9 @@
   "a": 1817.04,
   "b": 1879.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0524",
@@ -12297,7 +13597,8 @@
   "a": 2100.48,
   "b": 2123.76,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0525",
@@ -12307,7 +13608,8 @@
   "a": 768.24,
   "b": 779.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0526",
@@ -12317,7 +13619,8 @@
   "a": 847.68,
   "b": 861.84,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0527",
@@ -12327,7 +13630,8 @@
   "a": 867.36,
   "b": 881.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0528",
@@ -12337,7 +13641,8 @@
   "a": 949.68,
   "b": 960.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0529",
@@ -12347,7 +13652,8 @@
   "a": 1267.2,
   "b": 1387.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0530",
@@ -12357,7 +13663,8 @@
   "a": 1393.2,
   "b": 1474.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0531",
@@ -12367,7 +13674,8 @@
   "a": 1890.72,
   "b": 1902.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0532",
@@ -12377,7 +13685,8 @@
   "a": 1969.92,
   "b": 1984.08,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0533",
@@ -12387,7 +13696,8 @@
   "a": 1989.84,
   "b": 2004.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0534",
@@ -12397,7 +13707,8 @@
   "a": 2072.16,
   "b": 2083.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0535",
@@ -12407,7 +13718,8 @@
   "a": 768.24,
   "b": 779.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0536",
@@ -12417,7 +13729,8 @@
   "a": 822.0,
   "b": 841.92,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0537",
@@ -12427,7 +13740,9 @@
   "a": 847.68,
   "b": 861.84,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": "фасад",
+  "src_type": "manual_review"
  },
  {
   "id": "H0538",
@@ -12437,7 +13752,8 @@
   "a": 867.36,
   "b": 881.52,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0539",
@@ -12447,7 +13763,8 @@
   "a": 887.28,
   "b": 909.12,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0540",
@@ -12457,7 +13774,8 @@
   "a": 949.68,
   "b": 960.96,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0541",
@@ -12467,7 +13785,8 @@
   "a": 1267.2,
   "b": 1387.44,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0542",
@@ -12477,7 +13796,8 @@
   "a": 1393.2,
   "b": 1474.08,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0543",
@@ -12487,7 +13807,8 @@
   "a": 1890.72,
   "b": 1902.0,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0544",
@@ -12497,7 +13818,8 @@
   "a": 1907.76,
   "b": 1928.64,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0545",
@@ -12507,7 +13829,8 @@
   "a": 1969.92,
   "b": 1984.08,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0546",
@@ -12517,7 +13840,8 @@
   "a": 1989.84,
   "b": 2004.0,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0547",
@@ -12527,7 +13851,8 @@
   "a": 2053.2,
   "b": 2066.4,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0548",
@@ -12537,7 +13862,8 @@
   "a": 2072.16,
   "b": 2083.44,
   "kind": "vent",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0549",
@@ -12547,7 +13873,8 @@
   "a": 822.0,
   "b": 841.92,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0550",
@@ -12557,7 +13884,8 @@
   "a": 887.28,
   "b": 909.12,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0551",
@@ -12567,7 +13895,8 @@
   "a": 1267.2,
   "b": 1387.44,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0552",
@@ -12577,7 +13906,8 @@
   "a": 1408.08,
   "b": 1459.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0553",
@@ -12587,7 +13917,8 @@
   "a": 1907.76,
   "b": 1928.64,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0554",
@@ -12597,7 +13928,8 @@
   "a": 762.48,
   "b": 779.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0555",
@@ -12607,7 +13939,8 @@
   "a": 847.68,
   "b": 881.52,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0556",
@@ -12617,7 +13950,8 @@
   "a": 949.68,
   "b": 966.72,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0557",
@@ -12627,7 +13961,8 @@
   "a": 1261.44,
   "b": 1479.6,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0558",
@@ -12637,7 +13972,8 @@
   "a": 1884.96,
   "b": 1902.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0559",
@@ -12647,7 +13983,8 @@
   "a": 1969.92,
   "b": 2004.0,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0560",
@@ -12657,7 +13994,8 @@
   "a": 2072.16,
   "b": 2088.96,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0561",
@@ -12667,7 +14005,8 @@
   "a": 1408.08,
   "b": 1459.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  },
  {
   "id": "H0562",
@@ -12677,6 +14016,7 @@
   "a": 1408.08,
   "b": 1459.2,
   "kind": "wall",
-  "src": "auto"
+  "src": "auto",
+  "type": null
  }
 ]

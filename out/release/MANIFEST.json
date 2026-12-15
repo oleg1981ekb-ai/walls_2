@@ -6,22 +6,23 @@
   "config_hash": "a6a57a4d9181cea15637a5bc2624a7f7f5e10d5c220f8d470aecf51586198459",
   "code_version": "1.0-mvp",
   "locks": {
-    "stage_1": "6ce24123e522c84a1be207b03ca4221419e3c893b07fbee8a3c44788eca09b6b"
+    "stage_1": "098b56c4f78adedc6975323772749dfbabb4743af04050cbafda1561fda6fbb6"
   },
   "artifacts": {
-    "rooms_count.xlsx": "9a07acc53e2dc7284affe13a0eca4b6e3d0b0da1151d5a907499b1c726d27deb",
-    "plan_numbered.png": "81d9187bb58701c4545c6c08d864e56632c400cd1763ccbee2123ddd50bd5ffa",
-    "rooms_final.json": "852741e4338afc1e71e26320787d698b877643a12e0751301b3757aef6a558c7",
+    "rooms_count.xlsx": "e764506c5d7ff1180118d38bbb2ff3ff3c00f6e9e31ab028148be3a87ea243d9",
+    "plan_numbered.png": "555fc115801aa60f0443c0e9db9ec25b910d87cd32d9a9ebc067d3af4190b84b",
+    "rooms_final.json": "dcbf28498ff1267367a032cee9024b26def4303ca2e51c184401a1441d0b89ca",
     "openings.json": "252492a57d1fd09fd49d585bcc47928bd56b34e8a315314c21db9b626fb01a54",
-    "rooms_contours.json": "822d73802de3e678b60d7124ae61354e5afd60caf3ace90698685a631e66be51",
-    "rooms_typed.json": "6af86159f566b7e5ad9dc699eccb357227dfd95ed21c4120be0170dd8b909eb3"
+    "rooms_contours.json": "362b50e0db3aea5bf11c035bd16107ca0472085e4e2ebad0f98f34c07dd64386",
+    "rooms_typed.json": "7ec1cb6249797a5d80db549fddea73bfdb742a3545fc50b64e4df9bfbf12d08f"
   },
   "counts": {
-    "total": 76,
+    "total": 92,
     "by_type": {
       "Коридор": 2,
       "Гостиничный номер": 25,
       "Прихожая": 13,
+      "Вентканал": 16,
       "Санузел": 18,
       "не определён": 16,
       "Лестница": 2
@@ -34,5 +35,5 @@
     "Шахты=0: vents kind=vent not in rooms_final",
     "Лестница 58.76 м²: contour merged with surrounding corridors"
   ],
-  "signature": "32cf6cc06aaa2153aa4e027132e7955eed6fc4560ea95a2aee712edf534dc83a"
+  "signature": "50dce86b92a0b3ceb54e7fe86c3919dabeb49914b0a55c27fc4fcd8aa391b0b8"
 }

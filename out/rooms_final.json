@@ -1701,6 +1701,328 @@
   "no": 15
  },
  {
+  "id": "V007",
+  "region": -1,
+  "area_m2": 0.46,
+  "bbox": [
+   814.8,
+   372.0,
+   856.6,
+   380.9
+  ],
+  "pole": [
+   835.7,
+   376.4
+  ],
+  "polygon": [
+   [
+    814.8,
+    372.0
+   ],
+   [
+    856.6,
+    372.0
+   ],
+   [
+    856.6,
+    380.9
+   ],
+   [
+    814.8,
+    380.9
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R025",
+  "grid_id": "G-05",
+  "grid_matched_room_id": "R025",
+  "why": [
+   "grid 3V×2H, 6 intersections",
+   "matched R025"
+  ],
+  "verified": false,
+  "no": 16
+ },
+ {
+  "id": "V008",
+  "region": -1,
+  "area_m2": 0.43,
+  "bbox": [
+   842.4,
+   372.0,
+   889.4,
+   379.4
+  ],
+  "pole": [
+   865.9,
+   375.7
+  ],
+  "polygon": [
+   [
+    842.4,
+    372.0
+   ],
+   [
+    889.4,
+    372.0
+   ],
+   [
+    889.4,
+    379.4
+   ],
+   [
+    842.4,
+    379.4
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R026",
+  "grid_id": "G-19",
+  "grid_matched_room_id": "R008",
+  "why": [
+   "grid 2V×2H, 4 intersections",
+   "matched R026"
+  ],
+  "verified": false,
+  "no": 17
+ },
+ {
+  "id": "V009",
+  "region": -1,
+  "area_m2": 0.47,
+  "bbox": [
+   1016.9,
+   370.6,
+   1053.8,
+   380.9
+  ],
+  "pole": [
+   1035.3,
+   375.8
+  ],
+  "polygon": [
+   [
+    1016.9,
+    370.6
+   ],
+   [
+    1053.8,
+    370.6
+   ],
+   [
+    1053.8,
+    380.9
+   ],
+   [
+    1016.9,
+    380.9
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R027",
+  "grid_id": "G-06",
+  "grid_matched_room_id": "R027",
+  "why": [
+   "grid 3V×2H, 6 intersections",
+   "matched R027"
+  ],
+  "verified": false,
+  "no": 18
+ },
+ {
+  "id": "V010",
+  "region": -1,
+  "area_m2": 0.53,
+  "bbox": [
+   1039.7,
+   372.0,
+   1097.8,
+   379.4
+  ],
+  "pole": [
+   1068.8,
+   375.7
+  ],
+  "polygon": [
+   [
+    1039.7,
+    372.0
+   ],
+   [
+    1097.8,
+    372.0
+   ],
+   [
+    1097.8,
+    379.4
+   ],
+   [
+    1039.7,
+    379.4
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R028",
+  "grid_id": "G-22",
+  "grid_matched_room_id": "R027",
+  "why": [
+   "grid 2V×2H, 4 intersections",
+   "matched R028"
+  ],
+  "verified": false,
+  "no": 19
+ },
+ {
+  "id": "V005",
+  "region": -1,
+  "area_m2": 0.49,
+  "bbox": [
+   1287.4,
+   370.6,
+   1325.5,
+   380.9
+  ],
+  "pole": [
+   1306.5,
+   375.8
+  ],
+  "polygon": [
+   [
+    1287.4,
+    370.6
+   ],
+   [
+    1325.5,
+    370.6
+   ],
+   [
+    1325.5,
+    380.9
+   ],
+   [
+    1287.4,
+    380.9
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R021",
+  "grid_id": "G-27",
+  "grid_matched_room_id": "R018",
+  "why": [
+   "grid 2V×2H, 4 intersections",
+   "matched R021"
+  ],
+  "verified": false,
+  "no": 20
+ },
+ {
+  "id": "V003",
+  "region": -1,
+  "area_m2": 0.34,
+  "bbox": [
+   1491.1,
+   372.0,
+   1528.1,
+   379.4
+  ],
+  "pole": [
+   1509.6,
+   375.7
+  ],
+  "polygon": [
+   [
+    1491.1,
+    372.0
+   ],
+   [
+    1528.1,
+    372.0
+   ],
+   [
+    1528.1,
+    379.4
+   ],
+   [
+    1491.1,
+    379.4
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R019",
+  "grid_id": "G-28",
+  "grid_matched_room_id": "R013",
+  "why": [
+   "grid 2V×2H, 4 intersections",
+   "matched R019"
+  ],
+  "verified": false,
+  "no": 21
+ },
+ {
+  "id": "V006",
+  "region": -1,
+  "area_m2": 0.24,
+  "bbox": [
+   1513.9,
+   370.6,
+   1532.9,
+   380.9
+  ],
+  "pole": [
+   1523.4,
+   375.8
+  ],
+  "polygon": [
+   [
+    1513.9,
+    370.6
+   ],
+   [
+    1532.9,
+    370.6
+   ],
+   [
+    1532.9,
+    380.9
+   ],
+   [
+    1513.9,
+    380.9
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R022",
+  "grid_id": "G-29",
+  "grid_matched_room_id": "R019",
+  "why": [
+   "grid 2V×2H, 4 intersections",
+   "matched R022"
+  ],
+  "verified": false,
+  "no": 22
+ },
+ {
   "id": "R017",
   "region": 38,
   "area_m2": 1.75,
@@ -1765,7 +2087,53 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 16
+  "no": 23
+ },
+ {
+  "id": "V001",
+  "region": -1,
+  "area_m2": 2.84,
+  "bbox": [
+   576.2,
+   372.0,
+   613.7,
+   433.2
+  ],
+  "pole": [
+   595.0,
+   402.6
+  ],
+  "polygon": [
+   [
+    576.2,
+    372.0
+   ],
+   [
+    613.7,
+    372.0
+   ],
+   [
+    613.7,
+    433.2
+   ],
+   [
+    576.2,
+    433.2
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R017",
+  "grid_id": "G-17",
+  "grid_matched_room_id": "R001",
+  "why": [
+   "grid 2V×3H, 4 intersections",
+   "matched R017"
+  ],
+  "verified": false,
+  "no": 24
  },
  {
   "id": "R025",
@@ -1816,7 +2184,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 17
+  "no": 25
  },
  {
   "id": "R040",
@@ -1895,7 +2263,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 18
+  "no": 26
  },
  {
   "id": "R026",
@@ -1946,7 +2314,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 19
+  "no": 27
  },
  {
   "id": "R034",
@@ -2013,7 +2381,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 20
+  "no": 28
  },
  {
   "id": "R027",
@@ -2064,7 +2432,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 21
+  "no": 29
  },
  {
   "id": "R028",
@@ -2123,7 +2491,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 22
+  "no": 30
  },
  {
   "id": "R029",
@@ -2198,7 +2566,53 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 23
+  "no": 31
+ },
+ {
+  "id": "V011",
+  "region": -1,
+  "area_m2": 1.08,
+  "bbox": [
+   1255.9,
+   425.5,
+   1286.6,
+   453.8
+  ],
+  "pole": [
+   1271.2,
+   439.6
+  ],
+  "polygon": [
+   [
+    1255.9,
+    425.5
+   ],
+   [
+    1286.6,
+    425.5
+   ],
+   [
+    1286.6,
+    453.8
+   ],
+   [
+    1255.9,
+    453.8
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R029",
+  "grid_id": "G-03",
+  "grid_matched_room_id": "R036l",
+  "why": [
+   "grid 3V×4H, 8 intersections",
+   "matched R029"
+  ],
+  "verified": false,
+  "no": 32
  },
  {
   "id": "R018",
@@ -2281,7 +2695,53 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 24
+  "no": 33
+ },
+ {
+  "id": "V002",
+  "region": -1,
+  "area_m2": 1.13,
+  "bbox": [
+   1309.0,
+   370.6,
+   1338.2,
+   401.8
+  ],
+  "pole": [
+   1323.6,
+   386.2
+  ],
+  "polygon": [
+   [
+    1309.0,
+    370.6
+   ],
+   [
+    1338.2,
+    370.6
+   ],
+   [
+    1338.2,
+    401.8
+   ],
+   [
+    1309.0,
+    401.8
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R018",
+  "grid_id": "G-07",
+  "grid_matched_room_id": "R003",
+  "why": [
+   "grid 3V×3H, 6 intersections",
+   "matched R018"
+  ],
+  "verified": false,
+  "no": 34
  },
  {
   "id": "R021",
@@ -2380,7 +2840,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 25
+  "no": 35
  },
  {
   "id": "R019",
@@ -2447,7 +2907,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 26
+  "no": 36
  },
  {
   "id": "R022",
@@ -2538,7 +2998,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 27
+  "no": 37
  },
  {
   "id": "R030",
@@ -2597,7 +3057,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 28
+  "no": 38
  },
  {
   "id": "R023",
@@ -2680,7 +3140,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 29
+  "no": 39
  },
  {
   "id": "R024",
@@ -2731,7 +3191,53 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 30
+  "no": 40
+ },
+ {
+  "id": "V004",
+  "region": -1,
+  "area_m2": 3.7,
+  "bbox": [
+   1856.4,
+   372.0,
+   1914.0,
+   423.8
+  ],
+  "pole": [
+   1885.2,
+   397.9
+  ],
+  "polygon": [
+   [
+    1856.4,
+    372.0
+   ],
+   [
+    1914.0,
+    372.0
+   ],
+   [
+    1914.0,
+    423.8
+   ],
+   [
+    1856.4,
+    423.8
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R020",
+  "grid_id": "G-04",
+  "grid_matched_room_id": "R016",
+  "why": [
+   "grid 4V×3H, 7 intersections",
+   "matched R020"
+  ],
+  "verified": false,
+  "no": 41
  },
  {
   "id": "R020",
@@ -2798,7 +3304,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 31
+  "no": 42
  },
  {
   "id": "R038",
@@ -2873,7 +3379,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 32
+  "no": 43
  },
  {
   "id": "R039",
@@ -2948,7 +3454,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 33
+  "no": 44
  },
  {
   "id": "R007",
@@ -3079,7 +3585,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 34
+  "no": 45
  },
  {
   "id": "R041",
@@ -3250,7 +3756,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 35
+  "no": 46
  },
  {
   "id": "R031",
@@ -3357,7 +3863,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 36
+  "no": 47
  },
  {
   "id": "R036r",
@@ -3767,10 +4273,11 @@
    "площадь 53.03 м2",
    "проёмов 25",
    "марки [1, 3, 4, 6, 8]",
+   "плотность проёмов 0.47/м2, aspect 2.29",
    "split из R036"
   ],
   "verified": false,
-  "no": 37
+  "no": 48
  },
  {
   "id": "R033",
@@ -3857,7 +4364,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 38
+  "no": 49
  },
  {
   "id": "R052",
@@ -3900,7 +4407,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 39
+  "no": 50
  },
  {
   "id": "R035",
@@ -3999,7 +4506,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 40
+  "no": 51
  },
  {
   "id": "R036l",
@@ -4412,7 +4919,7 @@
    "split из R036"
   ],
   "verified": false,
-  "no": 41
+  "no": 52
  },
  {
   "id": "R053",
@@ -4463,7 +4970,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 42
+  "no": 53
  },
  {
   "id": "R059",
@@ -4506,7 +5013,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 43
+  "no": 54
  },
  {
   "id": "R054",
@@ -4581,7 +5088,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 44
+  "no": 55
  },
  {
   "id": "R055",
@@ -4656,7 +5163,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 45
+  "no": 56
  },
  {
   "id": "R037",
@@ -4723,7 +5230,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 46
+  "no": 57
  },
  {
   "id": "R056",
@@ -4794,7 +5301,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 47
+  "no": 58
  },
  {
   "id": "R032",
@@ -4861,7 +5368,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 48
+  "no": 59
  },
  {
   "id": "R057",
@@ -4956,7 +5463,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 49
+  "no": 60
  },
  {
   "id": "R043",
@@ -5023,7 +5530,53 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 50
+  "no": 61
+ },
+ {
+  "id": "V012",
+  "region": -1,
+  "area_m2": 0.34,
+  "bbox": [
+   1216.8,
+   541.0,
+   1253.5,
+   548.4
+  ],
+  "pole": [
+   1235.2,
+   544.7
+  ],
+  "polygon": [
+   [
+    1216.8,
+    541.0
+   ],
+   [
+    1253.5,
+    541.0
+   ],
+   [
+    1253.5,
+    548.4
+   ],
+   [
+    1216.8,
+    548.4
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R053",
+  "grid_id": "G-25",
+  "grid_matched_room_id": "R053",
+  "why": [
+   "grid 2V×2H, 4 intersections",
+   "matched R053"
+  ],
+  "verified": false,
+  "no": 62
  },
  {
   "id": "R063",
@@ -5074,7 +5627,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 51
+  "no": 63
  },
  {
   "id": "R066",
@@ -5133,7 +5686,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 52
+  "no": 64
  },
  {
   "id": "R058",
@@ -5216,7 +5769,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 53
+  "no": 65
  },
  {
   "id": "R060",
@@ -5363,7 +5916,191 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 54
+  "no": 66
+ },
+ {
+  "id": "V013",
+  "region": -1,
+  "area_m2": 0.9,
+  "bbox": [
+   1598.2,
+   546.0,
+   1636.6,
+   565.0
+  ],
+  "pole": [
+   1617.4,
+   555.5
+  ],
+  "polygon": [
+   [
+    1598.2,
+    546.0
+   ],
+   [
+    1636.6,
+    546.0
+   ],
+   [
+    1636.6,
+    565.0
+   ],
+   [
+    1598.2,
+    565.0
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R054",
+  "grid_id": "G-13",
+  "grid_matched_room_id": "R054",
+  "why": [
+   "grid 3V×2H, 5 intersections",
+   "matched R054"
+  ],
+  "verified": false,
+  "no": 67
+ },
+ {
+  "id": "V014",
+  "region": -1,
+  "area_m2": 3.07,
+  "bbox": [
+   1645.0,
+   541.0,
+   1710.0,
+   579.1
+  ],
+  "pole": [
+   1677.5,
+   560.0
+  ],
+  "polygon": [
+   [
+    1645.0,
+    541.0
+   ],
+   [
+    1710.0,
+    541.0
+   ],
+   [
+    1710.0,
+    579.1
+   ],
+   [
+    1645.0,
+    579.1
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R055",
+  "grid_id": "G-14",
+  "grid_matched_room_id": "R048",
+  "why": [
+   "grid 2V×4H, 5 intersections",
+   "matched R055"
+  ],
+  "verified": false,
+  "no": 68
+ },
+ {
+  "id": "V015",
+  "region": -1,
+  "area_m2": 0.41,
+  "bbox": [
+   1899.8,
+   541.0,
+   1937.5,
+   549.8
+  ],
+  "pole": [
+   1918.7,
+   545.4
+  ],
+  "polygon": [
+   [
+    1899.8,
+    541.0
+   ],
+   [
+    1937.5,
+    541.0
+   ],
+   [
+    1937.5,
+    549.8
+   ],
+   [
+    1899.8,
+    549.8
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R056",
+  "grid_id": "G-09",
+  "grid_matched_room_id": "R050",
+  "why": [
+   "grid 3V×2H, 6 intersections",
+   "matched R056"
+  ],
+  "verified": false,
+  "no": 69
+ },
+ {
+  "id": "V016",
+  "region": -1,
+  "area_m2": 0.47,
+  "bbox": [
+   2037.4,
+   539.5,
+   2074.1,
+   549.8
+  ],
+  "pole": [
+   2055.8,
+   544.6
+  ],
+  "polygon": [
+   [
+    2037.4,
+    539.5
+   ],
+   [
+    2074.1,
+    539.5
+   ],
+   [
+    2074.1,
+    549.8
+   ],
+   [
+    2037.4,
+    549.8
+   ]
+  ],
+  "fragment": false,
+  "type": "Вентканал",
+  "confidence": "средняя",
+  "src": "vent_grid",
+  "matched_room_id": "R057",
+  "grid_id": "G-34",
+  "grid_matched_room_id": "R057",
+  "why": [
+   "grid 2V×2H, 4 intersections",
+   "matched R057"
+  ],
+  "verified": false,
+  "no": 70
  },
  {
   "id": "R065",
@@ -5462,7 +6199,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 55
+  "no": 71
  },
  {
   "id": "R044",
@@ -5625,7 +6362,7 @@
   ],
   "confidence": "средняя",
   "verified": false,
-  "no": 56
+  "no": 72
  },
  {
   "id": "R042",
@@ -5808,7 +6545,7 @@
   ],
   "confidence": "средняя",
   "verified": false,
-  "no": 57
+  "no": 73
  },
  {
   "id": "R045",
@@ -5955,7 +6692,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 58
+  "no": 74
  },
  {
   "id": "R046",
@@ -6118,7 +6855,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 59
+  "no": 75
  },
  {
   "id": "R047",
@@ -6225,7 +6962,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 60
+  "no": 76
  },
  {
   "id": "R068",
@@ -6308,7 +7045,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 61
+  "no": 77
  },
  {
   "id": "R061",
@@ -6415,7 +7152,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 62
+  "no": 78
  },
  {
   "id": "R048",
@@ -6522,7 +7259,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 63
+  "no": 79
  },
  {
   "id": "R049",
@@ -6641,7 +7378,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 64
+  "no": 80
  },
  {
   "id": "R050",
@@ -6764,7 +7501,7 @@
   ],
   "confidence": "средняя",
   "verified": false,
-  "no": 65
+  "no": 81
  },
  {
   "id": "R051",
@@ -6871,7 +7608,7 @@
   ],
   "confidence": "средняя",
   "verified": false,
-  "no": 66
+  "no": 82
  },
  {
   "id": "R069",
@@ -6966,7 +7703,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 67
+  "no": 83
  },
  {
   "id": "R071",
@@ -7033,7 +7770,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 68
+  "no": 84
  },
  {
   "id": "R072",
@@ -7100,7 +7837,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 69
+  "no": 85
  },
  {
   "id": "R073",
@@ -7175,7 +7912,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 70
+  "no": 86
  },
  {
   "id": "R067",
@@ -7266,7 +8003,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 71
+  "no": 87
  },
  {
   "id": "R074",
@@ -7329,7 +8066,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 72
+  "no": 88
  },
  {
   "id": "R070",
@@ -7396,7 +8133,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 73
+  "no": 89
  },
  {
   "id": "R075",
@@ -7455,7 +8192,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 74
+  "no": 90
  },
  {
   "id": "R076",
@@ -7518,7 +8255,7 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 75
+  "no": 91
  },
  {
   "id": "R077",
@@ -7577,6 +8314,6 @@
   ],
   "confidence": "низкая",
   "verified": false,
-  "no": 76
+  "no": 92
  }
 ]
