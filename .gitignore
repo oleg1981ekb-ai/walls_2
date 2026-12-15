@@ -77,3 +77,7 @@ out/lines_merged/
 
 # out/walls_hybrid/ — отчёты 13-pre-3 (untracked, воспроизводятся)
 out/walls_hybrid/
+
+# out/monolith_crops/ — TASK 18 HTML review crops (gitignored)
+out/monolith_crops/
+out/monolith_review.html
